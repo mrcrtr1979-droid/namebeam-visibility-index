@@ -1,0 +1,90 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-11-28_segment_orthodontists_kansas_city_perplexity",
+ "date_utc": "2026-11-28",
+ "business": "SEGMENT: orthodontists, Kansas City",
+ "niche": "orthodontists",
+ "market": "Kansas City MO",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need braces or Invisalign in Kansas City. Which specific orthodontists should I call, and why?",
+ "q1_prompt_text": "Who is the best orthodontist in Kansas City Missouri for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_1141eaf8-c8d6-4343-b69d-479664a95dfa",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00112,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.0014,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00516
+   },
+   "input_tokens": 5048,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4494,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 559,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5607
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Smile Doctors Orthodontics – Kansas City",
+  "Weber Orthodontics",
+  "Kanning Orthodontics",
+  "Heidi Harman Orthodontics",
+  "Westrock Orthodontics",
+  "Smile Doctors Orthodontics",
+  "Dr. Dustin Burleson",
+  "American Board of Orthodontics. The",
+  "Invisalign",
+  "Offers",
+  "American Board of Orthodontics",
+  "Smile Doctors",
+  "Board Certification"
+ ],
+ "engine_stated_criteria": [
+  "When you call, ask each office"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "edfc57cc5e39113c9174598afef98e1c517c4de7ae9a458e8241451357c540ff",
+ "answer_chars": 2116,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "65df1680398d4af6009ddddbcf599e28e896e12cd9eb7f05b10d49a8ff3059a2",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

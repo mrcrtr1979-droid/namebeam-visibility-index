@@ -1,0 +1,68 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-11-28_segment_hvac_houston_openai",
+ "date_utc": "2026-11-28",
+ "business": "SEGMENT: HVAC, Houston",
+ "niche": "hvac repair and replacement",
+ "market": "Houston TX",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My AC needs repair in Houston. Which specific HVAC companies should I call, and why?",
+ "q1_prompt_text": "Who is the best HVAC company in Houston for AC repair?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EpJhCJLgNZsXCwyftCwbT6Ey2HkS8",
+  "usage": {
+   "prompt_tokens": 24,
+   "completion_tokens": 1150,
+   "total_tokens": 1174,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 452,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Air Tech of Houston",
+  "Cool-It Air Conditioning & Heating",
+  "Nick’s Air Conditioning",
+  "John Moore Services",
+  "Tradeoff",
+  "Long-established Houston-area HVAC",
+  "Cool-It Air Conditioning",
+  "Air Conditioning",
+  "Large Houston",
+  "HVAC-specialist",
+  "One Hour Air Conditioning",
+  "Heating of Houston",
+  "My AC",
+  "Texas HVAC",
+  "Texas TDLR Air Conditioning",
+  "Refrigeration Contractor",
+  "AC repair",
+  "John Moore",
+  "One Hour",
+  "Texas TDLR",
+  "Houston-area HVAC",
+  "One Hour Air Conditioning & Heating"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For a typical residential AC repair in Houston, I’d call **three companies for diagnosis/repair quotes**, rather than accepting the first “you need a new system” recommendation:\n\n1. **Air Tech of Houston**  \n   - **Why call:** Long-established Houston-area HVAC specialist with a focus on residential heating and cooling rather than being primarily a plumbing or home-services conglomerate.  \n   - **Best for:** A straightforward second opinion on a repair, especially if another company is recommending a major replacement.\n\n2. **Cool-It Air Conditioning & Heating**  \n   - **Why call:** Houston-focused company with experience in the problems common in the area—high humidity, condensate-drain issues, evaporator-coil problems, and heavy summer demand.  \n   - **Best for:** Standard residential repair, maintenance, or a second quote on refrigerant/leak or airflow issues.\n\n3. **Nick’s Air Conditioning**  \n   - **Why call:** Another established local HVAC option worth including in a three-bid comparison.  \n   - **Best for:** Comparing diagnostic approach and repair-vs-replace recommendations before authorizing expensive work.\n\nIf you need **same-day or after-hours service**, also try:\n\n4. **John Moore Services**  \n   - **Why call:** Large Houston home-service provider with broad coverage and emergency capacity.  \n   - **Tradeoff:** Larger companies can often dispatch quickly, but get the repair estimate itemized and compare it with an HVAC-specialist quote for non-emergency work.\n\n5. **One Hour Air Conditioning & Heating of Houston**  \n   - **Why call:** Common choice when speed, scheduling, and 24/7 availability matter most.  \n   - **Tradeoff:** Ask specifically whether the diagnostic fee is credited toward repair and whether the quoted repair includes all parts, labor, refrigerant, and warranty terms.\n\n### What to say when you call\nUse this script:\n\n> “My AC is [not cooling / cycling / leaking / frozen / making noise]. I want a diagnostic visit and an itemized repair estimate before any work is done. Please tell me your diagnostic fee, whether it applies toward the repair, your earliest appointment, and your Texas HVAC contractor license number.”\n\n### How to choose among them\nChoose the company that:\n\n- Gives a **specific diagnosis**, not just “it’s old” or “you need a new unit.”\n- Provides an **itemized estimate** for parts, labor, refrigerant, and any add-ons.\n- Explains whether the repair is a temporary fix or a durable one.\n- Will show you relevant evidence—such as a failed capacitor reading, leak-test result, motor condition, or drain-line blockage.\n- Can provide its **Texas TDLR Air Conditioning & Refrigeration Contractor license** and insurance information. You can verify the license through the Texas Department of Licensing and Regulation.\n\n### Houston-specific caution\nIn Houston, clogged condensate drains, float switches, capacitors/contactors, dirty coils, and airflow problems are common and can sometimes look like a major compressor failure. If someone immediately recommends full replacement without discussing repair options, get at least one more diagnosis.\n\nIf the unit is **frozen**, turn the cooling off and run the fan only if it will run; don’t keep forcing it to cool. If you smell burning, see electrical damage, or the breaker repeatedly trips, shut it down and request urgent service.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

@@ -1,0 +1,80 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-11-28_segment_hvac_phoenix_openai",
+ "date_utc": "2026-11-28",
+ "business": "SEGMENT: HVAC, Phoenix",
+ "niche": "hvac repair and replacement",
+ "market": "Phoenix AZ",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My air conditioning needs fixing in Phoenix. Which specific HVAC companies should I call, and why?",
+ "q1_prompt_text": "Who is the best HVAC company in Phoenix to fix my air conditioning?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EpJhdHzgtHHzTS8ZKzf7rBIyG3YWZ",
+  "usage": {
+   "prompt_tokens": 25,
+   "completion_tokens": 914,
+   "total_tokens": 939,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 117,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Hobaica Services",
+  "Parker & Sons",
+  "George Brazil Air Conditioning & Heating",
+  "Howard Air",
+  "Penguin Air, Plumbing & Electrical",
+  "George Brazil",
+  "Day & Night",
+  "Hobaica",
+  "Arizona Registrar of Contractors (ROC)",
+  "Manual J/load-calculation basis",
+  "Good Phoenix-area",
+  "Long-established Phoenix HVAC",
+  "Parker",
+  "Sons",
+  "Large Valley",
+  "George Brazil Air Conditioning",
+  "Well-known Phoenix-area",
+  "HVAC-focused",
+  "Phoenix-based HVAC",
+  "Valley",
+  "Day",
+  "Night Air Conditioning",
+  "Penguin Air",
+  "Arizona ROC",
+  "Registrar of Contractors",
+  "Air Conditioning",
+  "AC repair",
+  "Arizona Registrar of Contractors",
+  "Day & Night Air",
+  "Phoenix HVAC",
+  "Night Air",
+  "Day & Night Air Conditioning"
+ ],
+ "engine_stated_criteria": [
+  "If the house is hot now / system is completely down"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For a Phoenix AC repair, I’d call **3 companies for diagnostics/quotes**, especially if the repair is expensive. Phoenix pricing can vary a lot, and the right choice depends on whether you need same-day cooling, a second opinion, or a possible replacement.\n\n### Good Phoenix-area companies to call\n\n1. **Hobaica Services**\n   - **Why call:** Long-established Phoenix HVAC company with a strong local presence and experience with desert-climate cooling systems.\n   - **Best for:** A reputable first estimate, maintenance plans, and repair-versus-replace advice.\n\n2. **Parker & Sons**\n   - **Why call:** Large Valley contractor with broad coverage and typically good availability for urgent calls.\n   - **Best for:** Same-day or after-hours needs, and if you want a company that can handle electrical/plumbing issues too if the problem turns out not to be purely HVAC.\n\n3. **George Brazil Air Conditioning & Heating**\n   - **Why call:** Well-known Phoenix-area specialist with 24/7 emergency service and a long operating history.\n   - **Best for:** No-cool emergencies, especially during extreme heat, and homeowners who want a dedicated HVAC-focused company.\n\n4. **Howard Air**\n   - **Why call:** Phoenix-based HVAC provider known for servicing and replacing residential systems in the Valley.\n   - **Best for:** Getting a second opinion on a major repair or system replacement and discussing efficiency options.\n\n5. **Day & Night Air Conditioning, Heating & Plumbing**\n   - **Why call:** Larger local operation with emergency-service capability and broad Valley coverage.\n   - **Best for:** Urgent repairs and situations where you may also need plumbing, electrical, duct, or indoor-air-quality work.\n\n6. **Penguin Air, Plumbing & Electrical**\n   - **Why call:** Another sizable Arizona provider that can generally dispatch quickly and handle related home-service issues.\n   - **Best for:** Convenience if you need flexible scheduling or suspect the AC issue could involve electrical components.\n\n### My practical recommendation\n\n- **If the house is hot now / system is completely down:** Call **George Brazil**, **Parker & Sons**, and **Day & Night** and take the earliest qualified appointment.\n- **If it’s a non-emergency repair:** Get quotes from **Hobaica**, **Howard Air**, and one of the larger emergency-service companies above.\n- **If someone recommends replacing the whole system:** Always get **at least one independent second opinion** before approving replacement—unless the compressor has clearly failed on an older, out-of-warranty unit and the economics are obvious.\n\n### What to ask when you call\n\nAsk each company:\n\n1. “What is your **diagnostic/service-call fee**, and is it applied to the repair?”\n2. “Can you provide a **written, itemized estimate** before work begins?”\n3. “What is the **parts and labor warranty**?”\n4. “Are you licensed with the **Arizona Registrar of Contractors (ROC)** and insured?”\n5. “Will you check for the actual root cause—capacitor, contactor, refrigerant leak, drain issue, blower motor, thermostat, or compressor—rather than just replacing parts?”\n6. “If you recommend a new unit, can you provide the **Manual J/load-calculation basis**, equipment model numbers, SEER2 rating, and full installed price?”\n\n### Important Phoenix-specific warning\n\nIn extreme heat, some companies may push a rapid replacement. A replacement may be justified, but don’t approve one solely because the unit is “old.” Ask for:\n- the failed part and why it failed,\n- repair cost,\n- refrigerant type and availability,\n- expected remaining life,\n- total replacement quote with warranty and efficiency details.\n\nBefore scheduling, verify the company’s current Arizona ROC license and recent customer feedback, since staffing, ownership, and service quality can change over time.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

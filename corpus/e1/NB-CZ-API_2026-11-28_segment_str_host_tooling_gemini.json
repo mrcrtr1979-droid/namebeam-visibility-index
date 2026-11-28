@@ -1,0 +1,64 @@
+{
+ "check_id": "NB-CZ-API_2026-11-28_segment_str_host_tooling_gemini",
+ "date_utc": "2026-11-28",
+ "business": "SEGMENT: STR host tooling",
+ "niche": "short-term rental software",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best tool for an Airbnb host to set nightly pricing and analyze a market before buying?",
+ "engine": "gemini",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gemini-3.5-flash-lite",
+  "response_id": "UjALa6LUGp65xdIPoLKAuAo",
+  "usage": {
+   "promptTokenCount": 20,
+   "candidatesTokenCount": 708,
+   "totalTokenCount": 728,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 20
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "requested_model": "gemini-3.5-flash-lite",
+  "rail": "studio_free"
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "AirDNA",
+  "For Market Analysis (Before Buying)",
+  "Rentalizer",
+  "For Nightly Pricing",
+  "Dynamic Pricing Tools",
+  "PriceLabs",
+  "Wheelhouse",
+  "Beyond (formerly Beyond Pricing)",
+  "Mashvisor",
+  "AirDNA (Rentalizer)",
+  "Rental Yield",
+  "Smart Pricing",
+  "Once You Own",
+  "Minimum Stay",
+  "Neighborhood Data",
+  "UI. It",
+  "Beyond Pricing",
+  "Beyond",
+  "Market Dashboards",
+  "For Market Analysis"
+ ],
+ "engine_stated_criteria": [
+  "If you are looking to buy",
+  "If you already own the property and want to maximize revenue"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For both setting nightly pricing for an existing listing and analyzing a market before buying an Airbnb, the undisputed industry standard and best tool is **AirDNA**. \n\nHowever, because \"pricing\" and \"market analysis\" require slightly different features, it helps to understand how AirDNA works, along with a few specialized alternatives.\n\n---\n\n### 1. The Gold Standard: **AirDNA**\nAirDNA scrapes data directly from Airbnb and Vrbo, giving you a macro and micro view of the short-term rental market. \n\n*   **For Market Analysis (Before Buying):** AirDNA has a tool called **Rentalizer**. You plug in a specific address (or even just a neighborhood), and it estimates the property's potential annual revenue, average daily rate (ADR), occupancy rate, and seasonal trends based on comparable properties nearby. It also gives you a \"Rental Yield\" score.\n*   **For Nightly Pricing:** AirDNA integrates dynamic pricing tools (via their *Smart Pricing* feature, though dedicated dynamic pricing tools listed below are often preferred for day-to-day operations).\n*   **Best For:** Investors doing due diligence, real estate agents, and hosts who want a 30,000-foot view of market demand, saturation, and competitor earnings.\n*   **Cost:** Subscription-based, ranging from around $12 to $100+/month depending on how many zip codes/markets you want access to.\n\n---\n\n### 2. The Best Tools Specifically for Daily Pricing (Once You Own/Manage)\nWhile AirDNA is great for market research, hosts actively managing a calendar usually rely on **Dynamic Pricing Tools**. These tools automatically adjust your nightly rates every single day based on supply, demand, local events, seasonality, and day of the week.\n\n*   **PriceLabs:** Widely considered the best dynamic pricing tool for advanced hosts and property managers. It uses hyper-local data and gives you immense control through customizable \"Market Dashboards\" and \"Minimum Stay\" rules. It also has a great market research add-on called *Neighborhood Data*.\n*   **Wheelhouse:** Highly user-friendly with great UI. It offers three pricing strategies (conservative, recommended, aggressive) and allows you to easily sync with your property management system (PMS) or Airbnb directly.\n*   **Beyond (formerly Beyond Pricing):** One of the pioneers in the space, very reliable, and connects seamlessly to major channels.\n\n---\n\n### 3. Alternative for Market Research: **Mashvisor**\nIf your goal is to buy a property and you aren't sure whether to do a **long-term rental (LTR)** or a **short-term rental (STR)**, Mashvisor is a great alternative to AirDNA.\n\n*   **Why use it:** It analyzes traditional rental data alongside Airbnb data. This allows you to compare side-by-side whether you’ll make more money hosting on Airbnb or finding a traditional monthly tenant.\n*   **Best For:** Real estate investors comparing investment strategies.\n\n---\n\n### Summary Recommendation\n\n1.  **If you are looking to buy:** Use **AirDNA (Rentalizer)** to see what properties in that specific neighborhood are actually grossing. \n2.  **If you already own the property and want to maximize revenue:** Connect your Airbnb account to **PriceLabs** or **Wheelhouse** to automate your nightly pricing.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}
