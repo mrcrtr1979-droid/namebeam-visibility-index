@@ -116,8 +116,10 @@ check("all refused: failure", res[0] is False and len(calls) == 3)
 check("all refused: last rail recorded", engines.LAST_CALL_META["gemini"].get("rail") == "studio_paid")
 
 # 9. network exception on the first rail does not fall through
-res, calls, _ = run(FULL, {"free": [engines.requests.exceptions.ConnectionError("down")], "vertex": [], "paid": []})
-check("network error does not fall through", res[0] is False and len(calls) == 1)
+res, calls, _ = run(FULL, {"free": [engines.requests.exceptions.ConnectionError("down")] * engines.GEMINI_MAX_TRIES,
+                          "vertex": [], "paid": []})
+check("network error is retried on the same rail, then does not fall through",
+      res[0] is False and len(calls) == engines.GEMINI_MAX_TRIES and all(FREE in c["url"] for c in calls))
 
 # 10. no secret value or key-bearing URL appears in any returned error or the recorded rail
 res, calls, _ = run(FULL, {"free": [QUOTA_DAY], "vertex": [Resp(403, "no")], "paid": [Resp(400, "boom")]})
