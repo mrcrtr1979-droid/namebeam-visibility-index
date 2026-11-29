@@ -497,7 +497,7 @@ def _call_with_deadline(fn, prompt, seconds):
     return box.get("r") or (False, "", [], "engine returned nothing")
 
 
-def run_engine(business_row, engine, fn, date_utc, supersedes=None, variant=1):
+def run_engine(business_row, engine, fn, date_utc, supersedes=None, variant=1, second_pass=False):
     slug = slugify(business_row["business"])
     check_id, run_index = next_run_index(date_utc, slug, engine, variant)
     out_dir = _variant_layout(variant)[1]
@@ -508,6 +508,8 @@ def run_engine(business_row, engine, fn, date_utc, supersedes=None, variant=1):
         # reads as collected at the date in its name.
         row["rerun_supersedes"] = supersedes
         row["rerun_collected_at_utc"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        if second_pass:
+            row["second_pass"] = True
     import engines as _engines
     # Model choice for Gemini is keyed on this id. A q2 id is never on the continuity panel.
     _engines.CURRENT_QUESTION_ID[0] = slug if variant != 2 else slug + "_q2"
@@ -872,6 +874,83 @@ def failed_cell_check_id(date_utc, slug, engine, variant=1):
     return last_failed
 
 
+# END-OF-RUN SECOND PASS (2026-11-29, [GEMINI-FAIL-1129]). After the whole run, a cell whose only rows
+# are FAILED (or QUOTA_BLOCKED after every try on a per-minute limit, never a spending cap, a per-day
+# quota or a skipped cell) is asked once more. The first failure row stays on disk untouched; the new row lands as the
+# next _rN file and carries rerun_supersedes plus second_pass true, so a failed retry is a second
+# labeled row, never a silent drop and never an overwrite. No answer is ever invented. A hard quota
+# refusal during the pass stops the pass for that engine. E1_DISABLE_SECOND_PASS=1 turns it off;
+# E1_SECOND_PASS_ENGINES (comma list, default gemini) names the engines.
+_TRANSIENT_ERR = re.compile(r"HTTP 5\d\d|request failed|TIMEOUT|engine raised|engine returned nothing")
+_HARD_QUOTA_ERR = re.compile(r"spending cap|perday|per day|billing", re.I)
+
+
+import engines as engines_mod  # noqa: E402
+
+
+def second_pass_candidate(date_utc, slug, engine, variant=1):
+    """check_id of the cell's latest failed row if the cell is still unanswered and has not had its
+    second pass yet, else None."""
+    latest = None
+    for cid, pth in cell_files(date_utc, slug, engine, variant):
+        try:
+            with open(pth, "r", encoding="utf-8") as f:
+                doc = json.load(f)
+        except (OSError, ValueError):
+            continue
+        status = doc.get("run_status")
+        if status == "OK":
+            return None
+        if doc.get("second_pass"):
+            return None      # already re-asked once in a pass; one second pass per cell
+        if status == "FAILED":
+            # only transient causes are re-asked; a 400, 401, 402 or 403 or a shape error would fail again
+            latest = cid if _TRANSIENT_ERR.search(doc.get("session_note") or "") else None
+        elif (status == "QUOTA_BLOCKED" and not _HARD_QUOTA_ERR.search(doc.get("session_note") or "")
+              and "tries=%d" % engines_mod.GEMINI_MAX_TRIES in (doc.get("session_note") or "")):
+            # a per-minute refusal that outlasted every try; a delay-less refusal, a skipped cell or a
+            # hard cap is not re-asked
+            latest = cid
+        else:
+            latest = None    # a hard quota block is not waited out or re-asked
+    return latest
+
+
+def run_second_pass(rows, engines, date_utc, names, variant=1):
+    """Re-ask only the unanswered cells of `rows` for the engines in `names`. Returns
+    (asked, recovered). Never touches an OK cell."""
+    asked = recovered = 0
+    stopped = set()
+    if variant == 2:
+        _GEMINI_Q2_BLOCKED[0] = False
+        _GEMINI_Q2_CALLS[0] = 0
+        _GEMINI_Q2_CAP[0] = None
+    for br in rows:
+        only = br.get("engines")
+        for name in names:
+            fn = engines.get(name)
+            if fn is None or name in stopped or (isinstance(only, list) and name not in only):
+                continue
+            slug = slugify(br["business"])
+            supersedes = second_pass_candidate(date_utc, slug, name, variant)
+            if not supersedes:
+                continue
+            print("second pass cell: %s %s v%d (supersedes %s)" % (slug, name, variant, supersedes))
+            path, good = run_engine(br, name, fn, date_utc, supersedes, variant=variant, second_pass=True)
+            asked += 1
+            recovered += 1 if good else 0
+            if not good:
+                try:
+                    with open(path, "r", encoding="utf-8") as f:
+                        note = json.load(f).get("session_note") or ""
+                except (OSError, ValueError):
+                    note = ""
+                if _HARD_QUOTA_ERR.search(note) and "QUOTA" in note:
+                    stopped.add(name)
+                    print("second pass: %s refused for quota, pass stopped for it" % name)
+    return asked, recovered
+
+
 # SECOND DAILY QUESTION: roster, validation and the q2 pass.
 _Q2_FIELDS = ("cut_slug", "business", "market", "niche", "prompt_1_ref", "prompt_2")
 _Q2_MAX_WORDS = 24      # "under 25 words"
@@ -1146,6 +1225,7 @@ def _main():
     # logged and the run still exits 0; nothing in this block can change a prompt_1 row.
     if _truthy(os.environ.get("E1_DISABLE_Q2")):
         print("q2: E1_DISABLE_Q2 is set; the second question is not asked")
+        _end_of_run_second_pass(roster_all, engines, date_utc, rerun)
         return 0
     try:
         q2_rows, q2_problems = load_q2_rows(roster_all)
@@ -1158,7 +1238,22 @@ def _main():
             print("q2 rows written: %d (ok %d, failed or blocked %d) in %s" % (q2w, q2ok, q2f, Q2_OUTPUT_DIR))
     except Exception as exc:  # the second question is optional; never let it fail the day's run
         print("q2 aborted: %s: %s" % (type(exc).__name__, exc))
+    _end_of_run_second_pass(roster_all, engines, date_utc, rerun)
     return 0
+
+
+def _end_of_run_second_pass(roster_all, engines, date_utc, rerun):
+    """Wrapper: optional, logged, never changes the exit code."""
+    if rerun or _truthy(os.environ.get("E1_DISABLE_SECOND_PASS")):
+        return
+    names = [n.strip() for n in (os.environ.get("E1_SECOND_PASS_ENGINES") or "gemini").split(",") if n.strip()]
+    try:
+        asked, rec = run_second_pass(roster_all, engines, date_utc, names, 1)
+        q2_rows, _ = load_q2_rows(roster_all)
+        a2, r2 = run_second_pass(q2_rows or [], engines, date_utc, names, 2)
+        print("second pass: asked %d (recovered %d) in prompt_1, asked %d (recovered %d) in q2" % (asked, rec, a2, r2))
+    except Exception as exc:
+        print("second pass aborted: %s: %s" % (type(exc).__name__, exc))
 
 
 if __name__ == "__main__":

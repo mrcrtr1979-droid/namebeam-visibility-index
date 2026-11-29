@@ -23,6 +23,7 @@ from the environment at call time and never stored on an object.
 
 import json
 import os
+import random
 import time
 import re
 import requests
@@ -316,9 +317,28 @@ def _gemini_rails(model, env=None, vertex_bearer=_vertex_bearer):
     return rails
 
 
-def _gemini_attempts(url, headers, prompt_text, model, post, sleep, now):
-    """One rail: the original retry, pacing and quota logic, unchanged. Returns
-    (ok, text, sources, error, last_status)."""
+# BACKOFF WITH JITTER, 2026-11-29 [GEMINI-FAIL-1129]. Daily record 2026-11-28 read from the raw files:
+# 8 FAILED rows were HTTP 503 UNAVAILABLE ("high demand", after 8 s, 16 s, 24 s of linear waits) or a
+# 60 s read timeout that was never retried; 11 QUOTA_BLOCKED rows were HTTP 429 "monthly spending cap",
+# a billing refusal that no wait can clear. So: 5xx and timeouts back off exponentially with jitter
+# (bounded by GEMINI_MAX_TRIES, GEMINI_MAX_WAIT_S and the run sleep budget); a 429 that names a retry
+# delay (RetryInfo) is waited out with jitter; a spending-cap, per-day or delay-less 429 is
+# recorded at once as QUOTA, never hammered. Model, keys, tier and quota are untouched.
+GEMINI_BACKOFF_BASE_S = 8.0
+GEMINI_JITTER_FRAC = 0.25      # up to +25 percent of the delay, added on top, never subtracted
+_GEMINI_HARD_QUOTA = re.compile(r"spending cap|exceeded your (?:monthly|current) quota|billing", re.I)
+
+
+def _gemini_backoff(attempt, rand=None):
+    """Exponential delay for the Nth failed try (1-based), with positive jitter, capped."""
+    rand = rand or random.random
+    base = GEMINI_BACKOFF_BASE_S * (2 ** (attempt - 1))
+    return min(GEMINI_MAX_WAIT_S, base * (1.0 + GEMINI_JITTER_FRAC * rand()))
+
+
+def _gemini_attempts(url, headers, prompt_text, model, post, sleep, now, rand=None):
+    """One rail: pacing, bounded retry with exponential backoff and jitter on 429, 5xx and
+    timeouts. Returns (ok, text, sources, error, last_status)."""
     last = ""
     status = None
     for attempt in range(1, GEMINI_MAX_TRIES + 1):
@@ -330,37 +350,44 @@ def _gemini_attempts(url, headers, prompt_text, model, post, sleep, now):
                 json={"contents": [{"parts": [{"text": prompt_text}]}]},
                 timeout=TIMEOUT,
             )
+        except (requests.exceptions.Timeout, requests.exceptions.ConnectionError) as exc:
+            status = None
+            last = redact("gemini request failed: %s tries=%d" % (exc, attempt))
+            wait = _gemini_backoff(attempt, rand)
         except requests.exceptions.RequestException as exc:
             return False, "", [], redact("gemini request failed: %s" % exc), None
-        status = r.status_code
-        if r.status_code == 200:
-            try:
-                body = r.json()
-                text = body["candidates"][0]["content"]["parts"][0]["text"]
-            except (ValueError, KeyError, IndexError, TypeError):
-                return False, "", [], redact("gemini response shape unexpected"), 200
-            LAST_CALL_META["gemini"] = _served_meta(body, "modelVersion", "responseId", "usageMetadata")
-            LAST_CALL_META["gemini"]["requested_model"] = model
-            # Gemini's plain generateContent returns no citation list. We do NOT
-            # invent one. Sources stay empty and that is an honest empty, not a zero.
-            return True, text, [], "", 200
-        # Never echo the URL back, it carries the key in the query string.
-        # A QUOTA refusal is not an engine failure and must never be counted
-        # as one (doctrine 122: a zero produced by a refusal is not a finding).
-        if r.status_code == 429:
-            delay = _gemini_retry_delay(r.text)
-            last = "QUOTA: gemini HTTP 429 [%s] tries=%d: %s" % (
-                _gemini_quota_id(r.text), attempt, r.text[:300])
-            # 2026-09-19 run graded: every refusal named GenerateRequestsPerDay...FreeTier and 28 of 29
-            # blocked rows burned retries (run time 42 min -> 109 min). A per-day quota cannot be
-            # waited out inside a run, so it is never retried.
-            wait = None if (delay is None or 'perday' in _gemini_quota_id(r.text).lower()) else delay + 2.0
-        elif r.status_code in (500, 502, 503, 504):
-            last = "gemini HTTP %s tries=%d: %s" % (r.status_code, attempt, r.text[:300])
-            wait = 8.0 * attempt
         else:
-            return False, "", [], redact(
-                "gemini HTTP %s: %s" % (r.status_code, r.text[:300])), r.status_code
+            status = r.status_code
+            if r.status_code == 200:
+                try:
+                    body = r.json()
+                    text = body["candidates"][0]["content"]["parts"][0]["text"]
+                except (ValueError, KeyError, IndexError, TypeError):
+                    return False, "", [], redact("gemini response shape unexpected"), 200
+                LAST_CALL_META["gemini"] = _served_meta(body, "modelVersion", "responseId", "usageMetadata")
+                LAST_CALL_META["gemini"]["requested_model"] = model
+                # Gemini's plain generateContent returns no citation list. We do NOT
+                # invent one. Sources stay empty and that is an honest empty, not a zero.
+                return True, text, [], "", 200
+            # Never echo the URL back, it carries the key in the query string.
+            # A QUOTA refusal is not an engine failure and must never be counted
+            # as one (doctrine 122: a zero produced by a refusal is not a finding).
+            if r.status_code == 429:
+                delay = _gemini_retry_delay(r.text)
+                qid = _gemini_quota_id(r.text)
+                last = "QUOTA: gemini HTTP 429 [%s] tries=%d: %s" % (qid, attempt, r.text[:300])
+                if 'perday' in qid.lower() or _GEMINI_HARD_QUOTA.search(r.text or ""):
+                    wait = None   # a per-day quota or a spending cap cannot be waited out inside a run
+                elif delay is not None:
+                    wait = delay + 2.0 + GEMINI_JITTER_FRAC * (rand or random.random)() * delay
+                else:
+                    wait = None   # no RetryInfo in the body: as before, logged as QUOTA without a wait
+            elif r.status_code in (500, 502, 503, 504):
+                last = "gemini HTTP %s tries=%d: %s" % (r.status_code, attempt, r.text[:300])
+                wait = _gemini_backoff(attempt, rand)
+            else:
+                return False, "", [], redact(
+                    "gemini HTTP %s: %s" % (r.status_code, r.text[:300])), r.status_code
         if (attempt == GEMINI_MAX_TRIES or wait is None or wait > GEMINI_MAX_WAIT_S
                 or _gemini_slept[0] + wait > GEMINI_SLEEP_BUDGET_S):
             break
