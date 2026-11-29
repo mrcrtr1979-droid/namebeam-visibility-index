@@ -1,0 +1,79 @@
+{
+ "check_id": "NB-CZ-API_2026-11-29_segment_mortgage_lenders_fort_lauderdale_perplexity",
+ "date_utc": "2026-11-29",
+ "business": "SEGMENT: mortgage lenders, Fort Lauderdale",
+ "niche": "mortgage lenders",
+ "market": "Fort Lauderdale FL",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best mortgage lender in Fort Lauderdale FL for a home purchase loan?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_48d7f72f-bd5d-4e2e-b6a6-ac2d28b9c19a",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00164,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00076,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00504
+   },
+   "input_tokens": 7109,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 6559,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 7411
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "The Doce Mortgage Group",
+  "Fairway Home Mortgage",
+  "Derek Fertig",
+  "Fairway",
+  "Loan Estimates from at least three lenders"
+ ],
+ "engine_stated_criteria": [
+  "A reasonable local starting point is Fairway Home Mortgage"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "c0139ff07a5ab3fd44d93366f8552c98125afc235e58618e94bd0ee3381e8787",
+ "answer_chars": 1055,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "b636a44a672259920ccfbdfb1ffcc9e8adfd6cc37a0ad9e69ad708b1595776c6",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

@@ -1,0 +1,81 @@
+{
+ "check_id": "NB-CZ-API_2026-11-29_segment_hvac_atlanta_perplexity",
+ "date_utc": "2026-11-29",
+ "business": "SEGMENT: HVAC, Atlanta",
+ "niche": "hvac repair and replacement",
+ "market": "Atlanta GA",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best HVAC company in Atlanta to replace my air conditioner?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_3cf96a6b-bb55-4da9-8906-64e389120878",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00131,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00065,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.0046
+   },
+   "input_tokens": 5802,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 5254,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 260,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 6062
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "The Air Company of GA",
+  "Estes Services",
+  "PV Heating, Cooling & Plumbing",
+  "Manual J load calculation",
+  "PV Heating",
+  "NATE",
+  "NATE-certified",
+  "Cooling",
+  "The Air Company"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "9bed5e89101bd443b91a9b2b4837a479a231adfe59a038c97660af4bef6a880c",
+ "answer_chars": 883,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "1355fbd9a2e1ba3ddc785a89c5ad02e0dcbcae8e29943039633493f45fa71845",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

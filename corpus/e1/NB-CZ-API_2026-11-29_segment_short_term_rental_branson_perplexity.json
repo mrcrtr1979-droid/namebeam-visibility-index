@@ -1,0 +1,98 @@
+{
+ "check_id": "NB-CZ-API_2026-11-29_segment_short_term_rental_branson_perplexity",
+ "date_utc": "2026-11-29",
+ "business": "SEGMENT: short-term rental, Branson",
+ "niche": "short-term rental / Airbnb",
+ "market": "Branson MO",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Where should I stay in Branson Missouri, an Airbnb or a hotel, and which specific places are best?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_4ea6e7e9-bd2c-459c-b787-1e9d4e5d45c6",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00114,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00141,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00519
+   },
+   "input_tokens": 5113,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4557,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 563,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5676
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Short answer",
+  "Highway 76 Strip",
+  "Branson Landing / downtown",
+  "Indian Point / Table Rock Lake",
+  "Lodge of the Ozarks",
+  "Hilton Promenade at Branson Landing",
+  "Marriott’s Willow Ridge Lodge",
+  "Grand Country Waterpark Resort",
+  "Vacation rentals",
+  "My default recommendation",
+  "Indian Point",
+  "Hilton Promenade",
+  "Willow Ridge Lodge",
+  "Thousand Hills",
+  "Green Mountain",
+  "Table Rock",
+  "Landing",
+  "Highway",
+  "The Strip",
+  "The Landing",
+  "Grand Country",
+  "Near the Strip",
+  "Marriott",
+  "Convenient",
+  "Indian Point/Table Rock Lake",
+  "Willow Ridge"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "b403dc937a7611f7feffa0fea05c43640852c0f80fb1a13c9caec186525a4d8e",
+ "answer_chars": 2190,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "50b736d2a796c97efd7871fa3e276e0c869fabff84cf61f2ab9d2cb5f7dc5be7",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

@@ -1,0 +1,92 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-11-29_segment_roofing_denver_perplexity",
+ "date_utc": "2026-11-29",
+ "business": "SEGMENT: roofing, Denver",
+ "niche": "residential roofing",
+ "market": "Denver CO",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My roof has hail damage in Denver. Which specific roofing companies should I call, and why?",
+ "q1_prompt_text": "Who is the best roofer in Denver for hail damage repair?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_5b092378-d5e2-436d-958b-fe44d5f09407",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00108,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00131,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00503
+   },
+   "input_tokens": 4877,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4324,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 523,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5400
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Red Hawk Roofing",
+  "Denver: (720) 771-8921",
+  "Metro City Roofing",
+  "Precise Roofing",
+  "PRQ Exteriors",
+  "Front Range. Its",
+  "Serves Denver",
+  "Colorado. The Colorado Roofing Association",
+  "In Colorado",
+  "Front Range",
+  "Denver-area",
+  "The Colorado Roofing Association",
+  "Colorado Roofing Association",
+  "Roofing Association",
+  "Colorado Roofing"
+ ],
+ "engine_stated_criteria": [
+  "the adjuster assesses the claim and you choose the roofer"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "70ae8d01fdba318ba75ee47e8837332ae91ff84f35ae151d649e3a74f153732c",
+ "answer_chars": 2174,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "5afd59d089917b09d16282b4e1c9c5f885c3e51e5ea2154487ed3512bfb11b9c",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

@@ -1,0 +1,95 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-11-29_segment_orthodontists_charlotte_perplexity",
+ "date_utc": "2026-11-29",
+ "business": "SEGMENT: orthodontists, Charlotte",
+ "niche": "orthodontists",
+ "market": "Charlotte NC",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need braces or Invisalign in Charlotte. Which specific orthodontists should I call, and why?",
+ "q1_prompt_text": "Who is the best orthodontist in Charlotte for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_82d1969a-6ad2-4ba3-8c47-9b6be2a8a0bc",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00112,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00169,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00545
+   },
+   "input_tokens": 5015,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4462,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 677,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5692
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Harris Orthodontics",
+  "Webb & Goldsmith Orthodontics",
+  "Bond Orthodontics",
+  "Mockaitis Orthodontics",
+  "Quimby & Collins Orthodontics",
+  "Lineberger Orthodontics",
+  "My shortlist",
+  "Offers",
+  "Invisalign",
+  "American Board of Orthodontics",
+  "One Charlotte-area",
+  "Webb",
+  "Goldsmith Orthodontics",
+  "ABO-certified",
+  "Dr. Bond",
+  "Collins Orthodontics",
+  "SouthPark",
+  "South Charlotte",
+  "Dr. Christopher Harris",
+  "American Board of Orthodontics (ABO)"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "c70342353d3acaab3d6ceb4e46fabf6076f5ebced0bf2f298c460f88796c8aab",
+ "answer_chars": 2550,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "59c966a8308f8d26ae9c12281a44f040f816b3c993746cb81fe50427596e9aee",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

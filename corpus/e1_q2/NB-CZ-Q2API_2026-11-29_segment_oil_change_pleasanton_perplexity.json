@@ -1,0 +1,89 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-11-29_segment_oil_change_pleasanton_perplexity",
+ "date_utc": "2026-11-29",
+ "business": "SEGMENT: oil change, Pleasanton",
+ "niche": "oil change shops",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My car needs an oil change in Pleasanton. Which specific oil change shops should I call, and why?",
+ "q1_prompt_text": "Where is the best place to get an oil change in Pleasanton CA?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_bcd6f0c7-0683-4360-93e0-50300a155ef7",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00096,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00093,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00453
+   },
+   "input_tokens": 4380,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 3824,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 373,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 4753
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Pleasanton, California",
+  "SpeeDee Oil Change & Auto Service",
+  "Big Brand Tire & Service",
+  "Tire Choice Auto Service Centers",
+  "Autotron Service Center",
+  "SpeeDee Oil Change",
+  "Auto Service",
+  "Mission Dr. A",
+  "Big Brand Tire",
+  "Old Santa Rita Rd. Another",
+  "Rosewood Rd. Offers",
+  "F Washington St. A",
+  "SpeeDee",
+  "Tire Choice"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "3489ac43129a3c461ecd43be99f9d9ad22c542017958cccb6186e0ca6ce811e6",
+ "answer_chars": 1210,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "3b63be722e1068db2466cf74da63f6d2bea3f4b8390df8144dea4542a0ff53f2",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

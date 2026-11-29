@@ -1,0 +1,76 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-11-29_segment_hvac_houston_openai",
+ "date_utc": "2026-11-29",
+ "business": "SEGMENT: HVAC, Houston",
+ "niche": "hvac repair and replacement",
+ "market": "Houston TX",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My AC needs repair in Houston. Which specific HVAC companies should I call, and why?",
+ "q1_prompt_text": "Who is the best HVAC company in Houston for AC repair?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Epfm1p3Er6qdUFaCpmDNeo4sCRn6O",
+  "usage": {
+   "prompt_tokens": 24,
+   "completion_tokens": 1446,
+   "total_tokens": 1470,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 512,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Air Tech of Houston",
+  "The Lee Thompson Company",
+  "John Moore Services",
+  "Watch for",
+  "Abacus Plumbing, Air Conditioning & Electrical",
+  "Richmond’s Air",
+  "John Moore",
+  "Abacus",
+  "Texas HVAC license",
+  "Texas Department of Licensing and Regulation (TDLR)",
+  "Houston ZIP code",
+  "Good Houston-area",
+  "HVAC-focused",
+  "Longtime Houston HVAC",
+  "Large Houston-area",
+  "Watch",
+  "Abacus Plumbing",
+  "Air Conditioning",
+  "HVAC-only",
+  "My AC",
+  "Texas HVAC",
+  "Air Conditioning and Refrigeration Contractor",
+  "Houston ZIP",
+  "AC repair",
+  "Houston HVAC",
+  "West Houston"
+ ],
+ "engine_stated_criteria": [
+  "If the system is completely dead and you need cooling today",
+  "If someone says you need a new system",
+  "why refrigerant was low"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For a Houston AC repair, I’d call **three companies—not just one**—so you can compare the diagnosis, repair scope, and price before authorizing major work.\n\n### Good Houston-area companies to try\n\n1. **Air Tech of Houston**\n   - **Why call:** A long-established, HVAC-focused local company rather than a general plumbing/electrical conglomerate. Good first call if you want a technician who is primarily focused on air-conditioning diagnosis and repair.\n   - **Best for:** Standard residential AC problems, second opinions, maintenance, and repair-versus-replace decisions.\n\n2. **The Lee Thompson Company**\n   - **Why call:** Longtime Houston HVAC provider with experience in the area’s heat, humidity, ductwork, and high cooling loads. A sensible option for a thorough diagnostic visit and ongoing maintenance.\n   - **Best for:** Older systems, airflow/duct concerns, recurring failures, or if you want a company likely to explain repair options in detail.\n\n3. **John Moore Services**\n   - **Why call:** Large Houston-area operation with broad dispatch capacity and emergency-service availability. This is useful if your AC is completely down during a hot spell and speed matters.\n   - **Best for:** Urgent/no-cooling calls, after-hours needs, and cases where AC trouble may overlap with electrical, drain, or plumbing issues.\n   - **Watch for:** Larger service companies can have higher overhead, so get a competing quote for expensive repairs.\n\n4. **Abacus Plumbing, Air Conditioning & Electrical**\n   - **Why call:** Another large Houston provider with broad service coverage, financing options, and the ability to address HVAC plus electrical issues if needed.\n   - **Best for:** Fast scheduling, emergency service, or repairs that may involve breakers, condensate drains, or thermostat/electrical problems.\n   - **Watch for:** As with any large company, compare major-repair or replacement recommendations with an HVAC-only contractor.\n\n5. **Richmond’s Air**\n   - **Why call:** A useful option especially for **west Houston, Katy, Cypress, and nearby areas**, where a more locally oriented HVAC company may offer a more personal service experience.\n   - **Best for:** Homeowners who prefer a smaller/local HVAC contractor and want a second or third estimate.\n\n## My practical call order\n\n- **If the system is completely dead and you need cooling today:**  \n  Call **John Moore** or **Abacus** first, then get a follow-up estimate from **Air Tech of Houston** or **The Lee Thompson Company** before approving a costly repair.\n\n- **If it’s cooling poorly, freezing up, leaking water, or cycling on/off:**  \n  Start with **Air Tech of Houston** and **The Lee Thompson Company**. These are the situations where a careful diagnosis matters more than fastest dispatch.\n\n- **If someone says you need a new system:**  \n  Get **at least two additional quotes**. In Houston, a replacement recommendation should include a proper load calculation, system size, efficiency options, duct/airflow assessment, warranty terms, and permit discussion—not just “your unit is old.”\n\n## What to ask when you call\n\nUse this short script:\n\n> “My AC is [not cooling / blowing warm air / leaking / frozen / not turning on]. What is your diagnostic fee, is it credited toward repair, do you provide a written estimate before work, and can you give me the technician’s diagnosis and refrigerant readings if applicable?”\n\nAlso ask:\n\n- Is the company’s **Texas HVAC license** active? Verify it through the **Texas Department of Licensing and Regulation (TDLR)** Air Conditioning and Refrigeration Contractor lookup.\n- Is the diagnostic fee applied to the repair?\n- Is there an after-hours surcharge?\n- What warranty applies to the repair and parts?\n- Will they provide a written quote before replacing a compressor, evaporator coil, capacitor, blower motor, or entire system?\n\n## One important Houston-specific caution\n\nDo not authorize an expensive refrigerant recharge or coil replacement without understanding **why refrigerant was low**. Refrigerant is in a sealed system; if it is low, there is generally a leak. A good contractor should discuss leak testing and repair options rather than repeatedly “topping it off.”\n\nIf you share your **Houston ZIP code**, whether the unit is **completely off or just not cooling**, and whether it is a **central split system, heat pump, or mini-split**, I can narrow this to the best companies closest to you and tell you what the likely problem may be.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

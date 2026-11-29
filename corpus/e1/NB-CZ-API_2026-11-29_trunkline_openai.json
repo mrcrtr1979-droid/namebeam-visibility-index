@@ -1,0 +1,51 @@
+{
+ "check_id": "NB-CZ-API_2026-11-29_trunkline_openai",
+ "date_utc": "2026-11-29",
+ "business": "Trunkline",
+ "niche": "honest crypto education",
+ "market": "US nationwide",
+ "row_type": "business",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best plain-English crypto education site for beginners that shows real numbers and publishes its losses?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Epf7cZvvtqa7b5whoAyYRuQpPe3lz",
+  "usage": {
+   "prompt_tokens": 26,
+   "completion_tokens": 1823,
+   "total_tokens": 1849,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1464,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Finematics",
+  "Limitation",
+  "Kraken Learn",
+  "Coinbase Learn",
+  "CoinGecko",
+  "CoinMarketCap",
+  "DeFiLlama",
+  "Bitcoin"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "There isn’t a reputable all-in-one crypto education site I’d confidently call “the best” that also publishes a complete, independently verifiable profit-and-loss record. That combination is rare—and many “transparent” crypto educators show selected losing trades while hiding the full portfolio, token compensation, or deleted calls.\n\n**Best beginner education pick:** **Finematics**  \n- Very clear, visual, plain-English explanations of Bitcoin, Ethereum, DeFi, wallets, staking, lending, and risks.  \n- Generally educational rather than hype-driven.  \n- **Limitation:** it does not present itself as a public, audited trading track record or publish a full personal P&L.\n\n**Best approach if loss transparency matters most:** don’t rely on an educator’s claimed returns. Prefer people who provide all of the following:\n1. Time-stamped entries made *before* the outcome is known.  \n2. Full position size, entry price, exits, fees, and current holdings—not just winning calls.  \n3. Clear separation of realized vs. unrealized gains/losses.  \n4. Disclosure of token allocations, sponsorships, affiliate links, and paid promotions.  \n5. Ideally, verifiable wallet addresses or read-only exchange records—while recognizing that wallet verification still may not show their whole portfolio.\n\nFor a beginner, I’d use **Finematics** for concepts, **Kraken Learn** or **Coinbase Learn** for basic operational guidance, and public data sources such as **CoinGecko**, **CoinMarketCap**, and **DeFiLlama** for numbers. Treat any educator’s published portfolio or loss history as anecdotal, not proof of skill.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}
