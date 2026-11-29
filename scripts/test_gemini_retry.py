@@ -190,6 +190,19 @@ def test_second_pass_skips_non_transient_failures():
         assert asked == []
 
 
+def test_spending_cap_does_not_fall_through_to_another_rail():
+    calls = []
+    def post(url, headers=None, json=None, timeout=None):
+        calls.append(url)
+        return Resp(429, CAP_429)
+    engines._gemini_slept[0] = 0.0
+    engines._gemini_last_call.clear()
+    rails = [("studio_free", "https://free/m?key=A", {}), ("studio_paid", "https://paid/m?key=B", {})]
+    ok, text, sources, err = engines.call_gemini("q", _post=post, _sleep=lambda s: None, _now=lambda: 1000.0, _rails=rails)
+    assert ok is False and "spending cap" in err.casefold()
+    assert all("paid" not in u for u in calls)     # the cap stops the chain; no second rail is billed
+
+
 if __name__ == "__main__":
     fails = 0
     for name, f in sorted(globals().items()):

@@ -921,10 +921,6 @@ def run_second_pass(rows, engines, date_utc, names, variant=1):
     (asked, recovered). Never touches an OK cell."""
     asked = recovered = 0
     stopped = set()
-    if variant == 2:
-        _GEMINI_Q2_BLOCKED[0] = False
-        _GEMINI_Q2_CALLS[0] = 0
-        _GEMINI_Q2_CAP[0] = None
     for br in rows:
         only = br.get("engines")
         for name in names:
@@ -1249,9 +1245,7 @@ def _end_of_run_second_pass(roster_all, engines, date_utc, rerun):
     names = [n.strip() for n in (os.environ.get("E1_SECOND_PASS_ENGINES") or "gemini").split(",") if n.strip()]
     try:
         asked, rec = run_second_pass(roster_all, engines, date_utc, names, 1)
-        q2_rows, _ = load_q2_rows(roster_all)
-        a2, r2 = run_second_pass(q2_rows or [], engines, date_utc, names, 2)
-        print("second pass: asked %d (recovered %d) in prompt_1, asked %d (recovered %d) in q2" % (asked, rec, a2, r2))
+        print("second pass: asked %d (recovered %d) in prompt_1" % (asked, rec))
     except Exception as exc:
         print("second pass aborted: %s: %s" % (type(exc).__name__, exc))
 

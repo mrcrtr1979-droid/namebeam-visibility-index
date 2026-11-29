@@ -382,7 +382,7 @@ def _gemini_attempts(url, headers, prompt_text, model, post, sleep, now, rand=No
                     wait = delay + 2.0 + GEMINI_JITTER_FRAC * (rand or random.random)() * delay
                 else:
                     wait = None   # no RetryInfo in the body: as before, logged as QUOTA without a wait
-            elif r.status_code in (500, 502, 503, 504):
+            elif 500 <= r.status_code < 600:
                 last = "gemini HTTP %s tries=%d: %s" % (r.status_code, attempt, r.text[:300])
                 wait = _gemini_backoff(attempt, rand)
             else:
@@ -411,7 +411,7 @@ def call_gemini(prompt_text, _post=None, _sleep=None, _now=None, question_id=Non
         LAST_CALL_META["gemini"]["rail"] = name
         if ok:
             return True, text, sources, ""
-        if status not in GEMINI_FALLTHROUGH:
+        if status not in GEMINI_FALLTHROUGH or (status == 429 and "spending cap" in err.casefold()):
             break
     return False, "", [], err
 
