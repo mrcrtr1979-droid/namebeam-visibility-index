@@ -1,0 +1,63 @@
+{
+ "check_id": "NB-CZ-API_2026-11-30_segment_str_host_tooling_gemini",
+ "date_utc": "2026-11-30",
+ "business": "SEGMENT: STR host tooling",
+ "niche": "short-term rental software",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best tool for an Airbnb host to set nightly pricing and analyze a market before buying?",
+ "engine": "gemini",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gemini-3.5-flash-lite",
+  "response_id": "OtYNa_u5Abjx0_gP5LLR4QQ",
+  "usage": {
+   "promptTokenCount": 20,
+   "candidatesTokenCount": 958,
+   "totalTokenCount": 978,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 20
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "requested_model": "gemini-3.5-flash-lite",
+  "rail": "studio_free"
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "AirDNA",
+  "PriceLabs",
+  "Rentalizer",
+  "Market Minder",
+  "Investment Explorer",
+  "Dynamic Pricing Algorithm",
+  "Market Dashboard",
+  "Portfolio Analytics",
+  "Wheelhouse",
+  "Phase 1 (Pre-Purchase)",
+  "Phase 2 (Post-Purchase/Operation)",
+  "Day-to-Day Management",
+  "Minimum Stay Rules",
+  "Length of Stay Discounts",
+  "Highly",
+  "Property Management Systems",
+  "Phase",
+  "Use",
+  "Market Dashboards",
+  "Use AirDNA",
+  "Minimum Stay",
+  "Once You Own"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "When it comes to both **managing/setting nightly pricing** for an existing listing and **analyzing a market before buying**, **AirDNA** and **PriceLabs** are the undisputed industry leaders. \n\nHowever, because these two tasks require slightly different data and workflows, the \"best\" tool depends on which phase of the journey you are in. \n\nHere is the breakdown of the best tools for each purpose, and the ultimate winner.\n\n---\n\n### 1. Best for Analyzing a Market *Before* Buying: **AirDNA**\nIf you are scouting a new location, evaluating a specific property, or trying to estimate annual revenue before making a down payment, **AirDNA** is the gold standard.\n\n*   **Key Features:**\n    *   **Rentalizer:** You plug in a specific address (or drop a pin), and it estimates the property's annual revenue, average daily rate (ADR), and occupancy rate based on historical data of comparable properties nearby.\n    *   **Market Minder:** Allows you to zoom out and look at entire cities or neighborhoods. You can see total active listings, seasonality trends, revenue percentiles (p50 vs. p90—crucial for seeing what top-performing hosts make), and supply/demand growth.\n    *   **Investment Explorer:** Helps you compare different cities or neighborhoods side-by-side to find the most profitable markets.\n*   **Pros:** Incredible macro-level data; user-friendly map interface; excellent for feasibility studies and business plans.\n*   **Cons:** It is purely an *analytical* tool. You cannot use AirDNA to automatically push pricing updates to your Airbnb calendar. \n*   **Cost:** Subscription-based, ranging from roughly $12 to over $100+ per month depending on the depth of the data and the number of markets you want to access.\n\n---\n\n### 2. Best for Setting Nightly Pricing (Day-to-Day Management): **PriceLabs**\nOnce you own the property and need to maximize your day-to-day revenue, **PriceLabs** is widely considered by professional hosts and property managers to be the best dynamic pricing tool on the market.\n\n*   **Key Features:**\n    *   **Dynamic Pricing Algorithm:** It automatically adjusts your nightly rates daily based on local demand, seasonality, day of the week, lead time, and local events (concerts, holidays, etc.).\n    *   **Market Dashboard:** While built for pricing, it includes \"Market Dashboards\" that let you analyze local competitor occupancy, future booking pacing, and historical trends.\n    *   **Minimum Stay Rules & Length of Stay Discounts:** Highly customizable rules (e.g., shorter minimum stays for last-minute bookings, longer stays further out).\n    *   **Portfolio Analytics:** Great for tracking your own listing's performance against the local market.\n*   **Pros:** Highly customizable (you have a lot of control over the algorithm using \"Customizations\"); flat-fee pricing (doesn't take a percentage of your revenue like Wheelhouse or some built-in tools); integrates seamlessly with Airbnb, VRBO, and major Property Management Systems (PMS).\n*   **Cons:** Steeper learning curve than AirDNA because there are so many settings and toggles.\n*   **Cost:** Flat monthly fee per listing (usually around $20/month per property, with volume discounts).\n\n---\n\n### The Honorable Mention: **Wheelhouse**\n*   **Best for:** Beginners who want a simpler, more automated pricing tool.\n*   **Why:** Wheelhouse does a similar job to PriceLabs, but its interface is often considered more intuitive. It also offers a unique pricing model where you can either pay a flat monthly fee or a percentage of your revenue (good for new hosts who want to risk less upfront).\n\n---\n\n### The Verdict: Which should you use?\n\nTo do it right, **use both at different stages:**\n\n1.  **Phase 1 (Pre-Purchase):** Use **AirDNA**. Spend a few dollars for a one-month subscription to analyze the neighborhoods you are considering. Run the \"Rentalizer\" on 10–20 potential properties to get a realistic range of potential revenue.\n2.  **Phase 2 (Post-Purchase/Operation):** Use **PriceLabs**. Connect it to your channel manager or Airbnb account the day you go live. Use its built-in market data to keep an eye on competitors, but let its algorithm handle your day-to-day pricing to ensure you never leave money on the table.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

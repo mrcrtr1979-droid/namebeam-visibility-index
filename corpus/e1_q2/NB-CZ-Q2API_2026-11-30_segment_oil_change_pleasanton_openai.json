@@ -1,0 +1,64 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-11-30_segment_oil_change_pleasanton_openai",
+ "date_utc": "2026-11-30",
+ "business": "SEGMENT: oil change, Pleasanton",
+ "niche": "oil change shops",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My car needs an oil change in Pleasanton. Which specific oil change shops should I call, and why?",
+ "q1_prompt_text": "Where is the best place to get an oil change in Pleasanton CA?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Eq2ZIimhDRO7yfOW62OCcaNm5nqqE",
+  "usage": {
+   "prompt_tokens": 28,
+   "completion_tokens": 1235,
+   "total_tokens": 1263,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 365,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Oil Changers – Pleasanton (Rosewood Drive area)",
+  "Jiffy Lube – Pleasanton (Santa Rita/Hopyard area)",
+  "Firestone Complete Auto Care – Pleasanton",
+  "Midas – Pleasanton",
+  "Oil Changers",
+  "Jiffy Lube",
+  "Firestone",
+  "Midas",
+  "Rosewood Drive",
+  "Santa Rita",
+  "Firestone Complete Auto Care",
+  "OEM-required",
+  "Your",
+  "European"
+ ],
+ "engine_stated_criteria": [
+  "Your brand’s Pleasanton-area dealership",
+  "Need it done quickly and your car has a straightforward oil requirement",
+  "Want a more careful look at an older car or have another concern"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For a routine oil change in Pleasanton, I’d call these shops first—depending on whether you value speed, price, or a more thorough inspection:\n\n1. **Oil Changers – Pleasanton (Rosewood Drive area)**\n   - **Best first call for:** Fast, walk-in oil changes.\n   - **Why:** They specialize in oil-change service rather than general repair, so they’re usually efficient and familiar with conventional, synthetic-blend, and full-synthetic services. Ask whether they carry the exact viscosity and manufacturer specification your car requires.\n   - **Ask about:** Total out-the-door price, filter brand, disposal fee, and whether they reset the maintenance reminder.\n\n2. **Jiffy Lube – Pleasanton (Santa Rita/Hopyard area)**\n   - **Best for:** Convenient hours and a familiar national-chain process.\n   - **Why:** Good option if you need a same-day appointment or want service records from a national chain. They commonly offer coupons, but compare the final price—not just the advertised starting price.\n   - **Ask about:** Whether the quoted price includes full synthetic oil, the correct oil quantity, tax/shop fees, and whether any upsells are optional.\n\n3. **Firestone Complete Auto Care – Pleasanton**\n   - **Best for:** An oil change plus a basic vehicle check.\n   - **Why:** Unlike a quick-lube-only shop, Firestone can handle small follow-up items if they find something real—such as worn wipers, a battery issue, tire wear, or a leak. This is useful if your car is older or you have a warning light/noise you want inspected at the same time.\n   - **Ask about:** Appointment availability, whether they use the OEM-required oil spec, and whether the inspection is complimentary.\n\n4. **Midas – Pleasanton**\n   - **Best for:** A service visit when you may also need brakes, tires, or maintenance diagnosed.\n   - **Why:** Similar to Firestone: less of a “ten-minute drive-through” option, but potentially better if you want someone to look beyond the oil change. It can be a sensible choice if you’ve noticed brake noise, vibrations, fluid leaks, or overdue maintenance.\n   - **Ask about:** Oil brand/specification, labor and shop fees, and whether they will provide a written estimate before doing any additional work.\n\n5. **Your brand’s Pleasanton-area dealership** — especially if your car is newer, under warranty, hybrid, European, or requires a specific oil approval\n   - **Best for:** Cars requiring unusual oil specifications or factory service documentation.\n   - **Why:** A dealer is often more expensive, but it is the lowest-risk option for vehicles needing a manufacturer-specific oil standard—for example certain BMW, Mercedes-Benz, VW/Audi, Toyota hybrid, Subaru, turbocharged, or diesel models. They can also apply open recalls and software updates during the visit.\n   - **Ask about:** Their oil-change package price, whether it includes tire rotation/inspection, and whether they have online service specials.\n\n### My practical recommendation\n- **Need it done quickly and your car has a straightforward oil requirement:** Call **Oil Changers** and **Jiffy Lube** for an out-the-door quote.\n- **Want a more careful look at an older car or have another concern:** Call **Firestone** or **Midas**.\n- **Your owner’s manual lists a manufacturer approval—not merely a viscosity—or the car is under warranty:** Call the **dealer** first.\n\n### What to say when you call\n> “I have a [year/make/model], about [mileage] miles. It requires [oil viscosity/spec from the oil cap or owner’s manual]. What is your **total out-the-door price** including oil, filter, tax, disposal, and any shop fees? Do you have that exact oil specification in stock, and how soon can you take me?”\n\nDo not authorize flushes, additives, air filters, cabin filters, or wipers just because they are recommended at the counter unless you know they are due or can inspect the old part. The most important thing is using the **correct oil specification and quantity**, not the shop’s upsell package.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

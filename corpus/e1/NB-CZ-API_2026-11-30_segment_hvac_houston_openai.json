@@ -1,0 +1,53 @@
+{
+ "check_id": "NB-CZ-API_2026-11-30_segment_hvac_houston_openai",
+ "date_utc": "2026-11-30",
+ "business": "SEGMENT: HVAC, Houston",
+ "niche": "hvac repair and replacement",
+ "market": "Houston TX",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best HVAC company in Houston for AC repair?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Eq0BapSTy8B4sMys8Rv1UaywyHepA",
+  "usage": {
+   "prompt_tokens": 18,
+   "completion_tokens": 533,
+   "total_tokens": 551,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 305,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Air Tech of Houston",
+  "John Moore Services",
+  "Village Plumbing & Air",
+  "Mission Air Services",
+  "Texas Department of Licensing and Regulation (TDLR)",
+  "Houston AC-repair",
+  "Houston-area",
+  "Village Plumbing",
+  "AC repair",
+  "John Moore"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "There isn’t one objectively “best” Houston AC-repair company—availability, your neighborhood, system brand, and the specific failure matter—but **Air Tech of Houston** is a strong company to call first for residential AC repair, especially if you want an established local HVAC specialist rather than a plumbing-first chain.\n\nAlso worth comparing for a same-day quote:\n\n- **John Moore Services** — large Houston-area provider; useful for urgent scheduling and broad coverage.\n- **Village Plumbing & Air** — established option for HVAC service and maintenance plans.\n- **Mission Air Services** — another Houston-area company commonly considered for residential HVAC work.\n\nBefore approving a repair, get a written diagnosis and price from at least two companies if the repair is expensive. Verify that the technician/company is licensed through the **Texas Department of Licensing and Regulation (TDLR)**, ask whether the diagnostic fee is applied to the repair, and request the part number and warranty in writing.\n\nFor a typical no-cool call, avoid companies that immediately push full replacement without documenting refrigerant readings, electrical tests, or the failed component.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

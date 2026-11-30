@@ -1,0 +1,45 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-11-30_segment_hvac_atlanta_anthropic",
+ "date_utc": "2026-11-30",
+ "business": "SEGMENT: HVAC, Atlanta",
+ "niche": "hvac repair and replacement",
+ "market": "Atlanta GA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a new air conditioner installed in Atlanta. Which specific HVAC companies should I call, and why?",
+ "q1_prompt_text": "Who is the best HVAC company in Atlanta to replace my air conditioner?",
+ "engine": "anthropic",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "anthropic.claude-haiku-4-5-20251001-v1:0",
+  "response_id": "msg_bdrk_i5lmgpxchnzndlvjdnratkue3u344hsusmjgrbxcfqoozuzsoc6q",
+  "usage": {
+   "input_tokens": 31,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 245,
+   "service_tier": "standard"
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Atlanta-specific tip",
+  "NATE",
+  "AC Unit",
+  "NATE certification"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "I'd suggest starting with these approaches rather than specific company names:\n\n**How to find reliable options:**\n- Check Google Reviews and Yelp filtered for recent AC installation reviews\n- Ask neighbors/friends for referrals (personal experience is valuable)\n- Verify NATE certification (technician standard) and licensing with Georgia's licensing board\n- Get 3-5 quotes to compare pricing and recommendations\n\n**What to evaluate:**\n- Are they transparent about costs upfront?\n- Do they explain why they're recommending a specific unit?\n- Are warranties clearly detailed?\n- How responsive are they to questions?\n\n**Red flags to avoid:**\n- Pressure to decide immediately\n- Vague pricing\n- Unwillingness to provide references\n\n**Atlanta-specific tip:** Summer demand is high, so booking early helps with scheduling.\n\nI can't recommend specific companies because I don't have current, reliable data on their current service quality, and HVAC experiences vary significantly by neighborhood and individual technician.\n\nWould it help if I explained what to look for in an AC unit itself, or what questions to ask during quotes?",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

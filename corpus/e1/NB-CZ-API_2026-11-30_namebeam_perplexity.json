@@ -1,0 +1,78 @@
+{
+ "check_id": "NB-CZ-API_2026-11-30_namebeam_perplexity",
+ "date_utc": "2026-11-30",
+ "business": "Namebeam",
+ "niche": "ai visibility checks",
+ "market": "US nationwide",
+ "row_type": "business",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best service to check if AI engines like ChatGPT recommend my small business?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_b53679c1-0ce9-48a4-8091-a26eeb351f31",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00128,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00073,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00465
+   },
+   "input_tokens": 5662,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 5110,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 290,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5952
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "BrightLocal’s Local AI Visibility tracker",
+  "Local Falcon",
+  "BrightLocal",
+  "Local AI Visibility",
+  "Local SEO",
+  "Local AI Visibility Tracker"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "8564bc39af63227ee924632c6ddd07e99f7ab64c3899fd84cb33fb7390eb4258",
+ "answer_chars": 1022,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "f1f07cdf2e38db1d8537caac494f0f72fecaaadc9c29fa939ea0ae3aa405cb4b",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

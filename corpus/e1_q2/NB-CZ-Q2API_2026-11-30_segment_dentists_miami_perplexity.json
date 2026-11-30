@@ -1,0 +1,94 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-11-30_segment_dentists_miami_perplexity",
+ "date_utc": "2026-11-30",
+ "business": "SEGMENT: dentists, Miami",
+ "niche": "dentists",
+ "market": "Miami FL",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a dental implant in Miami. Which specific dental practices should I call, and why?",
+ "q1_prompt_text": "Who is the best dentist in Miami for a dental implant?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_5769c2f4-d04e-47bb-b3d8-99c99926044e",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00105,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00175,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00544
+   },
+   "input_tokens": 4739,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4186,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 698,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5437
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Sharp Dentistry & Associates — Coconut Grove",
+  "Dr. Bruno Sharp, a board-certified prosthodontist",
+  "Address",
+  "Website",
+  "Gallardo Periodontics & Implant Dentistry — Miami",
+  "Sharp Dentistry",
+  "Coconut Grove",
+  "Dr. Bruno Sharp",
+  "S. Bayshore Drive",
+  "Dr. Sharp",
+  "Gallardo Periodontics",
+  "Implant Dentistry",
+  "Love Your Jaws",
+  "Sunshine Smiles Dental Clinic",
+  "West Kendall",
+  "Dr. Andy Contino"
+ ],
+ "engine_stated_criteria": [
+  "Love Your Jaws — Miami",
+  "When you call, ask each office for"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "84d9aef6d98b132f3c958c20876053dbc9f31388ed7ada8184c27c865ac8b38f",
+ "answer_chars": 2678,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "1dee541c314536a0ba2edbcb5e29663382bca9cf623d1412e53326c159712e12",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

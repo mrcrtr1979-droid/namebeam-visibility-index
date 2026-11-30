@@ -1,0 +1,80 @@
+{
+ "check_id": "NB-CZ-API_2026-11-30_segment_dentists_miami_perplexity",
+ "date_utc": "2026-11-30",
+ "business": "SEGMENT: dentists, Miami",
+ "niche": "dentists",
+ "market": "Miami FL",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best dentist in Miami for a dental implant?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_e93a2f1a-906c-463f-82d0-9529f9341e4e",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.0015,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00071,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00485
+   },
+   "input_tokens": 6527,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 5981,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 283,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 6810
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Dr. Todd Barsky in South Miami",
+  "Dr. Todd Barsky",
+  "South Miami",
+  "Practice",
+  "Dr. Bruno Sharp",
+  "Sharp Dentistry",
+  "Coconut Grove",
+  "American College of Prosthodontists"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "93bcb64c0f4a05220a836699e032f6ac2d3488f588d8185b63c0226b5cef2705",
+ "answer_chars": 927,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "b0a90e182cacc84bc1da8f8e8fb74a26e5b7d62855f18dd45289f039cbb1868a",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

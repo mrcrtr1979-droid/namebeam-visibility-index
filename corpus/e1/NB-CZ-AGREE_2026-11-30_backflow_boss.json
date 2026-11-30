@@ -1,0 +1,125 @@
+{
+ "check_id": "NB-CZ-AGREE_2026-11-30_backflow_boss",
+ "date_utc": "2026-11-30",
+ "business": "Backflow Boss",
+ "row_type": "agreement",
+ "prompt_text": "Who does backflow testing and repair near Liberty MO?",
+ "engines_compared": [
+  "anthropic",
+  "openai",
+  "perplexity"
+ ],
+ "engines_usable": 3,
+ "pairs": [
+  {
+   "terser_names": [
+    "Liberty",
+    "Kansas City",
+    "City of Liberty Water",
+    "Public Works",
+    "Liberty MO",
+    "Liberty Missouri"
+   ],
+   "verbose_names": [
+    "Liberty",
+    "Website",
+    "CertPro Plumbing",
+    "A.B. May",
+    "Serves Liberty",
+    "Mr. Plumber",
+    "Lists Liberty",
+    "Missouri DNR-certified"
+   ],
+   "extraction_suspect": false,
+   "suspect_note": "",
+   "engine_a": "perplexity",
+   "engine_b": "openai",
+   "named_by_a": true,
+   "named_by_b": false,
+   "naming_disagreement": true,
+   "terser_engine": "openai",
+   "terser_entity_count": 6,
+   "verbose_entity_count": 8,
+   "containment_pct": 66.7,
+   "shared_count": 4,
+   "answer_chars_a": 988,
+   "answer_chars_b": 1436,
+   "zero_shared": false
+  },
+  {
+   "terser_names": [
+    "Liberty",
+    "Website",
+    "CertPro Plumbing",
+    "A.B. May",
+    "Serves Liberty",
+    "Mr. Plumber",
+    "Lists Liberty",
+    "Missouri DNR-certified"
+   ],
+   "verbose_names": [
+    "Backflow Testing",
+    "Repair Near Liberty",
+    "Local Options",
+    "Liberty MO",
+    "Kansas City",
+    "Since Liberty",
+    "Contact Liberty's",
+    "Search Tips",
+    "Angie's List"
+   ],
+   "extraction_suspect": false,
+   "suspect_note": "",
+   "engine_a": "perplexity",
+   "engine_b": "anthropic",
+   "named_by_a": true,
+   "named_by_b": false,
+   "naming_disagreement": true,
+   "terser_engine": "perplexity",
+   "terser_entity_count": 8,
+   "verbose_entity_count": 9,
+   "containment_pct": 12.5,
+   "shared_count": 1,
+   "answer_chars_a": 988,
+   "answer_chars_b": 1144,
+   "zero_shared": false
+  },
+  {
+   "terser_names": [
+    "Liberty",
+    "Kansas City",
+    "City of Liberty Water",
+    "Public Works",
+    "Liberty MO",
+    "Liberty Missouri"
+   ],
+   "verbose_names": [
+    "Backflow Testing",
+    "Repair Near Liberty",
+    "Local Options",
+    "Liberty MO",
+    "Kansas City",
+    "Since Liberty",
+    "Contact Liberty's",
+    "Search Tips",
+    "Angie's List"
+   ],
+   "extraction_suspect": false,
+   "suspect_note": "",
+   "engine_a": "openai",
+   "engine_b": "anthropic",
+   "named_by_a": false,
+   "named_by_b": false,
+   "naming_disagreement": false,
+   "terser_engine": "openai",
+   "terser_entity_count": 6,
+   "verbose_entity_count": 9,
+   "containment_pct": 50.0,
+   "shared_count": 3,
+   "answer_chars_a": 1436,
+   "answer_chars_b": 1144,
+   "zero_shared": false
+  }
+ ],
+ "method_note": "Directional containment, NOT set overlap. Set overlap has a ceiling set by verbosity: if one engine names 27 companies and the other names 8, perfect agreement still caps Jaccard near 30 percent. Entities are extracted ORTHOGRAPHICALLY (capitalisation), not from bolding, because engines bold to their own taste. Matching is mechanical and reproducible; errors run toward under-counting agreement, so the true figure is more likely higher than reported than lower."
+}
