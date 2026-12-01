@@ -45,8 +45,32 @@ import threading
 # without a commit. Sizing: the 20 successful runs read on 2026-11-09 took 63 to 163 minutes end
 # to end; the workflow step timeout is 200 minutes; this run budget leaves time for the commit.
 CALL_BUDGET_S = float(os.environ.get("E1_CALL_BUDGET_S", "").strip() or 300)
-RUN_BUDGET_MIN = float(os.environ.get("E1_RUN_BUDGET_MIN", "").strip() or 170)
+def _minutes_from_env(name, default):
+    """Minutes from a repo variable; blank or unreadable (a typo such as 40m) means the default, so a bad
+    value can never stop e1 from starting."""
+    raw = os.environ.get(name, "").strip()
+    try:
+        v = float(raw) if raw else float(default)
+    except ValueError:
+        print("WARNING: %s=%r is not a number of minutes; using %s" % (name, raw, default))
+        return float(default)
+    return v if v == v and v >= 0 else float(default)
+
+
+TOTAL_CAP_MIN = 210    # e1 + q2 never plan past this; the workflow step timeouts (225) sit above it
+Q2_FLOOR_MIN = 10      # e1 may be raised by variable only as far as leaves q2 this much
+RUN_BUDGET_MIN = min(_minutes_from_env("E1_RUN_BUDGET_MIN", 170), TOTAL_CAP_MIN - Q2_FLOOR_MIN)
+# J1201-12 (2026-12-01): q2 has its OWN clock. RUN_BUDGET_MIN above is the e1 (prompt_1) clock and is
+# unchanged; it is measured from process start and the second pass below also spends it. The q2 clock is
+# measured from the moment the q2 pass starts, so a slow or exhausted e1 pass can no longer starve q2
+# (2026-11-23 run 45234912078: q2 "ok 13, failed or blocked 191", 189 of them unasked budget skips).
+# E1_Q2_BUDGET_MIN tunes it without a commit. Worst case wall time is RUN_BUDGET_MIN + Q2_BUDGET_MIN
+# (every call is clipped to the clock that is left); both workflows keep their step and job timeouts
+# above that sum plus the persistence steps (scripts/test_e1_q2_clock.py checks it).
+Q2_BUDGET_MIN = min(_minutes_from_env("E1_Q2_BUDGET_MIN", 40), max(0.0, TOTAL_CAP_MIN - RUN_BUDGET_MIN))
 _RUN_T0 = [time.monotonic()]
+_Q2_T0 = [None]                # set when the q2 pass starts (or at its first call)
+_BUDGET_SKIPS = {1: 0, 2: 0}   # cells not asked, or cut short, because their own clock was spent
 DRY_RUN = str(os.environ.get("E1_DRY_RUN", "")).strip().lower() in ("1", "true", "yes", "on")
 GAZETTEER_DIR = "corpus/e1"   # the gazetteer always reads the real public record
 
@@ -473,8 +497,20 @@ def _note_gemini_quota(engine, err, variant=1):
 
 
 def run_budget_left_s():
-    """Seconds left in the run budget (negative once spent)."""
+    """Seconds left in the e1 (prompt_1) run budget (negative once spent)."""
     return RUN_BUDGET_MIN * 60.0 - (time.monotonic() - _RUN_T0[0])
+
+
+def q2_budget_left_s():
+    """Seconds left on the q2 clock, which starts when q2 starts (negative once spent)."""
+    if _Q2_T0[0] is None:
+        _Q2_T0[0] = time.monotonic()
+    return Q2_BUDGET_MIN * 60.0 - (time.monotonic() - _Q2_T0[0])
+
+
+def clock_left_s(variant=1):
+    """Seconds left on the clock a cell of this variant runs on: q2 (variant 2) its own, else e1."""
+    return q2_budget_left_s() if variant == 2 else run_budget_left_s()
 
 
 def _call_with_deadline(fn, prompt, seconds):
@@ -515,6 +551,8 @@ def run_engine(business_row, engine, fn, date_utc, supersedes=None, variant=1, s
     _engines.CURRENT_QUESTION_ID[0] = slug if variant != 2 else slug + "_q2"
     prompt = business_row["prompt_2"] if variant == 2 else business_row["prompt_1"]
     skipped = False
+    budget_cut = False
+    timeout = CALL_BUDGET_S
     skip_note = ""
     _t0 = time.monotonic()
     if variant == 2 and engine == "gemini" and _GEMINI_Q2_BLOCKED[0]:
@@ -529,18 +567,35 @@ def run_engine(business_row, engine, fn, date_utc, supersedes=None, variant=1, s
         skip_note = "gemini q2 call cap for this run reached"
         ok, text, sources = False, "", []
         err = "QUOTA: gemini q2 not asked, the per-run q2 Gemini call cap (the q2 roster size) was reached"
-    elif run_budget_left_s() <= 0:
+    elif clock_left_s(variant) <= 0:
         # LB-20 (2026-11-09): the run budget is spent; this cell is not asked and is written FAILED so
-        # the only_failed rerun can ask it later. Never a fabricated answer.
+        # the only_failed rerun can ask it later. Never a fabricated answer. J1201-12: a q2 cell is
+        # judged by the q2 clock and says so; an e1 cell by the e1 clock.
         skipped = True
-        skip_note = "run budget exhausted before this cell was asked"
+        _BUDGET_SKIPS[2 if variant == 2 else 1] += 1
+        if variant == 2:
+            skip_note = "q2 budget exhausted before this cell was asked"
+            err = ("TIMEOUT_BUDGET: q2 budget of %d min exhausted before this cell was asked "
+                   "(E1_Q2_BUDGET_MIN); re-ask with only_engines plus only_failed" % int(Q2_BUDGET_MIN))
+        else:
+            skip_note = "run budget exhausted before this cell was asked"
+            err = ("TIMEOUT_BUDGET: run budget of %d min exhausted before this cell was asked "
+                   "(E1_RUN_BUDGET_MIN); re-ask with only_engines plus only_failed" % int(RUN_BUDGET_MIN))
         ok, text, sources = False, "", []
-        err = ("TIMEOUT_BUDGET: run budget of %d min exhausted before this cell was asked "
-               "(E1_RUN_BUDGET_MIN); re-ask with only_engines plus only_failed" % int(RUN_BUDGET_MIN))
     else:
         if variant == 2 and engine == "gemini":
             _GEMINI_Q2_CALLS[0] += 1
-        ok, text, sources, err = _call_with_deadline(fn, prompt, CALL_BUDGET_S)
+        # J1201-12: a call never runs past the clock it belongs to, so one slow answer cannot overrun
+        # either clock; a call cut by the clock (not by the per-call budget) is a budget row.
+        timeout = min(CALL_BUDGET_S, clock_left_s(variant))
+        ok, text, sources, err = _call_with_deadline(fn, prompt, timeout)
+        if not ok and str(err or "").startswith("TIMEOUT:") and timeout < CALL_BUDGET_S:
+            budget_cut = True
+            _BUDGET_SKIPS[2 if variant == 2 else 1] += 1
+            err = ("TIMEOUT_BUDGET: %s budget of %d min ended while this cell was being asked (%s); "
+                   "re-ask with only_engines plus only_failed"
+                   % (("q2", int(Q2_BUDGET_MIN), "E1_Q2_BUDGET_MIN") if variant == 2
+                      else ("run", int(RUN_BUDGET_MIN), "E1_RUN_BUDGET_MIN")))
     _latency = time.monotonic() - _t0
     # Forward-only audit fields: which model the provider says it served, the
     # response id and usage (Perplexity since 2026-09-28, also its search-result
@@ -548,8 +603,8 @@ def run_engine(business_row, engine, fn, date_utc, supersedes=None, variant=1, s
     # both OK and failed rows; empty when the body never parsed.
     if skipped:
         row["engine_meta"] = {"skipped": skip_note}
-    elif str(err or "").startswith("TIMEOUT:"):
-        row["engine_meta"] = {"timeout_s": int(CALL_BUDGET_S)}   # LAST_CALL_META would be stale
+    elif budget_cut or str(err or "").startswith("TIMEOUT:"):
+        row["engine_meta"] = {"timeout_s": int(timeout)}   # LAST_CALL_META would be stale
     else:
         row["engine_meta"] = dict(LAST_CALL_META.get(engine) or {})
     if not ok:
@@ -739,7 +794,21 @@ def run_serp(business_row, date_utc):
         n += 1
     row = base_row(business_row, date_utc, check_id, "google_serp")
     row["run_channel"] = "serp"
-    ok, html, organic, err = fetch_serp(business_row["prompt_1"])
+    # J1201-12: the SERP call is on the e1 clock like every engine call, so a slow Bright Data
+    # request cannot carry the run past e1 + q2 (it used to have no deadline at all).
+    remaining = run_budget_left_s()
+    if remaining > 0:
+        ok, html, organic, err = _call_with_deadline(fetch_serp, business_row["prompt_1"],
+                                                     min(CALL_BUDGET_S, remaining))
+        if not ok and str(err or "").startswith("TIMEOUT:") and remaining < CALL_BUDGET_S:
+            _BUDGET_SKIPS[1] += 1
+            err = ("TIMEOUT_BUDGET: run budget of %d min ended while the SERP call was being made "
+                   "(E1_RUN_BUDGET_MIN)" % int(RUN_BUDGET_MIN))
+    else:
+        _BUDGET_SKIPS[1] += 1
+        ok, html, organic, err = False, "", [], (
+            "TIMEOUT_BUDGET: run budget of %d min exhausted before the SERP call was made "
+            "(E1_RUN_BUDGET_MIN)" % int(RUN_BUDGET_MIN))
     if not ok:
         row.update({
             "run_status": "FAILED",
@@ -916,6 +985,9 @@ def second_pass_candidate(date_utc, slug, engine, variant=1):
     return latest
 
 
+SECOND_PASS_COUNTS = [0, 0]   # (asked, recovered) of the current run, readable after an abort
+
+
 def run_second_pass(rows, engines, date_utc, names, variant=1):
     """Re-ask only the unanswered cells of `rows` for the engines in `names`. Returns
     (asked, recovered). Never touches an OK cell."""
@@ -931,10 +1003,14 @@ def run_second_pass(rows, engines, date_utc, names, variant=1):
             supersedes = second_pass_candidate(date_utc, slug, name, variant)
             if not supersedes:
                 continue
+            if variant != 2 and run_budget_left_s() <= 0:
+                print("second pass: the e1 run budget ran out mid-pass; the remaining cells are not asked")
+                return asked, recovered
             print("second pass cell: %s %s v%d (supersedes %s)" % (slug, name, variant, supersedes))
             path, good = run_engine(br, name, fn, date_utc, supersedes, variant=variant, second_pass=True)
             asked += 1
             recovered += 1 if good else 0
+            SECOND_PASS_COUNTS[:] = [asked, recovered]   # kept even if a later cell raises
             if not good:
                 try:
                     with open(path, "r", encoding="utf-8") as f:
@@ -1073,6 +1149,11 @@ def run_q2_pass(q2_rows, engines, date_utc, rerun=None):
     _GEMINI_Q2_BLOCKED[0] = False
     _GEMINI_Q2_CALLS[0] = 0
     _GEMINI_Q2_CAP[0] = len(q2_rows)
+    # J1201-12: q2 runs on its own clock, started here. The cells this pass owes are listed first, so a
+    # pass that stops early can say how many are missing; the loop below asks them in the same order
+    # as before and writes a row for every one (a spent clock writes TIMEOUT_BUDGET rows).
+    cells = []
+    seen_failed = set()      # only_failed: one ask per cell, as the old per-cell recheck gave
     for br in q2_rows:
         only = br.get("engines")
         for name, fn in engines.items():
@@ -1083,15 +1164,64 @@ def run_q2_pass(q2_rows, engines, date_utc, rerun=None):
                 if name not in rerun["only"]:
                     continue
                 if rerun["failed"]:
-                    supersedes = failed_cell_check_id(date_utc, slugify(br["business"]), name, 2)
-                    if not supersedes:
-                        continue
-                    print("rerun q2 cell: %s %s (supersedes %s)" % (slugify(br["business"]), name, supersedes))
-            _, good = run_engine(br, name, fn, date_utc, supersedes, variant=2)
-            wrote += 1
-            ok_n += 1 if good else 0
-            fail_n += 0 if good else 1
+                    key = (slugify(br["business"]), name)
+                    supersedes = failed_cell_check_id(date_utc, key[0], name, 2)
+                    if not supersedes or key in seen_failed:
+                        continue   # two roster rows can share one slug; the cell is asked once
+                    seen_failed.add(key)
+            cells.append((br, name, fn, supersedes))
+    _Q2_T0[0] = time.monotonic()
+    _BUDGET_SKIPS[2] = 0
+    Q2_RESULT.clear()
+    Q2_RESULT.update(status="RUNNING", expected=len(cells), written=0, ok=0, failed=0)
+    for br, name, fn, supersedes in cells:
+        if supersedes:
+            print("rerun q2 cell: %s %s (supersedes %s)" % (slugify(br["business"]), name, supersedes))
+        _, good = run_engine(br, name, fn, date_utc, supersedes, variant=2)
+        wrote += 1
+        ok_n += 1 if good else 0
+        fail_n += 0 if good else 1
+        Q2_RESULT.update(written=wrote, ok=ok_n, failed=fail_n)
+    Q2_RESULT["status"] = "PARTIAL_BUDGET" if _BUDGET_SKIPS[2] else "COMPLETE"
     return wrote, ok_n, fail_n
+
+
+# J1201-12: the q2 completion result, separate from e1's. One line each, printed after each pass:
+#   e1 result: status=COMPLETE|PARTIAL_BUDGET written=N ok=N failed=N second_pass_asked=N
+#              second_pass_recovered=N budget_skipped=N elapsed_s=N budget_min=N   (first pass plus second pass)
+#   q2 result: status=COMPLETE|PARTIAL_BUDGET|PARTIAL_ROSTER|ABORTED|DISABLED|NO_ROSTER expected=N written=N
+#              ok=N failed=N missing=N budget_skipped=N roster_problems=N elapsed_s=N budget_min=N
+# The e1 line prints before q2 starts. Any q2 status other than COMPLETE or DISABLED also prints a
+# ::warning:: annotation (roster rows dropped by validation make it PARTIAL_ROSTER). q2 stays
+# diagnostic: none of this changes the exit code, and a missing q2 never fails e1.
+Q2_RESULT = {}
+
+
+def print_e1_result(wrote, ok_n, fail_n, sp_asked=0, sp_rec=0):
+    print("e1 result: status=%s written=%d ok=%d failed=%d second_pass_asked=%d second_pass_recovered=%d "
+          "budget_skipped=%d elapsed_s=%d budget_min=%d" % (
+              "PARTIAL_BUDGET" if _BUDGET_SKIPS[1] else "COMPLETE", wrote, ok_n, fail_n, sp_asked, sp_rec,
+              _BUDGET_SKIPS[1], max(0, time.monotonic() - _RUN_T0[0]), int(RUN_BUDGET_MIN)))
+
+
+def print_q2_result(elapsed_s=None):
+    r = Q2_RESULT
+    status = r.get("status", "ABORTED")
+    if status == "RUNNING":
+        status = "ABORTED"      # the pass stopped without finishing
+    expected = r.get("expected")
+    written = r.get("written", 0)
+    missing = (expected - written) if isinstance(expected, int) else "unknown"
+    if elapsed_s is None:
+        elapsed_s = (time.monotonic() - _Q2_T0[0]) if _Q2_T0[0] is not None else 0
+    line = ("q2 result: status=%s expected=%s written=%s ok=%s failed=%s missing=%s budget_skipped=%d "
+            "roster_problems=%d elapsed_s=%d budget_min=%d" % (
+                status, "unknown" if expected is None else expected, written, r.get("ok", 0),
+                r.get("failed", 0), missing, _BUDGET_SKIPS[2], r.get("roster_problems", 0),
+                max(0, elapsed_s), int(Q2_BUDGET_MIN)))
+    print(line)
+    if status not in ("COMPLETE", "DISABLED"):
+        print("::warning::%s" % line)
 
 
 def main():
@@ -1156,6 +1286,7 @@ def _main():
     _GEMINI_Q2_BLOCKED[0] = False
     _GEMINI_Q2_CALLS[0] = 0
     _GEMINI_Q2_CAP[0] = None
+    _BUDGET_SKIPS[1] = 0
     wrote = ok_n = fail_n = 0
     if rerun:
         print("RERUN MODE | date %s | engines %s | only failed cells: %s"
@@ -1215,13 +1346,25 @@ def _main():
             ok_n += 1
 
     print("rows written: %d (ok %d, failed %d)" % (wrote, ok_n, fail_n))
+    # J1201-12: the prompt_1 second pass is part of e1 and spends only the e1 clock, so it runs here,
+    # before q2, and q2's own clock (below) can never take retry time away from e1.
+    sp_asked, sp_rec = _end_of_run_second_pass(roster_all, engines, date_utc, rerun)
+    # rows on disk for the day's e1 pass: the first pass plus each second-pass row (a recovered cell is
+    # one more OK row, a failed retry one more FAILED row; the first FAILED row stays beside it)
+    print_e1_result(wrote + sp_asked, ok_n + sp_rec, fail_n + sp_asked - sp_rec, sp_asked, sp_rec)
 
     # SECOND DAILY QUESTION, after everything above so it can never delay or starve a prompt_1 call.
     # Kill switch without a commit: set the repo variable E1_DISABLE_Q2 to 1. Any problem here is
     # logged and the run still exits 0; nothing in this block can change a prompt_1 row.
+    # J1201-12: q2 runs on its own clock (E1_Q2_BUDGET_MIN, from its own start) and prints its own
+    # result line, so a completed e1 with a short or missing q2 is visible as such.
+    Q2_RESULT.clear()
+    _Q2_T0[0] = None
+    _BUDGET_SKIPS[2] = 0
     if _truthy(os.environ.get("E1_DISABLE_Q2")):
         print("q2: E1_DISABLE_Q2 is set; the second question is not asked")
-        _end_of_run_second_pass(roster_all, engines, date_utc, rerun)
+        Q2_RESULT.update(status="DISABLED", expected=0, written=0, ok=0, failed=0)
+        print_q2_result(0)
         return 0
     try:
         q2_rows, q2_problems = load_q2_rows(roster_all)
@@ -1232,22 +1375,38 @@ def _main():
             q2_rows.sort(key=lambda r: pos.get(r.get("business"), 0))
             q2w, q2ok, q2f = run_q2_pass(q2_rows, engines, date_utc, rerun)
             print("q2 rows written: %d (ok %d, failed or blocked %d) in %s" % (q2w, q2ok, q2f, Q2_OUTPUT_DIR))
+        else:
+            Q2_RESULT.update(status="NO_ROSTER", expected=0, written=0, ok=0, failed=0)
+        if q2_problems:
+            # rows the roster check dropped are cells nobody asked: never reported as a complete q2
+            Q2_RESULT["roster_problems"] = len(q2_problems)
+            if Q2_RESULT.get("status") == "COMPLETE":
+                Q2_RESULT["status"] = "PARTIAL_ROSTER"
     except Exception as exc:  # the second question is optional; never let it fail the day's run
         print("q2 aborted: %s: %s" % (type(exc).__name__, exc))
-    _end_of_run_second_pass(roster_all, engines, date_utc, rerun)
+        Q2_RESULT["status"] = "ABORTED"
+    print_q2_result()
     return 0
 
 
 def _end_of_run_second_pass(roster_all, engines, date_utc, rerun):
-    """Wrapper: optional, logged, never changes the exit code."""
+    """Wrapper: optional, logged, never changes the exit code. Returns (asked, recovered)."""
     if rerun or _truthy(os.environ.get("E1_DISABLE_SECOND_PASS")):
-        return
+        return 0, 0
     names = [n.strip() for n in (os.environ.get("E1_SECOND_PASS_ENGINES") or "gemini").split(",") if n.strip()]
+    if run_budget_left_s() <= 0:
+        # J1201-12: the second pass spends the e1 clock only. A spent clock asks nothing (it used to write
+        # one more TIMEOUT_BUDGET row per failed cell), so the run ends inside e1 + q2.
+        print("second pass: the e1 run budget is spent; nothing asked")
+        return 0, 0
+    SECOND_PASS_COUNTS[:] = [0, 0]
     try:
         asked, rec = run_second_pass(roster_all, engines, date_utc, names, 1)
         print("second pass: asked %d (recovered %d) in prompt_1" % (asked, rec))
+        return asked, rec
     except Exception as exc:
         print("second pass aborted: %s: %s" % (type(exc).__name__, exc))
+        return tuple(SECOND_PASS_COUNTS)    # the cells already asked have rows on disk
 
 
 if __name__ == "__main__":

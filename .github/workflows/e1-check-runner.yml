@@ -90,9 +90,9 @@ jobs:
   run-e1-check:
     runs-on: ubuntu-latest
     # LB-20 (2026-11-09): the longest successful run on record took 163 minutes (2026-10-21); the runner step
-    # is capped at 200 and the job at 235 so the private copy, the sources dataset, the commit and the
+    # is capped at 225 (J1201-12: e1 170 + q2 40 + slack) and the job at 250 so the private copy, the sources dataset, the commit and the
     # Sentry check-in always run with whatever rows exist (GitHub's own default is 360 and loses the day).
-    timeout-minutes: 235
+    timeout-minutes: 250
     steps:
       - name: Check out the repo
         uses: actions/checkout@v4
@@ -179,7 +179,7 @@ jobs:
       # though both secrets existed in the repo.
       - name: Run the E1 check runner
         if: steps.guard.outputs.skip != 'true'
-        timeout-minutes: 200   # LB-20 (2026-11-09)
+        timeout-minutes: 225   # LB-20 (2026-11-09); J1201-12: e1 170 + q2 40 + 15 of slack
         env:
           # LB-20 (2026-11-09): dry run and wall-clock budgets (see scripts/e1_runner.py).
           E1_DRY_RUN: ${{ inputs.dry_run }}
@@ -220,6 +220,8 @@ jobs:
           # to corpus/e1_q2/ (never corpus/e1/). Kill switch with no commit: set the repo variable
           # E1_DISABLE_Q2 to 1 (1, true, yes or on).
           E1_DISABLE_Q2: ${{ vars.E1_DISABLE_Q2 }}
+          # J1201-12: q2 has its own clock, measured from q2's start; blank = 40 minutes. e1 keeps E1_RUN_BUDGET_MIN.
+          E1_Q2_BUDGET_MIN: ${{ vars.E1_Q2_BUDGET_MIN }}
           # R82 (2026-10-24): Perplexity and AI Overview raw text goes to private_e1/, never to the
           # public corpus. Set to 0 to write it publicly again.
           PRIVATE_RAW: "1"

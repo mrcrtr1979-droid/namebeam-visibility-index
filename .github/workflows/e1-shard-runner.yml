@@ -120,7 +120,7 @@ jobs:
     needs: plan
     if: needs.plan.outputs.skip != 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 200
+    timeout-minutes: 250
     strategy:
       fail-fast: false
       matrix:
@@ -142,13 +142,14 @@ jobs:
         if: matrix.engine == 'anthropic' && vars.AWS_BEDROCK_ROLE_ARN != ''
         run: echo "AWS_CREDS_MINTED_AT=$(date +%s)" >> "$GITHUB_ENV"
       - name: Run the shard (one engine, rows under dry_run_out/, nothing committed by the shard)
-        timeout-minutes: 190
+        timeout-minutes: 225   # J1201-12: e1 170 + q2 40 + 15 of slack
         env:
           E1_DRY_RUN: "1"
           E1_ONLY_ENGINES: ${{ matrix.engine }}
           E1_CALL_BUDGET_S: ${{ vars.E1_CALL_BUDGET_S }}
           E1_RUN_BUDGET_MIN: ${{ vars.E1_RUN_BUDGET_MIN }}
           E1_DISABLE_Q2: ${{ vars.E1_DISABLE_Q2 }}
+          E1_Q2_BUDGET_MIN: ${{ vars.E1_Q2_BUDGET_MIN }}
           PRIVATE_RAW: "1"
           PERPLEXITY_API_KEY: ${{ matrix.engine == 'perplexity' && secrets.PERPLEXITY_API_KEY || '' }}
           GEMINI_API_KEY: ${{ matrix.engine == 'gemini' && secrets.GEMINI_API_KEY || '' }}
