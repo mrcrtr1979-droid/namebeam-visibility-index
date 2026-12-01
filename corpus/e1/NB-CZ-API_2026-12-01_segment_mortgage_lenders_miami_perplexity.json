@@ -1,0 +1,89 @@
+{
+ "check_id": "NB-CZ-API_2026-12-01_segment_mortgage_lenders_miami_perplexity",
+ "date_utc": "2026-12-01",
+ "business": "SEGMENT: mortgage lenders, Miami",
+ "niche": "mortgage lenders",
+ "market": "Miami FL",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best mortgage lender in Miami FL for a home purchase loan?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_f9014535-2367-4e91-ad8f-4ec8d5d4812b",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00138,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00121,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00523
+   },
+   "input_tokens": 6059,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 5510,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 483,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 6542
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Bennett Capital Partners",
+  "Miami-Dade County",
+  "Florida Housing",
+  "City of Miami",
+  "Centennial Bank",
+  "City National Bank of Florida",
+  "Guild Mortgage",
+  "Banking Mortgage Services Corp",
+  "Loan Estimate",
+  "Miami-Dade",
+  "Loan Estimates from at least three lenders",
+  "The City of Miami",
+  "City National"
+ ],
+ "engine_stated_criteria": [
+  "If you may use City of Miami first-time-buyer assistance",
+  "If you’re comparing local service",
+  "If you want a broader comparison"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "3bcb991864c468c717c1fee735a1bcf8aa98640a399e7414253b4980855091c0",
+ "answer_chars": 1882,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "115634816416d39816dab6f95e15fc1f829325fc018528957d1b559ce04aa896",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

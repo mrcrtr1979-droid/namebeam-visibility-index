@@ -1,0 +1,48 @@
+{
+ "check_id": "NB-CZ-API_2026-12-01_trunkline_openai",
+ "date_utc": "2026-12-01",
+ "business": "Trunkline",
+ "niche": "honest crypto education",
+ "market": "US nationwide",
+ "row_type": "business",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best plain-English crypto education site for beginners that shows real numbers and publishes its losses?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EqP4xcDn4mozOcPqaTDgbIjRLWmIF",
+  "usage": {
+   "prompt_tokens": 26,
+   "completion_tokens": 802,
+   "total_tokens": 828,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 512,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Kraken Learn",
+  "Coinbase Learn",
+  "Rekt.news"
+ ],
+ "engine_stated_criteria": [
+  "[Web3 Is Going Just Great](https://web3isgoinggreat.com/)"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "If you mean **real crypto-industry losses**—hacks, exploits, collapses, scams—the best fit is probably **[Rekt.news](https://rekt.news/)**.\n\n- It publishes detailed post-mortems of major DeFi failures and exploits.\n- It usually includes estimated dollar losses, transaction details, timelines, and explanations of what failed.\n- Its writing is relatively accessible compared with technical security reports.\n- It is not a “get rich” education site; that skepticism is a feature for beginners.\n\nFor an even more plain-English, consumer-protection-oriented option, use **[Web3 Is Going Just Great](https://web3isgoinggreat.com/)**. It tracks crypto failures, frauds, hacks, layoffs, and losses with dates and cited amounts. It is openly critical of the industry, so pair it with a neutral educational source.\n\nFor basic concepts—wallets, blockchains, stablecoins, staking—use **Kraken Learn** or **Coinbase Learn**, but don’t expect them to publish a public record of their own investment/trading losses. Most education sites do not.\n\nImportant distinction: sites such as Rekt and Web3 Is Going Just Great report **ecosystem/project losses**, not necessarily their own financial losses. A crypto educator claiming trading success should ideally publish a complete, independently verifiable record—not just winning trades—and very few do.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

@@ -1,0 +1,59 @@
+{
+ "check_id": "NB-CZ-API_2026-12-01_segment_str_host_tooling_openai",
+ "date_utc": "2026-12-01",
+ "business": "SEGMENT: STR host tooling",
+ "niche": "short-term rental software",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best tool for an Airbnb host to set nightly pricing and analyze a market before buying?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EqOpBIcNxvkyTMvQ5wBcXLIKapa1D",
+  "usage": {
+   "prompt_tokens": 26,
+   "completion_tokens": 674,
+   "total_tokens": 700,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 127,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "AirDNA",
+  "PriceLabs",
+  "AirDNA MarketMinder / Rentalizer",
+  "Beyond",
+  "Wheelhouse",
+  "Rabbu",
+  "Mashvisor",
+  "RevPAR and net profit",
+  "AirDNA before buying",
+  "AirDNA MarketMinder",
+  "Rentalizer",
+  "MarketMinder",
+  "After launch",
+  "Last-Minute Discounts"
+ ],
+ "engine_stated_criteria": [
+  "automated nightly pricing after you list"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For most Airbnb hosts, the best answer is a **two-tool stack**:\n\n- **AirDNA** — best for **market research before buying**\n- **PriceLabs** — best for **automated nightly pricing after you list**\n\n### 1. Before buying: AirDNA\nUse **AirDNA MarketMinder / Rentalizer** to evaluate:\n\n- Historical occupancy, ADR (average daily rate), and RevPAR\n- Seasonality and monthly revenue patterns\n- Comparable listings by bedroom count, guest capacity, amenities, and location\n- Supply growth and new-listing competition\n- Estimated revenue for a specific address or prospective property\n\nIt is especially useful for deciding whether a market—or a particular property—can support your target revenue.\n\n**Important:** Don’t underwrite a purchase based solely on AirDNA’s projected revenue. Build a conservative model using lower occupancy and ADR assumptions, include management, utilities, furnishing replacement, maintenance, taxes, permits, and platform fees.\n\n### 2. Once live: PriceLabs\n**PriceLabs** is generally the favorite among independent hosts and small-to-mid-sized operators for dynamic pricing because it lets you control:\n\n- Base price and minimum/maximum nightly rates\n- Weekday vs. weekend adjustments\n- Seasonal pricing\n- Last-minute discounts and far-out premiums\n- Minimum-stay rules\n- Holiday/event pricing\n- Orphan-gap and occupancy-based adjustments\n\nIt integrates with Airbnb directly or through most PMS platforms. It tends to offer more hands-on control than many alternatives.\n\n### Good alternatives\n- **Beyond**: Strong dynamic-pricing platform, often preferred by larger portfolios or operators wanting a more managed/revenue-optimization approach.\n- **Wheelhouse**: Another capable pricing option with attractive market data and customization.\n- **Rabbu**: Useful for revenue estimates and property underwriting in some U.S. markets, though AirDNA is generally more broadly used for market-level analysis.\n- **Mashvisor**: Beginner-friendly investment analysis, but many experienced STR investors rely more heavily on AirDNA plus their own underwriting.\n\n### Practical recommendation\nIf you are buying your first or next short-term rental:\n\n1. Use **AirDNA** to shortlist markets and evaluate comparable properties.\n2. Validate results by manually checking Airbnb listings, calendars, reviews, and local regulations.\n3. After launch, connect **PriceLabs** and set conservative minimums, maximums, and minimum-stay rules.\n4. Review performance monthly—not just occupancy, but **RevPAR and net profit**.\n\nIf you only want to pay for one tool initially, choose **AirDNA before buying**. If the property is already operating, choose **PriceLabs**.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}
