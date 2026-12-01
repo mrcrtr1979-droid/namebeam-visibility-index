@@ -30,7 +30,7 @@ import time
 from datetime import datetime, timezone
 
 from engines import (ENGINES, LAST_CALL_META, fetch_serp, detect_ai_overview,
-                     serp_diagnostics)
+                     serp_diagnostics, gemini_configured)
 from agreement import build_agreement_row
 from extract_named_entities import (
     extract_named_entities,
@@ -1224,6 +1224,16 @@ def print_q2_result(elapsed_s=None):
         print("::warning::%s" % line)
 
 
+def available_engines(engine_names, env=None):
+    """Engines the run can ask. The env var for every engine follows <ENGINE>_API_KEY; Gemini is also
+    available on its free key or on a switched-on Vertex configuration (J1201-13: a Vertex-only setup
+    used to read as 'no engine key set')."""
+    env = os.environ if env is None else env
+    return [k for k in engine_names
+            if (env.get("%s_API_KEY" % k.upper()) or "").strip()
+            or (k == "gemini" and gemini_configured(env))]
+
+
 def main():
     """Run the collector, then send the queued PostHog events (best-effort, in a finally so a
     crash mid-run still reports the calls that did happen). The return value is untouched."""
@@ -1258,9 +1268,7 @@ def _main():
     # adapter to ENGINES without touching this line crashed the whole run
     # with a KeyError before a single call was made (run #9, 2026-08-05).
     # Deriving the name means a new adapter can never be forgotten here.
-    available = [k for k in engines
-                 if os.environ.get("%s_API_KEY" % k.upper(), "").strip()
-                 or (k == "gemini" and os.environ.get("GEMINI_API_KEY_FREE", "").strip())]
+    available = available_engines(engines)
     serp_on = bool(os.environ.get("BRIGHTDATA_API_KEY", "").strip())
 
     print("E1 v4 run %s | roster %d active | engines available: %s | serp: %s"

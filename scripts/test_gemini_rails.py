@@ -64,7 +64,8 @@ def run(env, responses, bearer=lambda sa: TOKEN if SA else None):
 
 
 FULL = {"GEMINI_API_KEY_FREE": FREE, "GCP_SA_KEY": SA, "GCP_PROJECT": "proj-1",
-        "GCP_LOCATION": "us-central1", "GEMINI_API_KEY": PAID}
+        "GCP_LOCATION": "us-central1", "GEMINI_API_KEY": PAID,
+        "E1_VERTEX_RAIL": "on"}   # J1201-13: the Vertex rail is default off and needs this switch
 QUOTA_DAY = Resp(429, '{"error":{"message":"per day quota"}}')
 
 # 1. rail order with everything configured
@@ -115,9 +116,11 @@ res, calls, _ = run(FULL, {"free": [QUOTA_DAY], "vertex": [Resp(403, "no")], "pa
 check("all refused: failure", res[0] is False and len(calls) == 3)
 check("all refused: last rail recorded", engines.LAST_CALL_META["gemini"].get("rail") == "studio_paid")
 
-# 9. network exception on the first rail does not fall through
-res, calls, _ = run(FULL, {"free": [engines.requests.exceptions.ConnectionError("down")] * engines.GEMINI_MAX_TRIES,
-                          "vertex": [], "paid": []})
+# 9. network exception on the first rail is retried there; with no vertex rail it does not fall to the paid key
+# (J1201-13: with a vertex rail configured it now falls to vertex, see test_vertex_rail_default_off.py)
+NOVERTEX = {k: v for k, v in FULL.items() if k != "E1_VERTEX_RAIL"}
+res, calls, _ = run(NOVERTEX, {"free": [engines.requests.exceptions.ConnectionError("down")] * engines.GEMINI_MAX_TRIES,
+                               "vertex": [], "paid": []})
 check("network error is retried on the same rail, then does not fall through",
       res[0] is False and len(calls) == engines.GEMINI_MAX_TRIES and all(FREE in c["url"] for c in calls))
 

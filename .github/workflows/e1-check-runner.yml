@@ -126,9 +126,12 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install requests and boto3
+      # google-auth is the Vertex rail's dependency (J1201-13). Without it the rail cannot mint a bearer
+      # and is skipped; engines.py now says so loudly. It is installed here so a later, authorized switch-on
+      # (repository variable E1_VERTEX_RAIL) is not dark. Installing it changes nothing while the switch is off.
+      - name: Install requests, boto3 and google-auth
         if: steps.guard.outputs.skip != 'true'
-        run: pip install requests boto3
+        run: pip install requests boto3 google-auth
 
       # Bedrock path (AWS credit). Runs only when the repo variable
       # AWS_BEDROCK_ROLE_ARN is set; otherwise the API key path is used.
@@ -160,14 +163,25 @@ jobs:
           BRIGHTDATA_API_KEY: ${{ secrets.BRIGHTDATA_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # Vertex rail, default off (J1201-13). Presence only is reported, never a value.
+          GCP_SA_KEY: ${{ secrets.GCP_SA_KEY }}
+          GCP_PROJECT: ${{ vars.GCP_PROJECT }}
+          GCP_LOCATION: ${{ vars.GCP_LOCATION }}
+          E1_VERTEX_RAIL: ${{ vars.E1_VERTEX_RAIL }}
         run: |
-          for k in PERPLEXITY_API_KEY GEMINI_API_KEY GEMINI_API_KEY_FREE BRIGHTDATA_API_KEY OPENAI_API_KEY ANTHROPIC_API_KEY; do
+          for k in PERPLEXITY_API_KEY GEMINI_API_KEY GEMINI_API_KEY_FREE BRIGHTDATA_API_KEY OPENAI_API_KEY ANTHROPIC_API_KEY GCP_SA_KEY GCP_PROJECT E1_VERTEX_RAIL; do
             if [ -n "${!k}" ]; then echo "$k: present"; else echo "$k: MISSING"; fi
           done
           echo "NOTE: OpenAI is LIVE (rows since 2026-10-30; served gpt-5-mini-2025-08-07 on 2026-11-08)."
           echo "OpenAI removes gpt-5-mini on 2026-12-11; the replacement gpt-5.6-terra is set by the repo"
           echo "variable OPENAI_MODEL (or openai_model_override on a dry run). LB-20 (2026-11-09)."
-          if [ -z "$PERPLEXITY_API_KEY" ] && [ -z "$GEMINI_API_KEY" ] && [ -z "$BRIGHTDATA_API_KEY" ]; then
+          # Same predicate as scripts/engines.py vertex_enabled(): the switch must read 1, on, true or yes.
+          VERTEX_READY=""
+          SWITCH="$(printf '%s' "$E1_VERTEX_RAIL" | sed -e 's/^[[:space:]]*//' -e 's/[[:space:]]*$//' | tr '[:upper:]' '[:lower:]')"
+          case "$SWITCH" in
+            1|on|true|yes) if [ -n "$GCP_SA_KEY" ] && [ -n "$GCP_PROJECT" ]; then VERTEX_READY=1; fi ;;
+          esac
+          if [ -z "$PERPLEXITY_API_KEY" ] && [ -z "$GEMINI_API_KEY" ] && [ -z "$GEMINI_API_KEY_FREE" ] && [ -z "$BRIGHTDATA_API_KEY" ] && [ -z "$VERTEX_READY" ]; then
             echo "ERROR: no engine keys are set. Add them in Settings > Secrets and variables > Actions."
             exit 1
           fi
@@ -188,6 +202,12 @@ jobs:
           PERPLEXITY_API_KEY: ${{ secrets.PERPLEXITY_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEY_FREE: ${{ secrets.GEMINI_API_KEY_FREE }}
+          # Vertex rail (J1201-13), DEFAULT OFF: the credential and the project do nothing until the repository
+          # variable E1_VERTEX_RAIL is set to on by an authorized canary. Location defaults to global in code.
+          GCP_SA_KEY: ${{ secrets.GCP_SA_KEY }}
+          GCP_PROJECT: ${{ vars.GCP_PROJECT }}
+          GCP_LOCATION: ${{ vars.GCP_LOCATION }}
+          E1_VERTEX_RAIL: ${{ vars.E1_VERTEX_RAIL }}
           BRIGHTDATA_API_KEY: ${{ secrets.BRIGHTDATA_API_KEY }}
           # Bright Data zone names are chosen by the account holder. If a
           # repo variable named BRIGHTDATA_ZONE exists it is used; otherwise

@@ -24,6 +24,7 @@ from the environment at call time and never stored on an object.
 import json
 import os
 import random
+import sys
 import time
 import re
 import requests
@@ -270,46 +271,111 @@ def _gemini_quota_id(body_text):
     return m.group(1) if m else "quotaId-not-in-body"
 
 
-GEMINI_FALLTHROUGH = (429, 402, 403)  # quota or billing refusals only; any other status stops the chain
-GEMINI_VERTEX_URL = ("https://%s-aiplatform.googleapis.com/v1/projects/%s/locations/%s"
+GEMINI_FALLTHROUGH = (429, 402, 403)  # quota or billing refusals: the next rail of any kind is asked
+# J1201-13. A Studio 503 (after its own retries), a connection or timeout failure (status None) and a
+# Studio spending-cap 429 fall through to a configured VERTEX rail only. They never reach the paid Studio
+# key: that would spend on an outage. A refusal from the vertex rail itself ends the chain.
+GEMINI_VERTEX_ONLY_FALLTHROUGH = (503,)
+GEMINI_VERTEX_DEFAULT_LOCATION = "global"   # the Vertex SKU seen in billing is "Gemini 3.6 Flash Global"
+GEMINI_VERTEX_URL = ("https://%saiplatform.googleapis.com/v1/projects/%s/locations/%s"
                      "/publishers/google/models/%s:generateContent")
+VERTEX_SWITCH_ON = ("1", "on", "true", "yes")
+VERTEX_SKIP = [None]            # why a switched-on, configured vertex rail was skipped (never a credential)
+_vertex_skip_warned = [False]
+
+
+_VERTEX_LOCATION_RE = re.compile(r"^(?:global|[a-z]+(?:-[a-z0-9]+)+)$")   # global, us-central1, europe-west4
+_VERTEX_PROJECT_RE = re.compile(r"^[a-z][a-z0-9-]{4,28}[a-z0-9]$")        # GCP project id: 6 to 30 chars
+
+
+def _vertex_names_ok(project, location):
+    return bool(_VERTEX_PROJECT_RE.match(project or "") and _VERTEX_LOCATION_RE.match(location or ""))
+
+
+def _vertex_url(location, project, model):
+    """The global location is served from the bare host; a region from <region>-aiplatform."""
+    prefix = "" if location == "global" else location + "-"
+    return GEMINI_VERTEX_URL % (prefix, project, location, model)
+
+
+def vertex_enabled(env=None):
+    """DEFAULT OFF. The Vertex rail runs only when the repository variable E1_VERTEX_RAIL says so;
+    holding the service-account credential alone never switches it on."""
+    env = os.environ if env is None else env
+    return (env.get("E1_VERTEX_RAIL") or "").strip().lower() in VERTEX_SWITCH_ON
+
+
+def vertex_configured(env=None):
+    env = os.environ if env is None else env
+    return bool(vertex_enabled(env) and (env.get("GCP_SA_KEY") or "").strip()
+                and (env.get("GCP_PROJECT") or "").strip())
+
+
+def gemini_configured(env=None):
+    """True when at least one Gemini rail could be asked: either Studio key, or a switched-on
+    Vertex configuration. The runner's availability list reads this, so a Vertex-only setup is not
+    reported as 'no engine'."""
+    env = os.environ if env is None else env
+    return bool((env.get("GEMINI_API_KEY") or "").strip() or (env.get("GEMINI_API_KEY_FREE") or "").strip()
+                or vertex_configured(env))
+
+
+def _note_vertex_skip(reason):
+    VERTEX_SKIP[0] = reason
+    if not _vertex_skip_warned[0]:
+        _vertex_skip_warned[0] = True
+        print("WARNING: the Vertex rail is switched on and configured but skipped: %s" % reason,
+              file=sys.stderr)
 
 
 def _vertex_bearer(sa_json):
     """Bearer token for Vertex AI minted from a service-account JSON. Returns None when the
-    google-auth library is missing or the token cannot be minted, so the rail is skipped.
-    Never raises and never returns the JSON."""
+    google-auth library is missing or the token cannot be minted, so the rail is skipped, and
+    records why in VERTEX_SKIP (the reason names the library or the exception class, never the
+    JSON or any text from it). Never raises and never returns the JSON."""
     try:
         import json as _json
         from google.auth.transport.requests import Request
         from google.oauth2 import service_account
+    except ImportError:
+        VERTEX_SKIP[0] = "google-auth is not installed"
+        return None
+    try:
         creds = service_account.Credentials.from_service_account_info(
             _json.loads(sa_json), scopes=["https://www.googleapis.com/auth/cloud-platform"])
         creds.refresh(Request())
         return creds.token
-    except Exception:
+    except Exception as exc:
+        VERTEX_SKIP[0] = "bearer not minted (%s)" % type(exc).__name__
         return None
 
 
 def _gemini_rails(model, env=None, vertex_bearer=_vertex_bearer):
     """Ordered (name, url, headers) for one call: (1) AI Studio free-tier key, (2) Vertex AI on the
-    trial project, (3) the paid AI Studio key. Secrets are read by name; URLs with keys are never
-    logged (redact() strips them from every error string)."""
+    trial project (only when E1_VERTEX_RAIL is switched on), (3) the paid AI Studio key. Secrets are
+    read by name; URLs with keys are never logged (redact() strips them from every error string)."""
     env = os.environ if env is None else env
     rails = []
+    VERTEX_SKIP[0] = None
     free = (env.get("GEMINI_API_KEY_FREE") or "").strip()
     if free:
         rails.append(("studio_free", (GEMINI_URL % model) + "?key=" + free,
                       {"Content-Type": "application/json"}))
     sa = (env.get("GCP_SA_KEY") or "").strip()
     project = (env.get("GCP_PROJECT") or "").strip()
-    location = (env.get("GCP_LOCATION") or "us-central1").strip()
-    if sa and project:
+    location = (env.get("GCP_LOCATION") or "").strip() or GEMINI_VERTEX_DEFAULT_LOCATION
+    if vertex_configured(env) and not _vertex_names_ok(project, location):
+        # The location becomes part of the host that would receive the bearer, the project a path
+        # segment: anything but a plain name is refused BEFORE a bearer is minted.
+        _note_vertex_skip("GCP_PROJECT or GCP_LOCATION is not a plain name")
+    elif vertex_configured(env):
         token = vertex_bearer(sa)
         if token:
             register_secret(token)  # minted at run time; scrubbed from every error string (COS 1024C, W1B fix c)
-            rails.append(("vertex", GEMINI_VERTEX_URL % (location, project, location, model),
+            rails.append(("vertex", _vertex_url(location, project, model),
                           {"Content-Type": "application/json", "Authorization": "Bearer " + token}))
+        else:
+            _note_vertex_skip(VERTEX_SKIP[0] or "bearer not minted")
     paid = (env.get("GEMINI_API_KEY") or "").strip()
     if paid:
         rails.append(("studio_paid", (GEMINI_URL % model) + "?key=" + paid,
@@ -336,11 +402,38 @@ def _gemini_backoff(attempt, rand=None):
     return min(GEMINI_MAX_WAIT_S, base * (1.0 + GEMINI_JITTER_FRAC * rand()))
 
 
-def _gemini_attempts(url, headers, prompt_text, model, post, sleep, now, rand=None):
+_ATTEMPT_CAP = [False]   # the last _gemini_attempts call ended on a spending-cap 429, read from the FULL body
+
+
+STATUS_REQUEST_ERROR = -1   # returned for a non-transport RequestException; in no fallthrough list
+# The canonical Google API status words (google.rpc.Code). Nothing else is ever copied from a Vertex body.
+_GOOGLE_STATUS_WORDS = frozenset((
+    "CANCELLED", "UNKNOWN", "INVALID_ARGUMENT", "DEADLINE_EXCEEDED", "NOT_FOUND", "ALREADY_EXISTS",
+    "PERMISSION_DENIED", "UNAUTHENTICATED", "RESOURCE_EXHAUSTED", "FAILED_PRECONDITION", "ABORTED",
+    "OUT_OF_RANGE", "UNIMPLEMENTED", "INTERNAL", "UNAVAILABLE", "DATA_LOSS"))
+
+
+def _provider_text(rail, text):
+    """Provider text that may be copied into an error string, and from there into a corpus row. The
+    vertex rail copies none (J1201-13): only a status word from the fixed Google list (for example
+    PERMISSION_DENIED), else a fixed label. A Studio rail keeps its first 300 characters as before."""
+    if rail == "vertex":
+        m = re.search(r'"status"\s*:\s*"([A-Z_]{3,40})"', text or "")
+        return m.group(1) if m and m.group(1) in _GOOGLE_STATUS_WORDS else "unrecognized-status"
+    return (text or "")[:300]
+
+
+def _exc_text(rail, exc):
+    """A request exception's text for an error string. The vertex rail shows the class name only."""
+    return type(exc).__name__ if rail == "vertex" else exc
+
+
+def _gemini_attempts(url, headers, prompt_text, model, post, sleep, now, rand=None, rail=None):
     """One rail: pacing, bounded retry with exponential backoff and jitter on 429, 5xx and
     timeouts. Returns (ok, text, sources, error, last_status)."""
     last = ""
     status = None
+    _ATTEMPT_CAP[0] = False
     for attempt in range(1, GEMINI_MAX_TRIES + 1):
         _gemini_pace(model, sleep, now)
         try:
@@ -351,11 +444,12 @@ def _gemini_attempts(url, headers, prompt_text, model, post, sleep, now, rand=No
                 timeout=TIMEOUT,
             )
         except (requests.exceptions.Timeout, requests.exceptions.ConnectionError) as exc:
-            status = None
-            last = redact("gemini request failed: %s tries=%d" % (exc, attempt))
+            status = None   # a transport failure: the only no-status case that may fall through to vertex
+            last = redact("gemini request failed: %s tries=%d" % (_exc_text(rail, exc), attempt))
             wait = _gemini_backoff(attempt, rand)
         except requests.exceptions.RequestException as exc:
-            return False, "", [], redact("gemini request failed: %s" % exc), None
+            # any other request error (redirect limit, bad request setup) is a defect, not an outage: no fallthrough
+            return False, "", [], redact("gemini request failed: %s" % _exc_text(rail, exc)), STATUS_REQUEST_ERROR
         else:
             status = r.status_code
             if r.status_code == 200:
@@ -375,19 +469,23 @@ def _gemini_attempts(url, headers, prompt_text, model, post, sleep, now, rand=No
             if r.status_code == 429:
                 delay = _gemini_retry_delay(r.text)
                 qid = _gemini_quota_id(r.text)
-                last = "QUOTA: gemini HTTP 429 [%s] tries=%d: %s" % (qid, attempt, r.text[:300])
-                if 'perday' in qid.lower() or _GEMINI_HARD_QUOTA.search(r.text or ""):
+                perday = "perday" in qid.lower()     # classified on the raw id, before any display change
+                if rail == "vertex":
+                    qid = "perday" if perday else "vertex-quota"   # display label only, no provider text
+                last = "QUOTA: gemini HTTP 429 [%s] tries=%d: %s" % (qid, attempt, _provider_text(rail, r.text))
+                _ATTEMPT_CAP[0] = bool(re.search(r"spending cap", r.text or "", re.I))
+                if perday or _GEMINI_HARD_QUOTA.search(r.text or ""):
                     wait = None   # a per-day quota or a spending cap cannot be waited out inside a run
                 elif delay is not None:
                     wait = delay + 2.0 + GEMINI_JITTER_FRAC * (rand or random.random)() * delay
                 else:
                     wait = None   # no RetryInfo in the body: as before, logged as QUOTA without a wait
             elif 500 <= r.status_code < 600:
-                last = "gemini HTTP %s tries=%d: %s" % (r.status_code, attempt, r.text[:300])
+                last = "gemini HTTP %s tries=%d: %s" % (r.status_code, attempt, _provider_text(rail, r.text))
                 wait = _gemini_backoff(attempt, rand)
             else:
                 return False, "", [], redact(
-                    "gemini HTTP %s: %s" % (r.status_code, r.text[:300])), r.status_code
+                    "gemini HTTP %s: %s" % (r.status_code, _provider_text(rail, r.text))), r.status_code
         if (attempt == GEMINI_MAX_TRIES or wait is None or wait > GEMINI_MAX_WAIT_S
                 or _gemini_slept[0] + wait > GEMINI_SLEEP_BUDGET_S):
             break
@@ -401,19 +499,43 @@ def call_gemini(prompt_text, _post=None, _sleep=None, _now=None, question_id=Non
     LAST_CALL_META["gemini"] = {"requested_model": model}
     rails = _rails if _rails is not None else _gemini_rails(model)
     if not rails:
-        return False, "", [], redact("GEMINI_API_KEY not set")
+        note = "; the vertex rail was skipped: %s" % VERTEX_SKIP[0] if VERTEX_SKIP[0] else ""
+        return False, "", [], redact("GEMINI_API_KEY not set" + note)
     post = _post or requests.post
     sleep = _sleep or time.sleep
     now = _now or time.monotonic
     err = ""
-    for name, url, headers in rails:
-        ok, text, sources, err, status = _gemini_attempts(url, headers, prompt_text, model, post, sleep, now)
+    i = 0
+    restricted = False   # True once a Studio outage or cap sent the call to vertex: vertex is then the last stop
+    while i is not None and i < len(rails):
+        name, url, headers = rails[i]
+        ok, text, sources, err, status = _gemini_attempts(url, headers, prompt_text, model, post, sleep, now,
+                                                          rail=name)
         LAST_CALL_META["gemini"]["rail"] = name
         if ok:
             return True, text, sources, ""
-        if status not in GEMINI_FALLTHROUGH or (status == 429 and "spending cap" in err.casefold()):
-            break
+        i, restricted = _next_rail(rails, i, status, _ATTEMPT_CAP[0], restricted)
     return False, "", [], err
+
+
+def _next_rail(rails, i, status, cap, restricted=False):
+    """(index of the rail to ask after rail i failed, restricted flag); the index is None to stop.
+    `status` is the last HTTP status (None = connection failure or timeout) and `cap` says the refusal
+    was a spending cap, read from the full response body. Quota and billing refusals (429, 402, 403)
+    go on to the next rail, except a spending cap, which no wait or later Studio key can clear. A
+    Studio 503, a connection failure and a Studio spending cap go to a configured vertex rail ONLY,
+    never to the paid Studio key, and that entry marks the call restricted: any failure of the vertex
+    rail then ends the call. A call that never entered vertex that way keeps the old chain."""
+    if rails[i][0] == "vertex":
+        if restricted or cap:
+            return None, restricted
+        return (i + 1 if status in GEMINI_FALLTHROUGH else None), restricted
+    if status is None or status in GEMINI_VERTEX_ONLY_FALLTHROUGH or cap:
+        for j in range(i + 1, len(rails)):
+            if rails[j][0] == "vertex":
+                return j, True
+        return None, restricted
+    return (i + 1 if status in GEMINI_FALLTHROUGH else None), restricted
 
 # --------------------------------------------------------------------------
 # BRIGHT DATA SERP
