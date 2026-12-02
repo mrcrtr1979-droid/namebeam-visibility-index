@@ -1,0 +1,55 @@
+{
+ "check_id": "NB-CZ-API_2026-12-02_segment_str_host_tooling_openai",
+ "date_utc": "2026-12-02",
+ "business": "SEGMENT: STR host tooling",
+ "niche": "short-term rental software",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best tool for an Airbnb host to set nightly pricing and analyze a market before buying?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EqgxPk8QXCYstEK3jiBt1HVVIpld4",
+  "usage": {
+   "prompt_tokens": 26,
+   "completion_tokens": 542,
+   "total_tokens": 568,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 66,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "PriceLabs",
+  "AirDNA",
+  "Beyond",
+  "Wheelhouse",
+  "Mashvisor",
+  "Rabbu",
+  "Airbtics",
+  "AirDNA first",
+  "Dynamic",
+  "Beginner-friendly STR",
+  "Rentalizer",
+  "Dynamic Pricing"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For most Airbnb hosts, the best overall setup is:\n\n- **PriceLabs** for setting and automating nightly prices\n- **AirDNA** for analyzing a market before buying a property\n\n### Why this combination works\n\n**PriceLabs**\n- Dynamic pricing based on local demand, seasonality, events, lead time, occupancy, and comparable listings\n- Works with Airbnb directly or through most PMS/channel managers\n- Strong customization: minimum stays, last-minute discounts, far-out pricing, orphan-gap rules, seasonal adjustments, and price floors/ceilings\n- Usually the best value for individual hosts and small-to-medium portfolios\n\n**AirDNA**\n- Best-known source for short-term-rental market research\n- Lets you evaluate occupancy, ADR (average daily rate), revenue, seasonality, supply growth, regulations, and comparable properties\n- Useful before purchasing because it helps answer: “What might a 2-bedroom / 3-bedroom / luxury home realistically earn in this specific area?”\n- Its Rentalizer tool is useful for estimating an individual property, though estimates should be checked against real comparable listings and local regulations\n\n### Other good options\n\n| Need | Best alternatives |\n|---|---|\n| Dynamic pricing with more hands-on revenue-management support | **Beyond** |\n| Dynamic pricing with good automation and portfolio features | **Wheelhouse** |\n| Beginner-friendly STR investment analysis | **Mashvisor** |\n| Traditional real-estate comps plus STR projections | **Rabbu**, **Airbtics**, or local STR analysts |\n| Free/low-cost initial research | Airbnb search, VRBO search, local tourism data, STR permit records, and public event calendars |\n\n### My practical recommendation\n\nIf you are **already hosting**: start with **PriceLabs**.\n\nIf you are **considering buying**: use **AirDNA first**, then model the deal conservatively in a spreadsheet using:\n- 10–20% lower revenue than the optimistic projection\n- Cleaning, utilities, furnishing replacement, insurance, platform fees, maintenance, management, taxes, and vacancy\n- Local short-term-rental licensing/zoning restrictions\n- Future supply growth in the neighborhood\n\nIf you want only one tool, choose **PriceLabs** for operations and pricing; choose **AirDNA** if the immediate decision is whether to buy in a market.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

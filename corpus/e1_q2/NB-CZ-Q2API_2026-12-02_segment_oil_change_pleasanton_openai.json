@@ -1,0 +1,68 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-02_segment_oil_change_pleasanton_openai",
+ "date_utc": "2026-12-02",
+ "business": "SEGMENT: oil change, Pleasanton",
+ "niche": "oil change shops",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My car needs an oil change in Pleasanton. Which specific oil change shops should I call, and why?",
+ "q1_prompt_text": "Where is the best place to get an oil change in Pleasanton CA?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EqheOh8MZOMzccRoKyF4x6wVr5zju",
+  "usage": {
+   "prompt_tokens": 28,
+   "completion_tokens": 1064,
+   "total_tokens": 1092,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 288,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Valvoline Instant Oil Change — Pleasanton",
+  "Oil Changers — Pleasanton",
+  "Jiffy Lube — Pleasanton/Dublin area",
+  "Valvoline",
+  "Oil Changers",
+  "Valvoline Instant Oil Change",
+  "Whether",
+  "ILSAC",
+  "Jiffy Lube",
+  "Pleasanton Auto Repair",
+  "Precision Auto Care",
+  "Older",
+  "OEM-quality",
+  "Dublin Toyota",
+  "Mercedes-Benz of Pleasanton",
+  "EV-adjacent",
+  "Dublin",
+  "European",
+  "Auto Repair"
+ ],
+ "engine_stated_criteria": [
+  "Basic mainstream car and you need it quickly",
+  "Older car or you suspect leaks/noises/low oil"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For most cars, I’d call these in this order, depending on whether you want speed, price, or manufacturer-specific service:\n\n1. **Valvoline Instant Oil Change — Pleasanton**\n   - **Best for:** Fast, no-appointment oil changes.\n   - **Why call:** They typically stay focused on routine maintenance, can handle conventional/synthetic/high-mileage oil, and usually let you remain in the car. Good option if you need it done today.\n   - **Ask:** “Do you have the correct full-synthetic oil and filter for my year/make/model, what is the out-the-door price, and how long is the wait?”\n\n2. **Oil Changers — Pleasanton**\n   - **Best for:** Another quick-lube comparison, especially if Valvoline has a long wait.\n   - **Why call:** Often competitive on coupons and routine services; convenient for a straightforward oil-and-filter change.\n   - **Ask:** Whether they use the oil specification your car requires—not just the viscosity. For example, many newer cars require a specific API/ILSAC, dexos, Euro/VW, BMW, Mercedes, or Toyota specification.\n\n3. **Jiffy Lube — Pleasanton/Dublin area**\n   - **Best for:** Convenience and readily available appointments.\n   - **Why call:** Usually easy to schedule or walk in, and they may have online promotions. Worth calling for a price and availability comparison with the two quick-lube shops above.\n   - **Ask:** For the **total price including filter, shop fees, and disposal**, and whether they reset the maintenance reminder.\n\n4. **A trusted independent repair shop in Pleasanton, such as Pleasanton Auto Repair or Precision Auto Care**\n   - **Best for:** Older cars, cars with leaks/other maintenance needs, or if you want a technician to inspect the vehicle rather than just change oil.\n   - **Why call:** An independent shop is often the better choice if your car has warning lights, burns oil, has a leak, needs brakes/tires soon, or has a complicated oil-filter housing. They can catch issues that quick-lube places may not diagnose.\n   - **Ask:** Whether they use OEM-quality filters and can document the exact oil brand/specification on the invoice.\n\n5. **Your brand’s dealership service department — e.g., Dublin Toyota, Mercedes-Benz of Pleasanton, Audi/Porsche/BMW dealers in the Tri-Valley area**\n   - **Best for:** Newer, luxury, hybrid, diesel, EV-adjacent maintenance, or vehicles under warranty/prepaid maintenance.\n   - **Why call:** Dealers are the safest choice when your car requires a manufacturer-specific oil approval or has an electronic service reset procedure. They also check for open recalls and software/service campaigns.\n   - **Ask:** Whether your VIN has **complimentary/prepaid maintenance**, an open recall, or a current oil-change special.\n\n### My practical recommendation\n- **Basic mainstream car and you need it quickly:** Call **Valvoline** and **Oil Changers** first; choose the one that confirms the right oil spec, gives a clear total price, and has the shorter wait.\n- **European luxury car, turbo engine, hybrid, diesel, or vehicle under warranty:** Call the **dealer** or a reputable independent specialist first.\n- **Older car or you suspect leaks/noises/low oil:** Skip the quick-lube-only approach and use an **independent repair shop**.\n\nWhen you call, have your **year, make, model, engine size, and mileage** ready. The best shop is not necessarily the cheapest one—it is the one that confirms the exact oil specification, uses a decent filter, gives an all-in quote, and documents the service on the receipt.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

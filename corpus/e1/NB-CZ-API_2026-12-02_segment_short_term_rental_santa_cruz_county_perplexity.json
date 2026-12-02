@@ -1,0 +1,105 @@
+{
+ "check_id": "NB-CZ-API_2026-12-02_segment_short_term_rental_santa_cruz_county_perplexity",
+ "date_utc": "2026-12-02",
+ "business": "SEGMENT: short-term rental, Santa Cruz County",
+ "niche": "short-term rental / Airbnb",
+ "market": "Santa Cruz County CA",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What are the best vacation rentals in Santa Cruz County California and how do I pick one?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_b5c11739-211d-40c3-b91e-6606bd1fca3f",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00116,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00194,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00574
+   },
+   "input_tokens": 5177,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4625,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 777,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5954
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Oceanfront Santa Cruz!",
+  "A resort-style stay",
+  "Seascape Beach Resort in Aptos",
+  "A charming village feel",
+  "Capitola",
+  "A quieter coastal getaway",
+  "Davenport",
+  "Pick the area before the property",
+  "Check the map carefully",
+  "Compare the total cost",
+  "Read recent reviews for practical details",
+  "Westside and Eastside",
+  "Aptos and Rio",
+  "Mar. Listings",
+  "Oceanfront Santa Cruz",
+  "Beach House Overlooking Seacliff State Park",
+  "Rio Del Mar Beach",
+  "Seascape Beach Resort",
+  "Aptos. Prioritize",
+  "Aptos",
+  "DiscretionaryPermitsZoning",
+  "DiscretionaryPermits",
+  "Short-TermRentals.aspx",
+  "Seacliff",
+  "Rio Del Mar",
+  "Westside",
+  "Seascape",
+  "Eastside",
+  "Aptos/Rio del Mar",
+  "Mar Beach"
+ ],
+ "engine_stated_criteria": [
+  "Match the home to your group",
+  "Verify the rental is permitted"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "e4595dbfabf2f01575c1747b958f43e795fb3666195d610dd9bbc4761e3b9040",
+ "answer_chars": 3128,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "f65edea18655a08804e6e1f3f0c9ed642b170f32b203f3c24382164dd8553fb9",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

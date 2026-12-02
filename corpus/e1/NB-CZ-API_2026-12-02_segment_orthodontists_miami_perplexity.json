@@ -1,0 +1,82 @@
+{
+ "check_id": "NB-CZ-API_2026-12-02_segment_orthodontists_miami_perplexity",
+ "date_utc": "2026-12-02",
+ "business": "SEGMENT: orthodontists, Miami",
+ "niche": "orthodontists",
+ "market": "Miami FL",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best orthodontist in Miami for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_d4778bfe-5bf7-4c57-8a3d-e661ae79fdb1",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00111,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00077,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00452
+   },
+   "input_tokens": 5001,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4454,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 308,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5309
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Dr. Carmen Garcia-Paul at Miami Orthodontic Specialists",
+  "Dr. Francesca Pietri",
+  "Dr. Maria E. Yazji",
+  "Invisalign. Based",
+  "Dr. Carmen Garcia-Paul",
+  "Miami Orthodontic Specialists",
+  "Invisalign. It",
+  "South Miami",
+  "Invisalign",
+  "American Association of Orthodontists"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "e119bfb329a3e6fda5d9fb97361c043f882a1f36afbfca927c68e6d32b4dedde",
+ "answer_chars": 1044,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "32b5678b71eeccd6f94ef23847760dff1bdafadddc6d348444e814b0f59d9ae5",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}
