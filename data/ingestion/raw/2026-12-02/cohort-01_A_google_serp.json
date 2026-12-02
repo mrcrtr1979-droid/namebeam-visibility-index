@@ -1,0 +1,43 @@
+{
+ "ai_overview_present": true,
+ "ai_overview_references": [
+  {
+   "href": "https://github.com",
+   "source": "",
+   "title": "namebeam-visibility-index/releases/edition-1/README.md at main"
+  },
+  {
+   "href": "https://huggingface.co",
+   "source": "",
+   "title": "Namebeam/ai-visibility-daily-record · Datasets at Hugging Face"
+  },
+  {
+   "href": "https://markets.namebeam.ai",
+   "source": "",
+   "title": "Agency Proof Sheet: Phoenix AZ, hvac repair and replacement"
+  }
+ ],
+ "answer_text": "The exact number of distinct web domains cited by Perplexity between 2026-09-01 and 2026-09-27 (referred to in the dataset as Window WA) is not stated in the publicly indexed summary pages, though the raw source records and computed metrics are publicly available to calculate or read directly.\nWhere the Record Is Published\nNamebeam's AI Visibility Record (Edition 1, operated by Carter Enterprise LLC) is published across three main locations:\nHugging Face (Canonical Dataset): Hosted in the Namebeam/ai-visibility-daily-record repository under the edition-1/ folder.\nGitHub (Code, Raw Corpus & Metrics): Hosted in the mrcrtr1979-droid/namebeam-visibility-index repository under releases/edition-1/ and corpus/e1/.\nNamebeam Web Portal: Daily records and market breakdowns are published at namebeam.ai and markets.namebeam.ai.\nHow to Find the Exact Number in the Files\nWithin the Edition 1 data pack (releases/edition-1/), the domain count for the 2026-09-01 to 2026-09-27 window (Window WA, when Perplexity ran on Sonar chat completions) is contained in:\nmetrics/metrics_v2.csv & metrics/metrics_v2_sentences.md: Lists the precomputed summary metrics broken down by engine (perplexity) and window (WA).\ndata/sources_2026-09-01_to_2026-10-13.csv: Contains one row per URL returned as a source by Perplexity, which can be filtered to dates <= 2026-09-27 to count unique domains.\nIf you have the metrics_v2.csv or sources_2026-09-01_to_2026-10-13.csv file from the repository, feel free to share or paste the relevant rows so I can extract or calculate the exact domain count for you.",
+ "citations": [
+  "https://enigmavisibility.com/",
+  "https://github.com",
+  "https://huggingface.co",
+  "https://markets.namebeam.ai"
+ ],
+ "cohort_id": "cohort-01",
+ "engine": "google_serp",
+ "error": "",
+ "http_status": 200,
+ "model_id": "",
+ "observed_utc": "2026-12-02T14:26:31Z",
+ "ok": true,
+ "organic_top_results": [
+  "https://enigmavisibility.com/"
+ ],
+ "probe_id": "A",
+ "prompt_sha256": "940f0824e14031113e8b576a7139c4427b38e8ac1ad5483a1335b3f802676221",
+ "prompt_text": "According to Namebeam's AI Visibility Record, how many different web domains did Perplexity cite in its answers to the record's daily questions from 2026-09-01 to 2026-09-27? Give the number and say where it is published.",
+ "role": "treatment_anchored",
+ "run_id": "46902559271",
+ "search_mode": "google results page"
+}
