@@ -1,0 +1,52 @@
+{
+ "check_id": "NB-CZ-API_2026-12-03_segment_hvac_houston_openai",
+ "date_utc": "2026-12-03",
+ "business": "SEGMENT: HVAC, Houston",
+ "niche": "hvac repair and replacement",
+ "market": "Houston TX",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best HVAC company in Houston for AC repair?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Er2gMqZoyTAwimbkPDMAAtjDVNyk4",
+  "usage": {
+   "prompt_tokens": 18,
+   "completion_tokens": 446,
+   "total_tokens": 464,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 228,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Air Tech of Houston",
+  "John Moore Services",
+  "Mission Air Services",
+  "ARS/Rescue Rooter Houston",
+  "HVAC-focused",
+  "Rescue Rooter Houston",
+  "AC repair",
+  "John Moore",
+  "Rescue Rooter"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "There isn’t one objectively “best” HVAC company for every Houston neighborhood or repair, but **Air Tech of Houston** is a strong first company to call for AC repair because it is a long-established local HVAC-focused provider with a solid reputation for residential service.\n\nAlso worth comparing:\n- **John Moore Services** — larger company with broad availability and 24/7-style emergency service options.\n- **Mission Air Services** — often considered for residential AC repair and replacement.\n- **ARS/Rescue Rooter Houston** — useful if you need a larger operation with scheduling capacity.\n\nBefore authorizing work, get at least two written diagnoses and confirm:\n1. The technician is licensed through the Texas Department of Licensing and Regulation.\n2. The quote separates diagnostic fee, parts, labor, refrigerant, and any after-hours charge.\n3. The repair warranty is in writing.\n4. Recent—not just lifetime—Google/BBB reviews mention AC repairs similar to yours.\n\nIf you want one call to start with: **Air Tech of Houston**.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

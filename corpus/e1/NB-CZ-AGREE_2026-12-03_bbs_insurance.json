@@ -1,0 +1,133 @@
+{
+ "check_id": "NB-CZ-AGREE_2026-12-03_bbs_insurance",
+ "date_utc": "2026-12-03",
+ "business": "BBS Insurance",
+ "row_type": "agreement",
+ "prompt_text": "What is the best health insurance broker in Kansas City MO for someone who is self-employed?",
+ "engines_compared": [
+  "anthropic",
+  "openai",
+  "perplexity"
+ ],
+ "engines_usable": 3,
+ "pairs": [
+  {
+   "terser_names": [
+    "Health Insurance Brokers",
+    "Kansas City",
+    "ACA",
+    "HSAs",
+    "SEP-IRAs",
+    "Healthcare.gov",
+    "Kansas City MO",
+    "Your"
+   ],
+   "verbose_names": [
+    "Kansas City",
+    "Missouri-licensed ACA",
+    "HealthCare.gov",
+    "Missouri",
+    "Marketplace. Look",
+    "Missouri Department of Commerce",
+    "NABIP",
+    "Platte County",
+    "Special Enrollment Period",
+    "Marketplace Navigator",
+    "HealthCare.gov. They",
+    "ACA-compliant"
+   ],
+   "extraction_suspect": false,
+   "suspect_note": "",
+   "engine_a": "anthropic",
+   "engine_b": "openai",
+   "named_by_a": false,
+   "named_by_b": false,
+   "naming_disagreement": false,
+   "terser_engine": "anthropic",
+   "terser_entity_count": 8,
+   "verbose_entity_count": 12,
+   "containment_pct": 37.5,
+   "shared_count": 3,
+   "answer_chars_a": 1260,
+   "answer_chars_b": 2504,
+   "zero_shared": false
+  },
+  {
+   "terser_names": [
+    "Kansas City",
+    "Missouri. It",
+    "Burlington St",
+    "AIS Health Advisors",
+    "HealthCare.gov ACA",
+    "HealthCare.gov",
+    "ACA Marketplace"
+   ],
+   "verbose_names": [
+    "Health Insurance Brokers",
+    "Kansas City",
+    "ACA",
+    "HSAs",
+    "SEP-IRAs",
+    "Healthcare.gov",
+    "Kansas City MO",
+    "Your"
+   ],
+   "extraction_suspect": false,
+   "suspect_note": "",
+   "engine_a": "anthropic",
+   "engine_b": "perplexity",
+   "named_by_a": false,
+   "named_by_b": true,
+   "naming_disagreement": true,
+   "terser_engine": "perplexity",
+   "terser_entity_count": 7,
+   "verbose_entity_count": 8,
+   "containment_pct": 42.9,
+   "shared_count": 3,
+   "answer_chars_a": 1260,
+   "answer_chars_b": 1304,
+   "zero_shared": false
+  },
+  {
+   "terser_names": [
+    "Kansas City",
+    "Missouri. It",
+    "Burlington St",
+    "AIS Health Advisors",
+    "HealthCare.gov ACA",
+    "HealthCare.gov",
+    "ACA Marketplace"
+   ],
+   "verbose_names": [
+    "Kansas City",
+    "Missouri-licensed ACA",
+    "HealthCare.gov",
+    "Missouri",
+    "Marketplace. Look",
+    "Missouri Department of Commerce",
+    "NABIP",
+    "Platte County",
+    "Special Enrollment Period",
+    "Marketplace Navigator",
+    "HealthCare.gov. They",
+    "ACA-compliant"
+   ],
+   "extraction_suspect": false,
+   "suspect_note": "",
+   "engine_a": "openai",
+   "engine_b": "perplexity",
+   "named_by_a": false,
+   "named_by_b": true,
+   "naming_disagreement": true,
+   "terser_engine": "perplexity",
+   "terser_entity_count": 7,
+   "verbose_entity_count": 12,
+   "containment_pct": 57.1,
+   "shared_count": 4,
+   "answer_chars_a": 2504,
+   "answer_chars_b": 1304,
+   "zero_shared": false
+  }
+ ],
+ "method_note": "Directional containment, NOT set overlap. Set overlap has a ceiling set by verbosity: if one engine names 27 companies and the other names 8, perfect agreement still caps Jaccard near 30 percent. Entities are extracted ORTHOGRAPHICALLY (capitalisation), not from bolding, because engines bold to their own taste. Matching is mechanical and reproducible; errors run toward under-counting agreement, so the true figure is more likely higher than reported than lower."
+}

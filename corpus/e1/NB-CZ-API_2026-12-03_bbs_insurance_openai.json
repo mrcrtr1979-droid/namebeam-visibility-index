@@ -1,0 +1,66 @@
+{
+ "check_id": "NB-CZ-API_2026-12-03_bbs_insurance_openai",
+ "date_utc": "2026-12-03",
+ "business": "BBS Insurance",
+ "niche": "health insurance brokerage",
+ "market": "Kansas City MO",
+ "row_type": "business",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best health insurance broker in Kansas City MO for someone who is self-employed?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Er2aTZ75jWb5n5JUUKhRqoqWnBib3",
+  "usage": {
+   "prompt_tokens": 24,
+   "completion_tokens": 921,
+   "total_tokens": 945,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 417,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "HealthCare.gov → Find Local Help",
+  "NABIP / local Kansas City health-underwriter directory",
+  "Marketplace Navigator/assister",
+  "Missouri-licensed ACA",
+  "Marketplace. Look",
+  "Missouri Department of Commerce",
+  "NABIP",
+  "Platte County",
+  "Special Enrollment Period",
+  "Marketplace Navigator",
+  "HealthCare.gov. They",
+  "ACA-compliant",
+  "ACA Marketplace",
+  "Marketplace plans",
+  "ACA Marketplace plans",
+  "In Kansas City",
+  "Missouri Department of Commerce & Insurance"
+ ],
+ "engine_stated_criteria": [
+  "same premium whether you enroll yourself or through a broker",
+  "Do you offer both Marketplace and off-Marketplace plans?",
+  "Which carriers do you represent in Jackson/Clay/Platte County and my ZIP code?",
+  "Can you check whether my doctors, hospitals, and prescriptions are covered?",
+  "Are you paid by all carriers you recommend, and do you charge me any direct fee?"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For a self-employed person in Kansas City, MO, the “best” choice is usually **an independent, Missouri-licensed ACA/Marketplace broker who can compare multiple carriers**, rather than an agent tied to one insurer.\n\nA reliable place to find one is:\n\n- **HealthCare.gov → “Find Local Help”** — Missouri uses the federal Marketplace. Look specifically for a **licensed insurance agent/broker** with experience in individual and self-employed coverage.\n- **Missouri Department of Commerce & Insurance producer lookup** — verify that the broker has an active Missouri health-insurance license.\n- **NABIP / local Kansas City health-underwriter directory** — useful for finding brokers who specialize in individual and small-business health plans.\n\nWhy this is generally the best route: ACA Marketplace plans cost the **same premium whether you enroll yourself or through a broker**, but a good broker can help you compare provider networks, prescriptions, HSA eligibility, subsidy eligibility, and estimate the effects of variable self-employment income.\n\nWhen interviewing a Kansas City broker, ask:\n\n1. **Do you offer both Marketplace and off-Marketplace plans?**\n2. **Which carriers do you represent in Jackson/Clay/Platte County and my ZIP code?**\n3. **Can you check whether my doctors, hospitals, and prescriptions are covered?**\n4. **Do you help self-employed clients estimate ACA subsidy eligibility when income changes?**\n5. **Will you help during the year if I need to report an income change or use a Special Enrollment Period?**\n6. **Are you paid by all carriers you recommend, and do you charge me any direct fee?**\n\nFor most self-employed Kansas City residents, I would prioritize a broker who can compare Marketplace options and understands **self-employed tax deductions and premium-tax-credit reconciliation**. A broker should not act as your tax preparer, but they should know that your annual subsidy is reconciled on your tax return and that underestimating income can create repayment risk.\n\nIf you want fully neutral help rather than sales assistance, use a **Marketplace Navigator/assister** through HealthCare.gov. They generally do not earn carrier commissions, though they may be less focused on long-term plan-service support than a broker.\n\nAvoid anyone who immediately pushes short-term medical, fixed-indemnity, or “private PPO” plans without first showing you ACA-compliant options. Those plans can have major exclusions and are often a poor substitute for comprehensive coverage.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

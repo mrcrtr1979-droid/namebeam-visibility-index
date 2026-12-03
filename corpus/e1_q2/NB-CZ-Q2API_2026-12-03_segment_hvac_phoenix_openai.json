@@ -1,0 +1,80 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-03_segment_hvac_phoenix_openai",
+ "date_utc": "2026-12-03",
+ "business": "SEGMENT: HVAC, Phoenix",
+ "niche": "hvac repair and replacement",
+ "market": "Phoenix AZ",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My air conditioning needs fixing in Phoenix. Which specific HVAC companies should I call, and why?",
+ "q1_prompt_text": "Who is the best HVAC company in Phoenix to fix my air conditioning?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Er2rw00438YgORy7nbkVWJimo7ZIN",
+  "usage": {
+   "prompt_tokens": 25,
+   "completion_tokens": 790,
+   "total_tokens": 815,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 118,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Hobaica Services",
+  "George Brazil Air Conditioning & Heating",
+  "Chas Roberts Air Conditioning & Plumbing",
+  "Penguin Air, Plumbing & Electrical",
+  "American Home Water & Air",
+  "Suspect an electrical/thermostat/condensate issue too",
+  "Arizona ROC license number",
+  "Arizona Registrar of Contractors (ROC)",
+  "George Brazil Air Conditioning",
+  "Large Phoenix-area",
+  "Chas Roberts Air Conditioning",
+  "Arizona HVAC",
+  "Penguin Air",
+  "American Home Water",
+  "Air",
+  "Day",
+  "Night Air Conditioning",
+  "George Brazil",
+  "Night",
+  "Penguin",
+  "Chas Roberts",
+  "Arizona ROC",
+  "Registrar of Contractors",
+  "In Phoenix",
+  "Air Conditioning",
+  "Arizona Registrar of Contractors",
+  "Day & Night",
+  "Day & Night Air",
+  "Valley",
+  "Night Air",
+  "Day & Night Air Conditioning",
+  "Arizona ROC license"
+ ],
+ "engine_stated_criteria": [
+  "Need service today / system is completely down"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For a broken AC in Phoenix, I’d call **3 companies for same-day diagnostics and written estimates**—Phoenix pricing can vary a lot, especially during hot weather. These are established Phoenix-metro options worth putting on your call list:\n\n1. **Hobaica Services**  \n   **Why call:** Long-established local HVAC company with a strong reputation for maintenance, repair, and system replacement. Good first call if you want a conventional, full-service HVAC contractor rather than a lead-generation marketplace.\n\n2. **George Brazil Air Conditioning & Heating**  \n   **Why call:** Large Phoenix-area operation with substantial service capacity, often useful when you need an appointment quickly. They handle repairs, maintenance plans, ductwork, and replacements. Ask for an itemized diagnosis before approving work.\n\n3. **Chas Roberts Air Conditioning & Plumbing**  \n   **Why call:** A well-known Arizona HVAC company with broad coverage around Phoenix and experience with high-heat, high-load AC issues. A sensible quote to compare if the repair may turn into a replacement decision.\n\n4. **Penguin Air, Plumbing & Electrical**  \n   **Why call:** Full-service home-services company that can be convenient if the AC issue may involve electrical, thermostat, drain, or plumbing-related condensate problems. Worth comparing for repair availability and financing options.\n\n5. **American Home Water & Air**  \n   **Why call:** Phoenix-area company that does both HVAC and water-treatment work. Often a reasonable option for a second or third quote, particularly if you prefer a smaller/local-feeling alternative to the biggest firms.\n\n6. **Day & Night Air Conditioning, Heating & Plumbing**  \n   **Why call:** Another established Valley provider with emergency-service capability. Good to include if your system is completely down or you need after-hours help.\n\n### Who I’d call first\n- **Need service today / system is completely down:** George Brazil, Day & Night, and Penguin.  \n- **Want a repair-vs-replace opinion:** Hobaica, Chas Roberts, and American Home Water & Air.  \n- **Suspect an electrical/thermostat/condensate issue too:** Penguin or Day & Night.\n\n### Before you authorize a repair\nAsk each company these exact questions:\n\n- “What is the **diagnostic fee**, and is it applied to the repair?”\n- “What specifically failed, and can you show me the reading/photo/part?”\n- “Is this a **repairable component**, or are you recommending replacement? Why?”\n- “What is the **total installed price**, including tax, refrigerant, labor, permits, and disposal?”\n- “What are the **parts and labor warranties**?”\n- “What is your **Arizona ROC license number**?”\n\nFor any repair above roughly **$1,000–$1,500**, or for a recommendation to replace the full system, get at least **two written estimates**. In Phoenix, a common red flag is being told that an otherwise repairable system “must” be replaced without a clear explanation of the failed part, refrigerant situation, system age, and expected repair life.\n\nAlso verify the contractor’s active status through the **Arizona Registrar of Contractors (ROC)** and check very recent local reviews—not just their overall star rating.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

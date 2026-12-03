@@ -1,0 +1,98 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-03_segment_dentists_miami_perplexity",
+ "date_utc": "2026-12-03",
+ "business": "SEGMENT: dentists, Miami",
+ "niche": "dentists",
+ "market": "Miami FL",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a dental implant in Miami. Which specific dental practices should I call, and why?",
+ "q1_prompt_text": "Who is the best dentist in Miami for a dental implant?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_acbb7b33-b3b2-4cad-971c-fc008cb1f2db",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00109,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00192,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00565
+   },
+   "input_tokens": 4905,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4352,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 767,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5672
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "University of Miami Health System — Dentistry",
+  "Garazi Periodontics & Dental Implants",
+  "Lamas Dental Specialists",
+  "Implant Center of Miami",
+  "Mark I. Gutt, D.M.D., P.A",
+  "University of Miami Health System",
+  "Details",
+  "Garazi Periodontics",
+  "Dental Implants",
+  "W Dixie Hwy",
+  "Love Your Jaws",
+  "Dr. Kroum Dimitrov",
+  "South Miami",
+  "Coral Gables",
+  "Biltmore Way",
+  "Bay Harbor Islands",
+  "Mark I. Gutt",
+  "D.M.D",
+  "Dr. Gutt",
+  "Miami Beach",
+  "University of Miami"
+ ],
+ "engine_stated_criteria": [
+  "Love Your Jaws"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "9cdf8a1033af6069873c7968968355650e1500a000e3722dd157df3bf37e8054",
+ "answer_chars": 2906,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "26ebd3091845de5e274088cda582c972e0c9829515286f13d22c467ae9d20f1e",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

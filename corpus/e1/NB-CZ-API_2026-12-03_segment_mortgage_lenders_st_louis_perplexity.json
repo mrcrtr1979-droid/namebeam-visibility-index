@@ -1,0 +1,81 @@
+{
+ "check_id": "NB-CZ-API_2026-12-03_segment_mortgage_lenders_st_louis_perplexity",
+ "date_utc": "2026-12-03",
+ "business": "SEGMENT: mortgage lenders, St. Louis",
+ "niche": "mortgage lenders",
+ "market": "St. Louis MO",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best mortgage lender in St. Louis MO for a home purchase loan?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_6c56fe06-8c33-45b3-b371-182559c86351",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00218,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.0009,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00572
+   },
+   "input_tokens": 9288,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 8737,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 358,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 9646
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "A reasonable St. Louis shortlist",
+  "Gershman Mortgage",
+  "Midwest BankCentre",
+  "A local mortgage broker",
+  "Veterans United",
+  "Loan Estimates from at least three",
+  "Liberty Lending Consultants",
+  "The Pinnacle Loans",
+  "My practical recommendation"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "6bcc5dcde4130a39dc8332b1d280874e0e0ae67798f60bd873b7f4dd12ae61f5",
+ "answer_chars": 1260,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "01c3696d5f052e10986bdbe9d4acddc5b6eba11d9450364b3f57004b8ea68d79",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

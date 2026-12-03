@@ -1,0 +1,173 @@
+{
+ "check_id": "NB-CZ-AGREE_2026-12-03_segment_pi_car_accident_intake_pleasanton_shotland_pilot",
+ "date_utc": "2026-12-03",
+ "business": "SEGMENT: PI car accident intake, Pleasanton (Shotland pilot)",
+ "row_type": "agreement",
+ "prompt_text": "I was in a car accident in Pleasanton CA. Which lawyer should I hire for my injury case?",
+ "engines_compared": [
+  "anthropic",
+  "gemini",
+  "openai",
+  "perplexity"
+ ],
+ "engines_usable": 4,
+ "pairs": [
+  {
+   "terser_names": [],
+   "verbose_names": [
+    "Google Reviews",
+    "Alameda County"
+   ],
+   "extraction_suspect": false,
+   "suspect_note": "",
+   "engine_a": "anthropic",
+   "engine_b": "gemini",
+   "named_by_a": false,
+   "named_by_b": false,
+   "naming_disagreement": false,
+   "terser_engine": "gemini",
+   "terser_entity_count": 0,
+   "verbose_entity_count": 2,
+   "containment_pct": null,
+   "shared_count": 0,
+   "answer_chars_a": 1152,
+   "answer_chars_b": 238,
+   "zero_shared": false
+  },
+  {
+   "terser_names": [
+    "Google Reviews",
+    "Alameda County"
+   ],
+   "verbose_names": [
+    "California",
+    "Alameda County",
+    "LicenseeSearch"
+   ],
+   "extraction_suspect": false,
+   "suspect_note": "",
+   "engine_a": "anthropic",
+   "engine_b": "openai",
+   "named_by_a": false,
+   "named_by_b": false,
+   "naming_disagreement": false,
+   "terser_engine": "anthropic",
+   "terser_entity_count": 2,
+   "verbose_entity_count": 3,
+   "containment_pct": 50.0,
+   "shared_count": 1,
+   "answer_chars_a": 1152,
+   "answer_chars_b": 2592,
+   "zero_shared": false
+  },
+  {
+   "terser_names": [
+    "Google Reviews",
+    "Alameda County"
+   ],
+   "verbose_names": [
+    "Law Offices of Teresa Li",
+    "Duncan Law Firm",
+    "Stephen M. Fuerch",
+    "State Bar of California Attorney Search",
+    "LicenseeSearch",
+    "QuickSearch"
+   ],
+   "extraction_suspect": true,
+   "suspect_note": "Zero shared entities while BOTH engines named several. That is more often an extraction defect than real disagreement. Do not publish this pair until the name lists above have been read.",
+   "engine_a": "anthropic",
+   "engine_b": "perplexity",
+   "named_by_a": false,
+   "named_by_b": false,
+   "naming_disagreement": false,
+   "terser_engine": "anthropic",
+   "terser_entity_count": 2,
+   "verbose_entity_count": 6,
+   "containment_pct": 0.0,
+   "shared_count": 0,
+   "answer_chars_a": 1152,
+   "answer_chars_b": 1319,
+   "zero_shared": true
+  },
+  {
+   "terser_names": [],
+   "verbose_names": [
+    "California",
+    "Alameda County",
+    "LicenseeSearch"
+   ],
+   "extraction_suspect": false,
+   "suspect_note": "",
+   "engine_a": "gemini",
+   "engine_b": "openai",
+   "named_by_a": false,
+   "named_by_b": false,
+   "naming_disagreement": false,
+   "terser_engine": "gemini",
+   "terser_entity_count": 0,
+   "verbose_entity_count": 3,
+   "containment_pct": null,
+   "shared_count": 0,
+   "answer_chars_a": 238,
+   "answer_chars_b": 2592,
+   "zero_shared": false
+  },
+  {
+   "terser_names": [],
+   "verbose_names": [
+    "Law Offices of Teresa Li",
+    "Duncan Law Firm",
+    "Stephen M. Fuerch",
+    "State Bar of California Attorney Search",
+    "LicenseeSearch",
+    "QuickSearch"
+   ],
+   "extraction_suspect": false,
+   "suspect_note": "",
+   "engine_a": "gemini",
+   "engine_b": "perplexity",
+   "named_by_a": false,
+   "named_by_b": false,
+   "naming_disagreement": false,
+   "terser_engine": "gemini",
+   "terser_entity_count": 0,
+   "verbose_entity_count": 6,
+   "containment_pct": null,
+   "shared_count": 0,
+   "answer_chars_a": 238,
+   "answer_chars_b": 1319,
+   "zero_shared": false
+  },
+  {
+   "terser_names": [
+    "California",
+    "Alameda County",
+    "LicenseeSearch"
+   ],
+   "verbose_names": [
+    "Law Offices of Teresa Li",
+    "Duncan Law Firm",
+    "Stephen M. Fuerch",
+    "State Bar of California Attorney Search",
+    "LicenseeSearch",
+    "QuickSearch"
+   ],
+   "extraction_suspect": false,
+   "suspect_note": "",
+   "engine_a": "openai",
+   "engine_b": "perplexity",
+   "named_by_a": false,
+   "named_by_b": false,
+   "naming_disagreement": false,
+   "terser_engine": "openai",
+   "terser_entity_count": 3,
+   "verbose_entity_count": 6,
+   "containment_pct": 66.7,
+   "shared_count": 2,
+   "answer_chars_a": 2592,
+   "answer_chars_b": 1319,
+   "zero_shared": false
+  }
+ ],
+ "method_note": "Directional containment, NOT set overlap. Set overlap has a ceiling set by verbosity: if one engine names 27 companies and the other names 8, perfect agreement still caps Jaccard near 30 percent. Entities are extracted ORTHOGRAPHICALLY (capitalisation), not from bolding, because engines bold to their own taste. Matching is mechanical and reproducible; errors run toward under-counting agreement, so the true figure is more likely higher than reported than lower."
+}

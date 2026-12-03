@@ -1,0 +1,92 @@
+{
+ "check_id": "NB-CZ-API_2026-12-03_segment_short_term_rental_santa_cruz_county_perplexity",
+ "date_utc": "2026-12-03",
+ "business": "SEGMENT: short-term rental, Santa Cruz County",
+ "niche": "short-term rental / Airbnb",
+ "market": "Santa Cruz County CA",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What are the best vacation rentals in Santa Cruz County California and how do I pick one?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_6a01bfe9-3a1f-4354-8d9c-41b2c02414c4",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.0012,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00155,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00539
+   },
+   "input_tokens": 5338,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4786,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 620,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5958
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Capitola Nook Along the Creek",
+  "Seascape Beach Resort condo in Aptos",
+  "A Santa Cruz Boardwalk-area rental",
+  "Davenport",
+  "Pick the area first",
+  "Compare the total price",
+  "Read recent reviews closely",
+  "Check the map and access details",
+  "Seascape Beach Resort",
+  "Aptos",
+  "Seacliff",
+  "Capitola",
+  "Boardwalk",
+  "Aptos/Seacliff",
+  "Seascape",
+  "Book",
+  "Santa Cruz Boardwalk"
+ ],
+ "engine_stated_criteria": [
+  "Match the home to your group",
+  "Confirm the rental is authorized"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "98fdcc2421393c8b2e0aa46813b6d70647560c99a4a4e1ca951f7c37e6260e9f",
+ "answer_chars": 2430,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "8f293e616b1789f770ff5a850fd116144cc9788452bcb93b6356fa1595eb20b3",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

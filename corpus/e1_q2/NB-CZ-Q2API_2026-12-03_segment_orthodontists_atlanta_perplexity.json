@@ -1,0 +1,102 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-03_segment_orthodontists_atlanta_perplexity",
+ "date_utc": "2026-12-03",
+ "business": "SEGMENT: orthodontists, Atlanta",
+ "niche": "orthodontists",
+ "market": "Atlanta GA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need braces or Invisalign in Atlanta. Which specific orthodontists should I call, and why?",
+ "q1_prompt_text": "Who is the best orthodontist in Atlanta for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_21a12db9-6a06-47da-b00a-a3820f7dc42f",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00092,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00177,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00533
+   },
+   "input_tokens": 4228,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 3675,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 706,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 4934
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Harris Orthodontics — Dr. Peyton Harris",
+  "King, McCune & Moore Orthodontics",
+  "Rêve Orthodontics — Dr. Meagan Sturm",
+  "Quest Orthodontics — Dr. Arjun Patel",
+  "West Paces Ferry Orthodontics",
+  "Buckhead Orthodontics",
+  "My practical shortlist",
+  "Invisalign",
+  "Harris Orthodontics",
+  "Dr. Peyton Harris",
+  "Board-certified",
+  "Invisalign. A",
+  "Marietta St NW",
+  "King",
+  "McCune",
+  "Moore Orthodontics",
+  "Invisalign. Worth",
+  "Dr. Meagan Sturm",
+  "Monroe Dr NE",
+  "Quest Orthodontics",
+  "Dr. Arjun Patel",
+  "Sandy Springs",
+  "West Paces Ferry",
+  "Buckhead",
+  "Midtown",
+  "Board-Certified Orthodontist",
+  "Rêve Orthodontics"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "49890522c9ef45d0f7a8ea47221ea15b5c4350bf2fd0055178f976f3efb689b6",
+ "answer_chars": 2699,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "038ee36dc10942539b4fd729f13e65b30dec53bd7e36ad64dd716961cc7296e9",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

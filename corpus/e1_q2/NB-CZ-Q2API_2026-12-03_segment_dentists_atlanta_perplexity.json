@@ -1,0 +1,95 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-03_segment_dentists_atlanta_perplexity",
+ "date_utc": "2026-12-03",
+ "business": "SEGMENT: dentists, Atlanta",
+ "niche": "dentists",
+ "market": "Atlanta GA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a dental implant in Atlanta. Which specific dental practices should I call, and why?",
+ "q1_prompt_text": "Who is the best dentist in Atlanta for a dental implant?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_c8f1befc-f15d-41ac-ad44-2a8d9e2a3b20",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00102,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00172,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00538
+   },
+   "input_tokens": 4649,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4096,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 689,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5338
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Periodontal Associates of Georgia",
+  "Southern Roots Periodontics & Implant Dentistry",
+  "Georgia Prosthodontics",
+  "Dr. Kevin Lowden, Atlanta Dental Restorative Specialist",
+  "Periodontal Specialists of Vinings",
+  "Piedmont Rd NE",
+  "Dr. Andreina Izarra",
+  "Southern Roots Periodontics",
+  "Implant Dentistry",
+  "Dresden Dr NE",
+  "Dr. Brandon Frodge",
+  "Peachtree Rd NE",
+  "Dr. Kevin Lowden",
+  "Atlanta Dental Restorative Specialist",
+  "Mt Vernon Hwy NE",
+  "Galleria Pkwy SE",
+  "Dr. Husam Bezreh",
+  "Buckhead",
+  "A prosthodontist",
+  "Periodontal Specialists"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "98f7f995e4b7ab2cc05e24629f70e0e9c43f7b1027f99805d2d349bbf07d2079",
+ "answer_chars": 2550,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "32006d84ce9fbcd287694a6dc240d4e6d291bed4818b95d2bd99b220aa7ff51d",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

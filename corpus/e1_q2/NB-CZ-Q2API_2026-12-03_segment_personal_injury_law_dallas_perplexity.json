@@ -1,0 +1,87 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-03_segment_personal_injury_law_dallas_perplexity",
+ "date_utc": "2026-12-03",
+ "business": "SEGMENT: personal injury law, Dallas",
+ "niche": "personal injury attorneys",
+ "market": "Dallas TX",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a personal injury lawyer in Dallas after a truck accident. Which specific law firms should I call, and why?",
+ "q1_prompt_text": "Who is the best personal injury lawyer in Dallas for a truck accident case?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_a7eba5e9-f8bb-4bb8-b9a6-16e87a5e67d9",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00109,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00162,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00535
+   },
+   "input_tokens": 4925,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4367,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 647,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5572
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Miller Weisbrod Olesky",
+  "McGilberry & Shirer",
+  "The Law Firm of Aaron A. Herbert",
+  "Grossman Law Offices",
+  "Varghese Summersett",
+  "Truck",
+  "Clay Miller",
+  "McGilberry",
+  "Bill Shirer",
+  "Personal Injury Trial Law. Ask",
+  "Texas Board of Legal Specialization",
+  "Aaron A. Herbert"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "70c452236732f6de08f2929bd34ccd8a87fa8be7c8f106317c3ab3fd28b75625",
+ "answer_chars": 2414,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "11237ea3fb2aae210015dceb96522749537104a2235a9fff2b2711c08e5e67e6",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

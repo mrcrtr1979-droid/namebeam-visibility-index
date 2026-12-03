@@ -1,0 +1,81 @@
+{
+ "check_id": "NB-CZ-API_2026-12-03_segment_orthodontists_dallas_perplexity",
+ "date_utc": "2026-12-03",
+ "business": "SEGMENT: orthodontists, Dallas",
+ "niche": "orthodontists",
+ "market": "Dallas TX",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best orthodontist in Dallas for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_cb5f5b97-ab87-4b66-b59c-408490b6fa29",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00107,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00091,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00462
+   },
+   "input_tokens": 4821,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4274,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 364,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5185
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Dr. Hessam Rahimi, Fusion Orthodontics",
+  "Dr. Gayle Glenn",
+  "Dr. Christine Porter Ellis",
+  "Dr. James Blackburn",
+  "Invisalign",
+  "Dr. Hessam Rahimi",
+  "Fusion Orthodontics",
+  "American Association of Orthodontists",
+  "AAO-listed"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "5b68c802c9d249d9d52427ea369661779b8b5f81cfc9531875649bbb0e0d2ef5",
+ "answer_chars": 1235,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "3b5b71ed5e361d63442c9e665a9714a650f9bfb6416f332f10894e9eff1af902",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

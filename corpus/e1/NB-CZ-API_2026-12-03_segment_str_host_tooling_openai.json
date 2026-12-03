@@ -1,0 +1,54 @@
+{
+ "check_id": "NB-CZ-API_2026-12-03_segment_str_host_tooling_openai",
+ "date_utc": "2026-12-03",
+ "business": "SEGMENT: STR host tooling",
+ "niche": "short-term rental software",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best tool for an Airbnb host to set nightly pricing and analyze a market before buying?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Er2ctTYEuMO0VPd9rYKgCBsmNRo0c",
+  "usage": {
+   "prompt_tokens": 26,
+   "completion_tokens": 683,
+   "total_tokens": 709,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 90,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "PriceLabs",
+  "AirDNA",
+  "Beyond",
+  "Wheelhouse",
+  "AirDNA + manual comp review",
+  "After launching",
+  "AirDNA for acquisition research",
+  "PriceLabs for ongoing nightly pricing",
+  "Market",
+  "Use",
+  "Before"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For most Airbnb hosts, the best setup is:\n\n- **PriceLabs** for setting and automating nightly pricing\n- **AirDNA** for analyzing a market before buying a property\n\nIf you want **one tool only**, choose **AirDNA** because it is stronger for investment-market research and also includes pricing-related data. But once you own or list the property, many hosts prefer **PriceLabs** for day-to-day dynamic pricing.\n\n### Best by use case\n\n| Need | Best tool | Why |\n|---|---|---|\n| Automated nightly pricing | **PriceLabs** | Strong dynamic pricing, minimum-stay rules, seasonal adjustments, event pricing, and customizable strategies |\n| Market research before purchase | **AirDNA** | Market occupancy, ADR, revenue estimates, supply growth, seasonality, comparable listings, and rentalizer projections |\n| One platform for both | **AirDNA** | Better investment analysis; adequate pricing intelligence |\n| Easy pricing automation for a new host | **Beyond** or **Wheelhouse** | Good alternatives, often simpler depending on your PMS/channel manager |\n| Deep neighborhood-level investment underwriting | **AirDNA + manual comp review** | No software replaces reviewing actual comparable listings and local regulations |\n\n### My recommendation\n\n**Before buying:**  \nUse **AirDNA** to evaluate:\n\n- Historical occupancy and average daily rate\n- Estimated annual gross revenue\n- Seasonality and low-season downside\n- Active listing growth / oversupply risk\n- Property-type performance: entire home vs. condo, bedroom count, pool, pet-friendly, etc.\n- Comparable properties within a tight radius\n- Local short-term-rental rules, permits, taxes, and HOA restrictions\n\n**After launching:**  \nConnect **PriceLabs** to Airbnb or your PMS and set a pricing strategy based on your goal:\n\n- Higher occupancy: price more competitively and allow shorter stays\n- Higher revenue: use firmer base rates and higher premiums for weekends/events\n- Lower management workload: use longer minimum stays and gap-night rules\n- New listing: temporarily price below strong comps to earn reviews, then raise rates\n\n### Important caution\n\nMarket-revenue tools are useful, but treat their projections as a **starting point—not underwriting truth**. Before buying, validate the estimate with:\n\n1. At least 10–20 real comparable listings  \n2. Their calendars, reviews, amenities, and pricing across different dates  \n3. Conservative occupancy assumptions  \n4. Full operating costs: cleaning, utilities, furnishing replacement, insurance, property management, taxes, permits, and vacancy  \n5. Local regulation and HOA/condo restrictions  \n\nA common mistake is buying based on an attractive “annual revenue” estimate without stress-testing what happens if occupancy is 10–20% lower or new supply enters the market.\n\n**Bottom line:** Use **AirDNA for acquisition research** and **PriceLabs for ongoing nightly pricing**.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}
