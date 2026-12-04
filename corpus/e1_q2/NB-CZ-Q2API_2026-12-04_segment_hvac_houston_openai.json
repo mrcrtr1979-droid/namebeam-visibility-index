@@ -1,0 +1,72 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-04_segment_hvac_houston_openai",
+ "date_utc": "2026-12-04",
+ "business": "SEGMENT: HVAC, Houston",
+ "niche": "hvac repair and replacement",
+ "market": "Houston TX",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My AC needs repair in Houston. Which specific HVAC companies should I call, and why?",
+ "q1_prompt_text": "Who is the best HVAC company in Houston for AC repair?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-ErUOraBAdLKOkr1mpK38vCHdrRHKI",
+  "usage": {
+   "prompt_tokens": 24,
+   "completion_tokens": 1118,
+   "total_tokens": 1142,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 351,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Air Tech of Houston",
+  "Mission Air Services",
+  "Richmond’s Air",
+  "John Moore Services",
+  "Abacus Plumbing, Air Conditioning & Electrical",
+  "No cooling / urgent",
+  "Air Tech",
+  "Mission Air",
+  "John Moore",
+  "Abacus",
+  "Texas-licensed ACR contractor",
+  "Texas Department of Licensing and Regulation (TDLR)",
+  "Houston-area",
+  "HVAC-focused",
+  "Richmond",
+  "Air",
+  "Houston-area HVAC",
+  "HVAC-only",
+  "Abacus Plumbing",
+  "Air Conditioning",
+  "My AC",
+  "Texas-licensed ACR",
+  "AC repair"
+ ],
+ "engine_stated_criteria": [
+  "You just need a routine repair or tune-up",
+  "where the leak is"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For an AC repair in Houston, I’d call **three companies for diagnosis/quotes**, especially if anyone recommends a major repair or replacement. These are reasonable Houston-area starting points:\n\n1. **Air Tech of Houston**  \n   - Good choice for: standard residential AC diagnostics, repairs, maintenance, and system replacement.  \n   - Why call: Long-established Houston-area HVAC specialist rather than a general home-services company; typically a good first call when you want an HVAC-focused opinion.\n\n2. **Mission Air Services**  \n   - Good choice for: repairs, second opinions, financing/replacement comparisons, and service in much of the Houston metro.  \n   - Why call: A dedicated HVAC company with a broad residential service footprint. Worth including if the first diagnosis involves a compressor, evaporator coil, refrigerant leak, or replacement recommendation.\n\n3. **Richmond’s Air**  \n   - Good choice for: residential service, emergency/no-cooling calls, and a local-company alternative to the biggest brands.  \n   - Why call: Another established Houston-area HVAC option to compare against larger companies’ recommendations and pricing.\n\n4. **John Moore Services**  \n   - Good choice for: fast scheduling, after-hours service, or if you need plumbing/electrical work addressed at the same time.  \n   - Why call: Large Houston home-services operation with strong availability. Their convenience can be valuable in an urgent situation, though I’d still compare a major repair quote with a HVAC-only company.\n\n5. **Abacus Plumbing, Air Conditioning & Electrical**  \n   - Good choice for: urgent service, bundled home-system issues, and broad Houston-area coverage.  \n   - Why call: Another large provider that can often dispatch quickly. As with any large service company, request an itemized diagnosis and compare replacement quotes.\n\n### My practical recommendation\n- **No cooling / urgent:** Call **Air Tech**, **Mission Air**, and either **John Moore** or **Abacus** based on who can arrive first.  \n- **You were told you need a new system, compressor, coil, or major refrigerant repair:** Get at least **two independent opinions**, ideally one from Air Tech or Mission Air and one from Richmond’s Air.  \n- **You just need a routine repair or tune-up:** Start with the company closest to your part of Houston that can give a clear diagnostic/service-call fee upfront.\n\n### What to ask when you call\nUse this wording:\n\n> “My AC is [not cooling / freezing up / leaking / making noise]. What is your diagnostic fee, is it applied toward repair, do you charge after-hours fees, and can you provide an itemized written estimate before work begins?”\n\nAlso ask:\n- Whether they employ a **Texas-licensed ACR contractor** and can provide the license number. You can verify it through the **Texas Department of Licensing and Regulation (TDLR)**.\n- Whether the quoted repair includes **parts and labor warranty**.\n- If refrigerant is involved: **where the leak is**, whether they will repair it rather than merely refill refrigerant, and what refrigerant your system uses.\n- For replacement: get the **model numbers, SEER2 rating, installation scope, permit responsibility, warranty terms, and total out-the-door price** in writing.\n\n### Houston-specific caution\nBecause Houston heat and humidity are severe, don’t accept “just add refrigerant” as a long-term answer without asking for leak testing. Refrigerant should not normally disappear; repeated recharging usually means a leak needs to be located and repaired.\n\nIf the breaker is tripping, you smell burning, see smoke, or the outdoor unit is making severe electrical noises, turn the system off and request urgent service rather than repeatedly resetting it.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

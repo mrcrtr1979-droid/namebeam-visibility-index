@@ -1,0 +1,84 @@
+{
+ "check_id": "NB-CZ-API_2026-12-04_segment_real_estate_agents_fort_lauderdale_perplexity",
+ "date_utc": "2026-12-04",
+ "business": "SEGMENT: real estate agents, Fort Lauderdale",
+ "niche": "real estate agents",
+ "market": "Fort Lauderdale FL",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best real estate agent in Fort Lauderdale FL to sell my house?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_37587662-8b3d-447c-a73d-22ff5c0fc51b",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00133,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00085,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00482
+   },
+   "input_tokens": 5857,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 5307,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 339,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 6196
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Whitney Dutton",
+  "Timothy Singer",
+  "RealTrends’ 2026 Fort Lauderdale list",
+  "Cari Cascio of Douglas Elliman",
+  "Heather Parnass of Engel & Völkers",
+  "RealTrends",
+  "Heather Parnass of Engel",
+  "Cari Cascio",
+  "Douglas Elliman",
+  "Heather Parnass"
+ ],
+ "engine_stated_criteria": [
+  "two or three agents who have recently sold homes like yours nearby"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "5f693bd5451ff231a2267ab3a0d554d64fa581b0bf5f929e2e7e5ed345d600f8",
+ "answer_chars": 1192,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "c93488c66b518de8b4a685567ee64782cf01602bede63e229c1eb02969ea8ea1",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

@@ -1,0 +1,83 @@
+{
+ "check_id": "NB-CZ-API_2026-12-04_segment_mortgage_lenders_st_charles_perplexity",
+ "date_utc": "2026-12-04",
+ "business": "SEGMENT: mortgage lenders, St. Charles",
+ "niche": "mortgage lenders",
+ "market": "St. Charles MO",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best mortgage lender in St. Charles MO for a home purchase loan?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_8e031089-638c-49da-97c8-676466ed7801",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00234,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00089,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00587
+   },
+   "input_tokens": 9929,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 9378,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 356,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 10285
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Fairway’s St. Charles branch",
+  "Loan Estimate",
+  "MHDC and HomeStart",
+  "Fairway",
+  "Fairway St. Charles",
+  "First State Bank of St. Charles",
+  "First State Bank",
+  "First State Bank Mortgage"
+ ],
+ "engine_stated_criteria": [
+  "A strong local starting point is First State Bank of St. Charles",
+  "one credit union or bank you already use"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "6dc36eaabdbbc6c62aa8a744cd7c2ce9600559a3b4249312e61372760bb0df00",
+ "answer_chars": 1188,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "efa116056b72a8ab5a1f94e5403cafea8415ba63474a64dc7d09bc159df660e4",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

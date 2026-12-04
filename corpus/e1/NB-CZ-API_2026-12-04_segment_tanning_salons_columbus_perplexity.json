@@ -1,0 +1,82 @@
+{
+ "check_id": "NB-CZ-API_2026-12-04_segment_tanning_salons_columbus_perplexity",
+ "date_utc": "2026-12-04",
+ "business": "SEGMENT: tanning salons, Columbus",
+ "niche": "tanning salons",
+ "market": "Columbus OH",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best tanning salon in Columbus OH?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_d22f2787-bfce-4b8f-92db-0d83c43d5227",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00106,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00059,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00429
+   },
+   "input_tokens": 4800,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4256,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 236,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5036
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "For a custom spray tan",
+  "Sun Studio Tan",
+  "For UV tanning and other services",
+  "Palm Beach Tan’s Georgesville location",
+  "The Bronzing Bar",
+  "Groupon",
+  "Palm Beach Tan",
+  "UV tanning",
+  "For UV Tanning",
+  "Palm Beach"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "8a2e07a08ebbf292445e8dcaa6150f1e8fb933a3bc93b9b8870ff2be240bd0da",
+ "answer_chars": 717,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "7700c635ccf7d14577eedf695e674ef9f7c5de68715f23b82e9afc4c586d5f3d",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

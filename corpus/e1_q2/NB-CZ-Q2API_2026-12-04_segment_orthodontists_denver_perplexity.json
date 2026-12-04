@@ -1,0 +1,88 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-04_segment_orthodontists_denver_perplexity",
+ "date_utc": "2026-12-04",
+ "business": "SEGMENT: orthodontists, Denver",
+ "niche": "orthodontists",
+ "market": "Denver CO",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need braces or Invisalign in Denver. Which specific orthodontists should I call, and why?",
+ "q1_prompt_text": "Who is the best orthodontist in Denver for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_e629c213-598c-4bcb-966f-5e523d4e213a",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00115,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00108,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00487
+   },
+   "input_tokens": 5157,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4604,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 432,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5589
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Speaks Orthodontics",
+  "Eberle Orthodontics",
+  "Dietmeier Orthodontics",
+  "American Board of Orthodontics",
+  "Invisalign",
+  "Orthodontics",
+  "Cherry Creek",
+  "Dr. Isaac Chung",
+  "Dr. Nicole Eberle",
+  "Dr. Gregory Dietmeier"
+ ],
+ "engine_stated_criteria": [
+  "Worth calling if clear aligners are your priority",
+  "A good option if you’re near Cherry Creek or want several treatment choices"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "9946941e3170b8f4ff3db91b75d403400407f0271ec9565fa278ebf75079ee38",
+ "answer_chars": 1573,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "d00e97a9de641d1f875bc50302cf2dcfd93247d8487eaf5a17ac30fc036df5f4",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

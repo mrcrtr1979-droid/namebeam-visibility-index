@@ -1,0 +1,44 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-04_segment_hvac_atlanta_anthropic",
+ "date_utc": "2026-12-04",
+ "business": "SEGMENT: HVAC, Atlanta",
+ "niche": "hvac repair and replacement",
+ "market": "Atlanta GA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a new air conditioner installed in Atlanta. Which specific HVAC companies should I call, and why?",
+ "q1_prompt_text": "Who is the best HVAC company in Atlanta to replace my air conditioner?",
+ "engine": "anthropic",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "anthropic.claude-haiku-4-5-20251001-v1:0",
+  "response_id": "msg_bdrk_tnwceq6on4xuvxrbunfveg4lkak6z7q5azlz2lbx7bem4oahfo5q",
+  "usage": {
+   "input_tokens": 31,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 262,
+   "service_tier": "standard"
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Seasonal note",
+  "NATE",
+  "NATE certification"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "I'd suggest starting with these approaches rather than specific company names:\n\n**How to find good options:**\n- Check Google Reviews and BBB ratings for local HVAC companies\n- Ask neighbors/friends for recent recommendations\n- Get 3-4 quotes to compare pricing and warranties\n- Verify they're licensed, insured, and bonded in Georgia\n\n**What to prioritize:**\n- NATE certification (technician qualification standard)\n- Proper sizing assessment (they should do a load calculation, not just guess)\n- Clear warranty terms in writing\n- Transparent pricing breakdown\n- Availability for service calls\n\n**Red flags to avoid:**\n- Pressure to decide immediately\n- Vague pricing\n- No written estimate\n- Unwillingness to explain the system\n\n**Seasonal note:** You're asking in winter, which is actually good timing—less busy than summer, so you might get faster scheduling and better attention.\n\nI'd avoid relying on any single recommendation since quality varies by location, technician, and your specific needs. The comparison process itself usually reveals which companies communicate clearly and professionally.\n\nWhat size/type of space are you cooling? That might help you think through what questions to ask.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

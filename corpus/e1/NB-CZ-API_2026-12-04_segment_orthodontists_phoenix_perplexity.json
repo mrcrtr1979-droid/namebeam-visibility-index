@@ -1,0 +1,87 @@
+{
+ "check_id": "NB-CZ-API_2026-12-04_segment_orthodontists_phoenix_perplexity",
+ "date_utc": "2026-12-04",
+ "business": "SEGMENT: orthodontists, Phoenix",
+ "niche": "orthodontists",
+ "market": "Phoenix AZ",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best orthodontist in Phoenix for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_95402cb1-609a-45ba-bdcd-290447e0038c",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00112,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00085,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00461
+   },
+   "input_tokens": 5045,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4498,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 341,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5386
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Butterfly Orthodontics",
+  "OoLi Orthodontics",
+  "Woolaver Orthodontics",
+  "Serrano Orthodontics",
+  "Murphy Orthodontics",
+  "Invisalign. A",
+  "Dr. Chad Foster",
+  "Invisalign",
+  "Dr. W.W. Jonathan Park",
+  "In Ahwatukee",
+  "Phoenix and Chandler",
+  "Dr. Chris Murphy",
+  "American Board of Orthodontics",
+  "Board Certification",
+  "Ahwatukee"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "2709959f3766ad32b91778ba218bfdc2fd8297b96e917f2038fd96b27a520f73",
+ "answer_chars": 1253,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "2f6f7e0fdd3c5910ccefbe65de7eab1307e8f78ebcdeea5c092fd4f33d5de829",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}
