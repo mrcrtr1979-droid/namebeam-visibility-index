@@ -1,0 +1,83 @@
+{
+ "check_id": "NB-CZ-API_2026-12-05_segment_orthodontists_denver_perplexity",
+ "date_utc": "2026-12-05",
+ "business": "SEGMENT: orthodontists, Denver",
+ "niche": "orthodontists",
+ "market": "Denver CO",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best orthodontist in Denver for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_86c2fc67-25d0-44fb-bfec-2b4e902a1bb4",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00102,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00083,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00449
+   },
+   "input_tokens": 4632,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4085,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 333,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 4965
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Dietmeier Orthodontics",
+  "Speaks Orthodontics",
+  "Eberle Orthodontics",
+  "Lowry Orthodontics",
+  "My practical pick",
+  "Dr. Gregory Dietmeier",
+  "Invisalign. The",
+  "Dr. Speaks",
+  "Dr. Nicole Eberle",
+  "Invisalign",
+  "Dr. Joanna Levin"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "274c16351d1686e285c46f21cf57692ba25b63ea78460980fa9dd101e06be02d",
+ "answer_chars": 1171,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "709b3824525a46d9b35851ffb16f5d434ee3368d4de8bfd9dc3fb612bca3a6ab",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

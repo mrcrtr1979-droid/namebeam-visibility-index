@@ -1,0 +1,60 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-05_segment_roofing_denver_openai",
+ "date_utc": "2026-12-05",
+ "business": "SEGMENT: roofing, Denver",
+ "niche": "residential roofing",
+ "market": "Denver CO",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My roof has hail damage in Denver. Which specific roofing companies should I call, and why?",
+ "q1_prompt_text": "Who is the best roofer in Denver for hail damage repair?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-ErpxbSLVD0VOIoT6zztn0DWF6K5hE",
+  "usage": {
+   "prompt_tokens": 25,
+   "completion_tokens": 1299,
+   "total_tokens": 1324,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 512,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Formula Roofing & Remodeling",
+  "Ask them",
+  "Roper Roofing & Solar",
+  "Elite Roofing",
+  "RoofTec Precision Exteriors",
+  "Denver’s contractor-license lookup",
+  "Formula Roofing",
+  "Long-established Denver-area",
+  "Whether",
+  "Roper Roofing",
+  "Front Range",
+  "Denver-area"
+ ],
+ "engine_stated_criteria": [
+  "you generally choose the contractor"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For a Denver hail-loss roof, I’d get **three written inspections/estimates** from established local companies—not just the first crew that knocks on your door. A good shortlist to call is:\n\n1. **Formula Roofing & Remodeling**  \n   **Why call:** Long-established Denver-area contractor with substantial experience in storm/hail restoration, residential reroofs, and commercial work. They are a sensible “baseline” bid because they have been in the market through many Colorado hail seasons.  \n   **Ask them:** Whether they will document all collateral damage—gutters, flashing, vents, skylights, siding, and soft metals—not just shingles.\n\n2. **Roper Roofing & Solar**  \n   **Why call:** Denver-based company known for both roofing and exterior restoration work. Useful if your hail claim may involve roofing plus gutters, solar detach/reset, painting, or other exterior items.  \n   **Ask them:** Whether their estimate includes code upgrades, ice-and-water membrane where required, ventilation, and permit handling.\n\n3. **Elite Roofing**  \n   **Why call:** Another established Front Range roofing company with a history of working insurance-related roof replacements. Having them inspect gives you a meaningful comparison against the first two rather than three nearly identical small operators.  \n   **Ask them:** Who will manage the job, whether crews are employees/subcontractors, and what workmanship warranty is provided in writing.\n\n4. **RoofTec Precision Exteriors**  \n   **Why call:** Worth adding if you want a fourth opinion, especially if your property has more complicated roofing details, steep slopes, architectural shingles, or extensive exterior damage.  \n   **Ask them:** For photos and a line-item scope that you can compare directly with your insurer’s estimate.\n\n## How I’d choose among them\n\nChoose the company that does all of the following—not necessarily the lowest bidder:\n\n- Provides a **written, itemized scope** matching the insurance estimate line by line.\n- Takes and shares **clear photos** of hail damage and all affected components.\n- Is currently licensed for roofing work in Denver, carries **general liability and workers’ compensation insurance**, and will pull the required permit.\n- Explains material choices, especially **impact-resistant Class 4 shingles** if appropriate for your roof and insurer discount.\n- Gives a real local address, local references, and a **written workmanship warranty**.\n- Does **not** pressure you to sign immediately or promise to “eat”/waive your deductible.\n\n## Important Denver/Colorado hail-claim cautions\n\n- Verify the contractor’s current status through **Denver’s contractor-license lookup** and ask for certificates of insurance. Don’t rely only on a logo, yard sign, or online profile.\n- Avoid signing an **assignment of insurance benefits** or an open-ended contract before you understand the price and scope.\n- Be cautious if a roofer says they can cover your deductible through rebates, gift cards, inflated invoices, or unrelated work. That can create insurance-fraud problems.\n- Your insurer can recommend contractors, but **you generally choose the contractor**. You do not have to use the insurer’s preferred vendor.\n- If you have not opened a claim yet, get one or two inspections first, then file promptly—hail policies often have notice deadlines.\n\n## A simple call script\n\n> “I’m in Denver and believe I have hail damage. I need a full roof and exterior inspection, photos, a written line-item estimate, confirmation that you hold the appropriate Denver roofing license and insurance, and confirmation that you will pull permits. Do you work from the insurer’s scope and provide a workmanship warranty?”\n\nIf you share your roof type—architectural shingles, tile, flat roof, metal, etc.—and whether you have solar panels or a recent insurance estimate, I can narrow this to the best two or three types of contractors to prioritize.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

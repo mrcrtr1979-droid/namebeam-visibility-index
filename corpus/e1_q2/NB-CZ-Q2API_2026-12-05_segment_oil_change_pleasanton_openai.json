@@ -1,0 +1,64 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-05_segment_oil_change_pleasanton_openai",
+ "date_utc": "2026-12-05",
+ "business": "SEGMENT: oil change, Pleasanton",
+ "niche": "oil change shops",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My car needs an oil change in Pleasanton. Which specific oil change shops should I call, and why?",
+ "q1_prompt_text": "Where is the best place to get an oil change in Pleasanton CA?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Erq4ymtjO29ZRJdsmGef0kbXVJl4J",
+  "usage": {
+   "prompt_tokens": 28,
+   "completion_tokens": 1279,
+   "total_tokens": 1307,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 512,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Valvoline Instant Oil Change (Pleasanton)",
+  "Jiffy Lube (Pleasanton)",
+  "Watch for",
+  "Big O Tires (Pleasanton)",
+  "Downside",
+  "A well-reviewed independent repair shop in Pleasanton",
+  "Especially worthwhile",
+  "Out-the-door total",
+  "Valvoline Instant Oil Change",
+  "Jiffy Lube",
+  "Big O Tires",
+  "EVs",
+  "European",
+  "Need",
+  "Whether",
+  "Big O"
+ ],
+ "engine_stated_criteria": [
+  "Your vehicle’s dealership service department"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "I’d call these first in Pleasanton, depending on what you value:\n\n1. **Valvoline Instant Oil Change (Pleasanton)**\n   - **Best for:** Fast, straightforward oil changes—often without an appointment.\n   - **Why call:** They typically carry several conventional, synthetic-blend, and full-synthetic options and can usually tell you the total price quickly. Good choice if you need it done today.\n   - **Ask:** “Do you have the exact oil viscosity and manufacturer specification for my year/make/model, and what is the out-the-door price including filter and disposal?”\n\n2. **Jiffy Lube (Pleasanton)**\n   - **Best for:** Convenience and multiple nearby-service options.\n   - **Why call:** Often competitive when they have online coupons, and they can handle a basic oil-and-filter service quickly.\n   - **Watch for:** Make sure the quote is for the **correct full-synthetic oil** if your car requires it—not a synthetic blend—and decline add-ons you don’t need.\n\n3. **Big O Tires (Pleasanton)**\n   - **Best for:** An oil change plus a more useful vehicle check.\n   - **Why call:** If you also need tire rotation, tire-pressure inspection, brake inspection, or have a warning light/question, a tire-and-service shop can be more useful than a quick-lube-only location.\n   - **Ask:** Whether they can rotate tires during the same visit and whether the inspection is complimentary.\n\n4. **Your vehicle’s dealership service department**\n   - **Best for:** Newer cars, leased cars, cars under warranty, hybrids/EVs with a gasoline engine component, and European/luxury vehicles.\n   - **Why call:** Dealers are most likely to use the exact factory-approved oil spec and document service in the manufacturer’s system. This matters especially for BMW, Mercedes-Benz, Audi/VW, Porsche, Volvo, and many newer turbocharged engines.\n   - **Downside:** Usually pricier and may require an appointment.\n\n5. **A well-reviewed independent repair shop in Pleasanton**\n   - **Best for:** Long-term maintenance, not just the cheapest oil change.\n   - **Why call:** An independent mechanic can spot leaks, worn brakes, battery issues, or upcoming maintenance needs—and is often better value than a dealer for routine service.\n   - **Especially worthwhile:** If your car is older, has high mileage, or has any symptoms beyond simply needing an oil change.\n\n### My practical call order\n- **Need it today / fastest:** Valvoline, then Jiffy Lube.  \n- **Need tires or brakes checked too:** Big O Tires.  \n- **European, luxury, under warranty, or leased:** Dealer first, then a marque-specialist independent shop.  \n- **Older car / want a trusted ongoing mechanic:** Independent shop rather than a quick-lube chain.\n\n### What to compare on the phone\nGive every shop your **year, make, model, engine size, and mileage**, then ask for:\n- Exact oil type/viscosity and whether it meets the manufacturer spec\n- Oil-filter brand\n- **Out-the-door total**, including shop supplies and disposal fees\n- Appointment/wait time\n- Whether they reset the maintenance reminder\n- Whether tire pressure and fluid levels are checked\n- Whether they will note the service on your receipt with mileage and oil specification\n\nAvoid choosing solely on the advertised starting price—many ads apply only to conventional oil, while most newer cars require full synthetic. If you tell me your car’s year, make, model, engine, and approximate mileage, I can narrow this to the best type of shop and what a reasonable price should be.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

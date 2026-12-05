@@ -1,0 +1,58 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-05_segment_dentists_pleasanton_openai",
+ "date_utc": "2026-12-05",
+ "business": "SEGMENT: dentists, Pleasanton",
+ "niche": "dentists",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a checkup and cleaning in Pleasanton. Which specific dental practices should I call, and why?",
+ "q1_prompt_text": "Who is the best dentist in Pleasanton CA for a checkup and cleaning?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Erq49z9EgyyUKRWNky48Gvn2bPWrE",
+  "usage": {
+   "prompt_tokens": 28,
+   "completion_tokens": 935,
+   "total_tokens": 963,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 354,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Pleasanton, California",
+  "Pleasanton Smile Dental",
+  "Amador Valley Dentistry",
+  "Pleasanton Family Dentistry",
+  "Pacific Dental & Orthodontics – Pleasanton area",
+  "X-rays",
+  "Pacific Dental",
+  "Pleasanton Family"
+ ],
+ "engine_stated_criteria": [
+  "A dentist listed as in-network through your dental insurer’s provider search",
+  "[your insurance plan]",
+  "“Is the new-patient visit an exam and cleaning, or only an exam?”"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "Assuming you mean **Pleasanton, California**, for a routine exam and cleaning I’d call **2–3 general-dentistry offices** and take the first good fit for your insurance, schedule, and pricing. These are reasonable local practices to put on your call list:\n\n1. **Pleasanton Smile Dental**  \n   **Why call:** A general-dentistry office suited to exactly what you need—periodic exam, X-rays if due, and hygiene cleaning. A good first call if you want a local private-practice feel and may want to continue there for future restorative work.\n\n2. **Amador Valley Dentistry**  \n   **Why call:** Another general/family-dentistry option in the Pleasanton area. Worth contacting if you want a practice that can handle preventive care now and common follow-up needs—fillings, crowns, night guards, etc.—without immediately referring you elsewhere.\n\n3. **Pleasanton Family Dentistry**  \n   **Why call:** A sensible option if you prefer a family-oriented practice, need an appointment for more than one person, or want a long-term general dentist rather than a cleaning-only visit.\n\n4. **Pacific Dental & Orthodontics – Pleasanton area**  \n   **Why call:** Often a practical choice if your top priorities are **insurance participation, online scheduling, and potentially broader appointment availability**. Corporate/group practices can be especially useful when you need to get in sooner, though you should ask about the exact out-of-pocket estimate before booking.\n\n5. **A dentist listed as in-network through your dental insurer’s provider search**  \n   **Why call:** This is usually the financially safest option. Even an excellent local office can be costly if it is out of network. Search your plan’s site first, then compare the offices above against the in-network list.\n\nWhen you call, use this script:\n\n> “I’m a new patient in Pleasanton and need a routine checkup and cleaning. Do you accept **[your insurance plan]**? Are you in network? What is the soonest appointment? Is the cleaning done at the first visit if I’m due for X-rays, and what would my estimated out-of-pocket cost be?”\n\nAlso ask these two important questions:\n\n- **“Is the new-patient visit an exam and cleaning, or only an exam?”** Some offices schedule cleaning separately if they find gum disease or need to review X-rays first.  \n- **“If I don’t have insurance, what is the cash price for exam, X-rays, and a standard cleaning?”** Get the combined estimate, not just the cleaning price.\n\nMy practical order would be: **start with your insurer’s in-network directory, then call Pleasanton Smile Dental and Amador Valley Dentistry, and use Pacific Dental if fast availability is the main goal.**",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

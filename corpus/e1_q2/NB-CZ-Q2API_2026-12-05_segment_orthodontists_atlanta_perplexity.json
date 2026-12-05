@@ -1,0 +1,106 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-05_segment_orthodontists_atlanta_perplexity",
+ "date_utc": "2026-12-05",
+ "business": "SEGMENT: orthodontists, Atlanta",
+ "niche": "orthodontists",
+ "market": "Atlanta GA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need braces or Invisalign in Atlanta. Which specific orthodontists should I call, and why?",
+ "q1_prompt_text": "Who is the best orthodontist in Atlanta for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_b98149fe-ca0a-48e9-9b8f-5f311cf2e86e",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00093,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.0014,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00497
+   },
+   "input_tokens": 4258,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 3705,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 561,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 4819
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "West Paces Ferry Orthodontics",
+  "Buckhead Orthodontics — Dr. Michael B. Everson",
+  "Quest Orthodontics — Dr. Arjun Patel",
+  "King, McCune & Moore Orthodontics",
+  "Rêve Orthodontics — Dr. Meagan Sturm",
+  "Offers",
+  "Invisalign. Its",
+  "Diamond Plus Invisalign",
+  "W. Paces Ferry Rd. NW",
+  "Buckhead Orthodontics",
+  "Dr. Michael B. Everson",
+  "Dr. Everson",
+  "Invisalign",
+  "Quest Orthodontics",
+  "Dr. Arjun Patel",
+  "Offers Invisalign",
+  "Dr. Patel",
+  "Sandy Springs",
+  "McCune",
+  "Moore Orthodontics",
+  "Dr. Meagan Sturm",
+  "Dr. Sturm",
+  "Monroe Dr. NE",
+  "Practice",
+  "Diamond",
+  "Buckhead",
+  "Diamond Plus",
+  "Midtown",
+  "West Paces Ferry",
+  "Rêve Orthodontics",
+  "Diamond Plus Invisalign Providers"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "817e49e2d3efab346204a40ed83ce2714309f4cfd8dba8886454c233662516a2",
+ "answer_chars": 1989,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "bed5c129eaf6c2e7ce83776ae19b26d37b12e9a19442e291935ad399f73c9f3d",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

@@ -1,0 +1,61 @@
+{
+ "check_id": "NB-CZ-API_2026-12-05_bbs_insurance_openai",
+ "date_utc": "2026-12-05",
+ "business": "BBS Insurance",
+ "niche": "health insurance brokerage",
+ "market": "Kansas City MO",
+ "row_type": "business",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best health insurance broker in Kansas City MO for someone who is self-employed?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-ErpNlJpLuLjlNUR66WwkLHWqlHqdu",
+  "usage": {
+   "prompt_tokens": 24,
+   "completion_tokens": 891,
+   "total_tokens": 915,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 368,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "HealthCare.gov Find Local Help",
+  "NABIP agent directory",
+  "ACA Marketplace plans and premium-tax-credit eligibility",
+  "Blue KC / local network access",
+  "Kansas City ZIP",
+  "Missouri Department of Commerce",
+  "NABIP",
+  "ACA Marketplace",
+  "Blue KC",
+  "Platte County",
+  "Kansas Citians",
+  "Marketplace plans",
+  "ACA Marketplace plans",
+  "In Kansas City",
+  "Licensed in Missouri",
+  "HSA-qualified",
+  "Missouri Department of Commerce & Insurance",
+  "HSA-Qualified Plans"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "There isn’t a single objectively “best” broker for every self-employed person in Kansas City, but the best fit is usually an **independent, ACA/Marketplace-certified broker** who represents multiple carriers—not an agent tied to one insurer.\n\nFor Kansas City, MO, I’d start with a broker found through these official sources:\n\n1. **HealthCare.gov “Find Local Help”**  \n   Search by your Kansas City ZIP code and choose a **licensed agent/broker**. Missouri uses the federal Marketplace, and these agents can help compare subsidized ACA plans.  \n   https://www.healthcare.gov/find-local-help/\n\n2. **Missouri Department of Commerce & Insurance license lookup**  \n   Verify that any broker is currently licensed in Missouri before sharing financial or health information.  \n   https://insurance.mo.gov/\n\n3. **NABIP agent directory**  \n   NABIP members tend to specialize in health insurance and employee benefits. Look for someone who handles *individual/family ACA coverage* and self-employed clients.  \n   https://nabip.org/\n\nFor a self-employed person, I would choose a broker only if they can clearly help with all of the following:\n\n- **ACA Marketplace plans and premium-tax-credit eligibility**\n- Estimating variable self-employment income so you do not get an unexpected subsidy repayment at tax time\n- **Blue KC / local network access** and whether your doctors and hospitals are in-network\n- HSA-qualified plans and the tradeoff between premiums, deductible, and out-of-pocket maximum\n- The self-employed health-insurance tax deduction\n- A review of both **on-Marketplace and off-Marketplace** options, while being clear that off-Marketplace plans generally do not get subsidies\n- Avoiding inappropriate products such as short-term medical plans or health-sharing arrangements when you need comprehensive coverage\n\nA good first question to ask a broker is:\n\n> “Do you represent every ACA individual-market carrier available in Jackson/Clay/Platte County, can you enroll me through HealthCare.gov, and do you charge me a separate fee?”\n\nThe strongest answer is generally: **“Yes, I represent the available ACA carriers, can help through HealthCare.gov, and there is no additional broker fee.”**\n\nBe cautious if someone immediately pushes a “private PPO,” fixed-indemnity policy, short-term plan, or health-sharing ministry without first checking whether you qualify for Marketplace subsidies. For many self-employed Kansas Citians, subsidized ACA coverage is the better value—even if the sticker premium initially looks higher.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

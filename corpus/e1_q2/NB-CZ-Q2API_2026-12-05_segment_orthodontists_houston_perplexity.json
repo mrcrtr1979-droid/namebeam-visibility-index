@@ -1,0 +1,107 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-05_segment_orthodontists_houston_perplexity",
+ "date_utc": "2026-12-05",
+ "business": "SEGMENT: orthodontists, Houston",
+ "niche": "orthodontists",
+ "market": "Houston TX",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need braces or Invisalign in Houston. Which specific orthodontists should I call, and why?",
+ "q1_prompt_text": "Who is the best orthodontist in Houston for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_1f9f3ea7-782d-4db9-b2e5-168822a213f4",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.0012,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00149,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00533
+   },
+   "input_tokens": 5348,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4795,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 594,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5942
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Wang Smiles — Dr. Aileen Wang",
+  "Houston Orthodontics — Dr. Osama Younis",
+  "Smile Ranch Orthodontics — Dr. Katie Snapp",
+  "Greater Houston Orthodontics",
+  "Drs. Amir Davoody",
+  "Rana Mehr",
+  "Panagiotis Kyteas",
+  "Blue Diamond Plus Invisalign",
+  "West University and Memorial",
+  "Wang Smiles",
+  "Dr. Aileen Wang",
+  "Invisalign",
+  "Houston Orthodontics",
+  "Dr. Osama Younis",
+  "Dr. Younis",
+  "Elara Orthodontics",
+  "Drs. Sara Abedini and Sam Elkenawy",
+  "Houston Heights",
+  "Smile Ranch Orthodontics",
+  "Dr. Katie Snapp",
+  "Dr. Snapp",
+  "House of Orthodontics",
+  "Drs. Lina and Tim",
+  "Greater Houston",
+  "Diamond Plus",
+  "Diamond",
+  "West University",
+  "Diamond Plus Invisalign",
+  "Southwest Houston",
+  "Diamond Plus Invisalign Providers"
+ ],
+ "engine_stated_criteria": [
+  "When you call, ask"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "ead4591425a82d2500efaddbd170afb0b7714af8d13e99fcf0290a29d6ae5e39",
+ "answer_chars": 2284,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "9a967b07dd6b38f221e177df1acb971884fea52b2304bc6505cfc3ac03a51623",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}
