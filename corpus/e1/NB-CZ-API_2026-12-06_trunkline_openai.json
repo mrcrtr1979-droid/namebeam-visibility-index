@@ -1,0 +1,49 @@
+{
+ "check_id": "NB-CZ-API_2026-12-06_trunkline_openai",
+ "date_utc": "2026-12-06",
+ "business": "Trunkline",
+ "niche": "honest crypto education",
+ "market": "US nationwide",
+ "row_type": "business",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best plain-English crypto education site for beginners that shows real numbers and publishes its losses?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EsCnNfn9wF6LVM1QdPhVhGA1TupRP",
+  "usage": {
+   "prompt_tokens": 26,
+   "completion_tokens": 858,
+   "total_tokens": 884,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 512,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Rekt News",
+  "Coinbase Learn",
+  "Kraken Learn",
+  "Kraken Learn / Coinbase Learn",
+  "CoinGecko",
+  "CoinMarketCap"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "A good fit is **Rekt News** — **rekt.news**.\n\nIt is not a “how to get rich in crypto” site. It publishes plain-ish-English postmortems of crypto failures, exploits, liquidations, and bad designs, usually with estimated dollar losses and transaction-level evidence. That makes it unusually useful for beginners who want to understand the downside, not just token hype.\n\nWhy it stands out:\n\n- Reports **actual loss amounts** rather than vague warnings.\n- Explains *how* a protocol, bridge, wallet, or governance system failed.\n- Often links to on-chain transactions, audits, and primary sources.\n- Covers the kinds of risks beginner guides often underplay: smart-contract risk, bridge risk, leverage, custody, and scams.\n\nCaveat: it is more “learn from disasters” than a full beginner curriculum. For basic concepts alongside it, use **Coinbase Learn** or **Kraken Learn** for definitions—but treat them as exchange education, not independent investing advice.\n\nA sensible combination is:\n\n1. **Kraken Learn / Coinbase Learn** — basic vocabulary and mechanics.  \n2. **Rekt News** — real-world examples of what can go wrong and how much was lost.  \n3. **CoinGecko or CoinMarketCap** — market data, while avoiding treating prices as education.\n\nIf by “publishes its losses” you mean an educator who publicly tracks and discloses *their own trading portfolio losses*, be cautious: very few do this in a verifiable, consistent way. Prefer sources that show **on-chain evidence, audited performance, or full trade history**, rather than screenshots or selective winning trades.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

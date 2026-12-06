@@ -1,0 +1,82 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-06_segment_hvac_phoenix_openai",
+ "date_utc": "2026-12-06",
+ "business": "SEGMENT: HVAC, Phoenix",
+ "niche": "hvac repair and replacement",
+ "market": "Phoenix AZ",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My air conditioning needs fixing in Phoenix. Which specific HVAC companies should I call, and why?",
+ "q1_prompt_text": "Who is the best HVAC company in Phoenix to fix my air conditioning?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EsDWnprlkdnxPlHHfFyzR9KF5JTkQ",
+  "usage": {
+   "prompt_tokens": 25,
+   "completion_tokens": 1229,
+   "total_tokens": 1254,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 443,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Hobaica Services",
+  "Howard Air",
+  "Manual J load calculation",
+  "George Brazil Air Conditioning & Heating",
+  "Parker & Sons",
+  "AC completely dead / extreme indoor heat",
+  "George Brazil, Parker & Sons, and Hobaica",
+  "Howard Air, Hobaica, and Day & Night",
+  "Arizona ROC license number",
+  "Long-established Phoenix",
+  "Tempe-area HVAC",
+  "Longtime Phoenix HVAC",
+  "George Brazil Air Conditioning",
+  "Parker",
+  "Sons",
+  "Large Phoenix-area",
+  "Day",
+  "Night Air Conditioning",
+  "George Brazil",
+  "Hobaica",
+  "Arizona ROC",
+  "Registrar of Contractors",
+  "Air Conditioning",
+  "AC repair",
+  "Arizona Registrar of Contractors",
+  "Day & Night",
+  "Day & Night Air",
+  "Night Air",
+  "Valley",
+  "Phoenix HVAC",
+  "Day & Night Air Conditioning",
+  "Phoenix-area",
+  "Arizona ROC license"
+ ],
+ "engine_stated_criteria": [
+  "Unit runs but is not cooling well",
+  "You are being told you need a new system"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For Phoenix-area AC repair, I’d call **2–3 companies rather than accepting the first diagnosis**, especially if someone quickly recommends full replacement. These are reasonable established options to put on your list:\n\n1. **Hobaica Services** — Good first call for a conventional repair or maintenance issue.  \n   - Long-established Phoenix/Tempe-area HVAC company with a strong local-service focus.  \n   - Worth asking for a repair-first diagnosis if your system is under roughly 12–15 years old or has a likely fixable issue such as a capacitor, contactor, refrigerant leak, blower motor, or drain problem.\n\n2. **Howard Air** — Good choice if you want a detailed diagnostic visit or may need a replacement quote.  \n   - Longtime Phoenix HVAC specialist and generally a good company to include when comparing system design, efficiency, ductwork, and replacement options.  \n   - If replacement is suggested, ask whether they will perform a **Manual J load calculation** rather than simply replacing your unit with the same size.\n\n3. **George Brazil Air Conditioning & Heating** — Good option for urgent scheduling and a larger service organization.  \n   - A longstanding Valley company with broad service coverage and emergency availability.  \n   - Useful if your AC is completely down and you need someone dispatched quickly, though still get a second opinion before approving a major repair or replacement.\n\n4. **Parker & Sons** — Another strong call for fast availability, particularly if the problem involves HVAC plus electrical or plumbing concerns.  \n   - Large Phoenix-area service company with extensive staffing and after-hours service.  \n   - Best for speed and convenience; ask for an itemized repair quote before authorizing work.\n\n5. **Day & Night Air Conditioning, Heating & Plumbing** — Good additional quote for repair/replacement comparison.  \n   - Established local provider serving much of the Phoenix metro.  \n   - Especially useful as a third estimate if the first two recommendations differ.\n\n### My practical call order\n\n- **AC completely dead / extreme indoor heat:** Call **George Brazil, Parker & Sons, and Hobaica** and take the soonest appointment with clear pricing.  \n- **Unit runs but is not cooling well:** Start with **Hobaica or Howard Air**, then get another diagnosis if the repair is expensive.  \n- **You are being told you need a new system:** Get bids from **Howard Air, Hobaica, and Day & Night**. Do not approve a replacement based on one visit unless there is an obvious catastrophic failure and you fully understand the diagnosis.\n\n### Questions to ask before booking\n\n1. What is the **diagnostic/service-call fee**, and is it credited toward repair?\n2. Is there an **after-hours or weekend surcharge**?\n3. Can the technician give an **itemized diagnosis** and separate repair options from replacement options?\n4. What are the **parts and labor warranties**?\n5. What is the company’s **Arizona ROC license number**? Verify it through the Arizona Registrar of Contractors before committing to a large job.\n6. For a replacement: Will they do a **Manual J load calculation**, inspect ducts, and provide the model number, SEER2 rating, and total installed price in writing?\n\n### A Phoenix-specific caution\n\nIn summer, some companies may push replacement because demand is high. A failed capacitor, contactor, fan motor, thermostat, or condensate safety switch can look like a major breakdown but may be much less expensive than a new unit. Conversely, if the compressor has failed, the system is older, uses obsolete refrigerant, or has repeated refrigerant leaks, replacement may genuinely be the economical choice.\n\nIf you smell burning, see melted wiring, hear loud electrical buzzing, or the breaker repeatedly trips, turn the system off and request urgent service rather than continually resetting the breaker.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

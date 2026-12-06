@@ -1,0 +1,102 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-06_segment_health_insurance_kansas_city_perplexity",
+ "date_utc": "2026-12-06",
+ "business": "SEGMENT: health insurance, Kansas City",
+ "niche": "health insurance brokers",
+ "market": "Kansas City MO",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need help choosing a health insurance plan in Kansas City. Which specific brokers should I call, and why?",
+ "q1_prompt_text": "Who is the best health insurance broker in Kansas City to help me pick a plan?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_f1554ac7-9a2b-4500-a6a8-2b0d5ad0651b",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00112,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00159,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00535
+   },
+   "input_tokens": 5050,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4494,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 637,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5687
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "BBS Insurance — (816) 205-4664",
+  "AIS Health Insurance Advisors — (913) 333-8627",
+  "Apollo Insurance — (816) 400-4477",
+  "NuLight Consulting — (816) 516-0658",
+  "Medicare",
+  "BBS Insurance",
+  "ACA Marketplace",
+  "AIS Health Insurance Advisors",
+  "Kansas and Missouri. A",
+  "Apollo Insurance",
+  "NuLight Consulting",
+  "ACA-compliant",
+  "AIS and Apollo",
+  "BBS and NuLight",
+  "Summary of Benefits and Coverage",
+  "Marketplace. Verify",
+  "In Kansas",
+  "Marketplace Plans",
+  "Kansas and Missouri",
+  "ACA Marketplace plans",
+  "Kansas Side",
+  "Medicare help",
+  "Missouri Residents",
+  "Kansas Residents",
+  "Use HealthCare.gov"
+ ],
+ "engine_stated_criteria": [
+  "your home address"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "3555bfb538323bf96eefb5e26ecab99959b571c570581a541afb45cc2452e23d",
+ "answer_chars": 2659,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "b63332c426943688e248f5e7a845eb814d37c60700e2bd70d50b0e943b4f4a28",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

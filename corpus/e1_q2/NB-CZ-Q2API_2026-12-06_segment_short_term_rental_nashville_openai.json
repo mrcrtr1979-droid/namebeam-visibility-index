@@ -1,0 +1,69 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-06_segment_short_term_rental_nashville_openai",
+ "date_utc": "2026-12-06",
+ "business": "SEGMENT: short-term rental, Nashville",
+ "niche": "short-term rental / Airbnb",
+ "market": "Nashville TN",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a vacation rental in Nashville for a family of four. Which specific rental companies should I call, and why?",
+ "q1_prompt_text": "What is the best Airbnb or short term rental to book in Nashville for a family of four?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EsDU1ypO5LTfCeTF9i5r6eeP4mp8l",
+  "usage": {
+   "prompt_tokens": 30,
+   "completion_tokens": 1206,
+   "total_tokens": 1236,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 354,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "StayLocal Nashville",
+  "Music City Vacation Rentals",
+  "Nashville Vacation Rentals",
+  "AvantStay Nashville",
+  "Vacasa Nashville",
+  "Sonder Nashville",
+  "AvantStay",
+  "Vacasa",
+  "Sonder",
+  "Nashville short-term-rental permit number",
+  "East Nashville",
+  "Germantown",
+  "The Gulch / Downtown",
+  "West End / Midtown",
+  "Families",
+  "Hillsboro Village",
+  "West End",
+  "Centennial Park",
+  "Gulch",
+  "The Gulch",
+  "Midtown",
+  "Vanderbilt",
+  "Music City"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For a family of four, I’d call a mix of **local Nashville managers** (best neighborhood knowledge and direct service) and **larger professionally managed operators** (more inventory and standardized support).\n\n| Company | Why call them | Best for |\n|---|---|---|\n| **StayLocal Nashville** | Nashville-focused vacation-rental manager with homes across popular visitor areas. A good first call for advice on which property/neighborhood is genuinely family-suitable rather than party-oriented. | Families wanting a house or condo with a kitchen, parking, and local support. |\n| **Music City Vacation Rentals** | Local operator whose inventory tends to include whole homes and multi-bedroom options. They can often identify units with practical family details such as quieter streets, fenced yards, laundry, and off-street parking. | Families who want more space than a hotel and may drive. |\n| **Nashville Vacation Rentals** | Worth contacting directly for a local inventory search, especially if platform results are thin or you need a specific layout—two true bedrooms, a crib, elevator, etc. | A tailored search and direct booking assistance. |\n| **AvantStay Nashville** | Professionally operated homes, generally with polished listings, consistent guest support, and larger-home inventory. Ask them to narrow results to quiet, family-appropriate homes rather than bachelor/bachelorette-oriented properties. | Families seeking a higher-end home or traveling with grandparents/another family. |\n| **Vacasa Nashville** | A large manager with broad inventory and reservation support. Their filtering can be useful for a two-bedroom unit, laundry, parking, and pet-friendly or accessible needs. | Comparing many dates and price points quickly. |\n| **Sonder Nashville** | More apartment-hotel than traditional vacation rental, but often an excellent family alternative: kitchen/kitchenette options, professionally managed buildings, and less uncertainty than an individual-host listing. | Families who prefer a central location and hotel-like reliability. |\n\n### My practical order of calls\n1. **StayLocal Nashville** and **Music City Vacation Rentals** first — best chance of local advice and a family-appropriate home.  \n2. **AvantStay** — particularly if you want a larger or premium property.  \n3. **Vacasa** — for the widest comparison set.  \n4. **Sonder** — if you would rather have an apartment-style stay in a managed building.\n\n### What to ask each company\nTell them: “We are **two adults and two children**, and we need a **legal, quiet, non-party rental**.” Then ask:\n\n- Is it a **true two-bedroom** unit, not a one-bedroom with a sofa bed?\n- Does it have a full kitchen, laundry, parking, and safe sleeping arrangements for children?\n- Is it near nightlife, a construction site, or a high-traffic street?\n- Are there stairs, balconies, pools, or other child-safety concerns?\n- What are the **all-in costs**: cleaning fee, service fee, taxes, parking, and deposit?\n- Can they provide the property’s **Nashville short-term-rental permit number** or confirm its legal exemption?\n- What is the cancellation policy, and is there local 24/7 support?\n\n### Best Nashville areas for a family\n- **12 South / Belmont / Hillsboro Village:** walkable, calmer, restaurants and parks; usually pricier.  \n- **East Nashville:** neighborhood feel, food options, good for houses; check the exact street.  \n- **Germantown:** central, walkable, many condos; can be busier on weekends.  \n- **The Gulch / Downtown:** convenient but noisier and more expensive; choose a managed building and avoid Broadway-facing units.  \n- **West End / Midtown:** convenient for Vanderbilt, Centennial Park, and museums; verify noise levels.\n\nI would avoid booking solely on the lowest nightly rate or an unnamed “downtown” listing. For four people, a legally permitted **two-bedroom managed property in 12 South, East Nashville, Germantown, or West End** is usually a better family experience than a cheaper unit immediately around Broadway.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

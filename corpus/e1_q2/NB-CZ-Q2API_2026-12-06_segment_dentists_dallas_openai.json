@@ -1,0 +1,69 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-06_segment_dentists_dallas_openai",
+ "date_utc": "2026-12-06",
+ "business": "SEGMENT: dentists, Dallas",
+ "niche": "dentists",
+ "market": "Dallas TX",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a dental implant in Dallas. Which specific dental practices should I call, and why?",
+ "q1_prompt_text": "Who is the best dentist in Dallas for a dental implant?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EsDGPFtnCFJ8s2kaxq9hGumt79EjO",
+  "usage": {
+   "prompt_tokens": 25,
+   "completion_tokens": 2108,
+   "total_tokens": 2133,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1024,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Dallas Oral Surgery Associates",
+  "Southwest Periodontics & Implant Center",
+  "Dallas Prosthodontics",
+  "One missing tooth, otherwise healthy gums/bone",
+  "Texas A&M College of Dentistry",
+  "ABOMS",
+  "ABP",
+  "ACP",
+  "Oral",
+  "Southwest Periodontics",
+  "Implant Center",
+  "Texas Center for Oral Surgery",
+  "Dental Implants",
+  "DFW-area",
+  "D CBCT",
+  "Oral and Maxillofacial Surgeons",
+  "Oral Surgery"
+ ],
+ "engine_stated_criteria": [
+  "You need several teeth replaced or an implant-supported denture/full arch",
+  "Cost is a major concern",
+  "Will they use a CBCT/3-D scan before finalizing the plan?",
+  "What is the all-in estimate?",
+  "Can they provide a second-opinion copy of the scan and treatment plan?"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For a dental implant, I’d make **2–3 consultation calls**, not just one. The best result usually comes from a team that plans both the **surgery** and the **final crown/bridge**—not a practice that only quotes the implant fixture.\n\nHere’s a practical Dallas-area call list:\n\n| Practice / program | Why call | Best for |\n|---|---|---|\n| **Texas A&M College of Dentistry Patient Care Center — Dallas** | It has prosthodontic, periodontic, oral-surgery, and general-dentistry training programs in one institution. That makes it a strong option for coordinated treatment and a second opinion. Fees can be more favorable than a private office, though care may take longer. | Complex cases, bone loss, multiple teeth, full-arch cases, or budget-conscious patients |\n| **Dallas Oral Surgery Associates** | Oral and maxillofacial surgeons are the right people to evaluate surgical difficulty, bone grafting, sinus lifts, extraction-and-implant timing, and sedation. Ask whether they coordinate directly with your restoring dentist. | Missing tooth with possible extraction, grafting, sedation, or a medically complex history |\n| **Southwest Periodontics & Implant Center** | Periodontists specialize in gums, supporting bone, implant placement, and treatment of periodontal disease. This is especially useful if you have gum disease, recession, prior implant failure, or have been told you need grafting. | Gum disease, bone loss, recession, or implant-site preparation |\n| **Dallas Prosthodontics** | A prosthodontic practice is a good starting point when the priority is the final tooth—how the crown, bridge, bite, and appearance will work long term. Prosthodontists often coordinate the surgeon and restoration plan. | Front-tooth implants, visible smile-zone teeth, bite issues, multiple missing teeth, crowns/bridges |\n| **Texas Center for Oral Surgery & Dental Implants** *(DFW-area option; confirm the most convenient office)* | Another oral-surgery consultation can be valuable before committing to a large treatment plan, especially for immediate implants, full-arch work, or if one office recommends extensive grafting. | A surgical second opinion or more extensive implant treatment |\n\n## Who I would call first\n\n- **One missing tooth, otherwise healthy gums/bone:**  \n  Call **Dallas Prosthodontics** and **Dallas Oral Surgery Associates**. Ask whether they can coordinate one treatment plan.\n\n- **You have gum disease, loose teeth, recession, or were told you need bone grafting:**  \n  Call **Southwest Periodontics & Implant Center** plus either **Dallas Oral Surgery Associates** or **Texas A&M College of Dentistry**.\n\n- **You need several teeth replaced or an implant-supported denture/full arch:**  \n  Start with **Texas A&M College of Dentistry** for a multidisciplinary opinion, then get a private-practice comparison from a prosthodontist/oral-surgery team.\n\n- **Cost is a major concern:**  \n  Put **Texas A&M College of Dentistry** at the top of the list. Ask specifically about treatment by residents under faculty supervision, expected timeline, and financing.\n\n## What to ask when you call\n\nUse this script:\n\n> “I’m looking for a dental implant consultation. Do you provide a 3-D CBCT scan and a written treatment plan that includes the implant, abutment, crown, any bone grafting, extraction, sedation, and follow-up? Who will design and place the final crown? Do you coordinate with an oral surgeon/periodontist/prosthodontist?”\n\nAlso ask:\n\n1. **Who places the implant?** Oral surgeon, periodontist, prosthodontist, or general dentist?\n2. **Who makes the final crown or bridge?**\n3. **Will they use a CBCT/3-D scan before finalizing the plan?**\n4. **What is the all-in estimate?** Ask them to separate:\n   - exam and scan  \n   - extraction  \n   - bone graft / membrane / sinus lift  \n   - implant fixture  \n   - abutment  \n   - crown or bridge  \n   - temporary tooth  \n   - sedation  \n   - follow-up and warranty\n5. **What happens if the implant does not integrate with the bone?**\n6. **Can they provide a second-opinion copy of the scan and treatment plan?**\n\n## A few quality signals to look for\n\nPrefer clinicians who are board-certified or actively trained in the relevant specialty:\n\n- **ABOMS** — oral and maxillofacial surgery  \n- **ABP** — periodontics  \n- **ACP** — prosthodontics  \n\nBe cautious with ads that emphasize a very low “implant price” or “teeth in a day” without making clear whether that price includes the crown, grafting, imaging, temporaries, and follow-up. A single-tooth implant often involves several separately billed components.\n\nIf you tell me whether this is **one tooth, several teeth, or a full arch**, plus which part of Dallas you’re in and whether you prioritize **lowest cost, sedation, or fastest treatment**, I can narrow this to the best 2–3 calls.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

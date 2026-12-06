@@ -1,0 +1,55 @@
+{
+ "check_id": "NB-CZ-API_2026-12-06_segment_str_host_tooling_openai",
+ "date_utc": "2026-12-06",
+ "business": "SEGMENT: STR host tooling",
+ "niche": "short-term rental software",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best tool for an Airbnb host to set nightly pricing and analyze a market before buying?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EsCXbZxHiOqhJ4b7v9b1LG5rmXMZG",
+  "usage": {
+   "prompt_tokens": 26,
+   "completion_tokens": 713,
+   "total_tokens": 739,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 76,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Before buying a property",
+  "AirDNA",
+  "After listing the property",
+  "PriceLabs",
+  "Rentalizer",
+  "Beyond",
+  "Wheelhouse",
+  "Mashvisor",
+  "Rabbu / BNBCalc",
+  "BNBCalc",
+  "Rabbu",
+  "After listing"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For most Airbnb hosts, the best answer is usually **two tools rather than one**:\n\n- **Before buying a property:** **AirDNA** is generally the strongest choice for market and investment analysis.\n- **After listing the property:** **PriceLabs** is generally the best value and most widely used dynamic-pricing tool.\n\n### Best for market research before buying: AirDNA\nAirDNA is particularly useful for evaluating a city, neighborhood, or comparable properties before committing to a purchase. It can help estimate:\n\n- Historical occupancy, ADR (average daily rate), and RevPAR\n- Seasonality and demand trends\n- Revenue ranges for comparable listings\n- Supply growth and competition\n- Property-size, bedroom-count, and amenity performance\n- Event-driven demand and local market pacing\n\nIts **Rentalizer** tool is useful for a quick property revenue estimate, while its deeper market reports are better for underwriting a purchase. Treat projections as a range—not a guarantee—and validate against actual nearby listings, local regulations, taxes, insurance, management costs, and financing.\n\n### Best for nightly pricing: PriceLabs\nPriceLabs is a strong default for active hosts because it combines automation with meaningful control. It adjusts prices based on:\n\n- Local demand and booking pace\n- Seasonality, holidays, and events\n- Lead time and vacancy gaps\n- Length of stay\n- Day-of-week patterns\n- Minimum-stay rules and last-minute discounts\n\nIt integrates with Airbnb directly or through most PMS/channel managers. It is especially good for hosts who want dynamic pricing without giving up control over minimums, maximums, and pricing strategy.\n\n### If you want one platform only\nIf you need a single tool for both pre-purchase research and ongoing pricing, **AirDNA** is probably the better all-around choice because its investment research is more robust. However, many experienced operators still use:\n\n> **AirDNA for acquisition analysis + PriceLabs for live pricing**\n\n### Other worthwhile options\n- **Beyond:** Strong revenue-management and pricing platform, often favored by larger portfolios or professional managers; usually more expensive.\n- **Wheelhouse:** Good dynamic pricing and portfolio tools; a solid alternative to PriceLabs.\n- **Mashvisor:** Useful for beginner-friendly rental-investment screening, but many hosts prefer AirDNA for short-term-rental-specific market data.\n- **Rabbu / BNBCalc:** Helpful for quick underwriting and deal analysis, but should be cross-checked against AirDNA and real comparable listings.\n\n### Practical recommendation\nFor a first or small portfolio:\n\n1. Use **AirDNA** to screen markets and estimate a conservative revenue range.\n2. Verify the top 10–20 comparable listings manually on Airbnb/Vrbo.\n3. Underwrite using conservative occupancy and ADR assumptions.\n4. Once live, connect **PriceLabs** and set thoughtful base, minimum, and maximum rates rather than relying entirely on automation.\n\nThe biggest mistake is choosing a property solely because a calculator shows attractive gross revenue. Local short-term-rental regulations, seasonality, cleaning/turnover costs, insurance, and financing can matter more than a pricing tool’s estimate.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}
