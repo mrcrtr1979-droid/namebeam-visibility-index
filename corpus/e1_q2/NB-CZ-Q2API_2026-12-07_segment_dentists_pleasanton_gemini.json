@@ -1,0 +1,57 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-07_segment_dentists_pleasanton_gemini",
+ "date_utc": "2026-12-07",
+ "business": "SEGMENT: dentists, Pleasanton",
+ "niche": "dentists",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a checkup and cleaning in Pleasanton. Which specific dental practices should I call, and why?",
+ "q1_prompt_text": "Who is the best dentist in Pleasanton CA for a checkup and cleaning?",
+ "engine": "gemini",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gemini-3.5-flash-lite",
+  "response_id": "chUXa-3VK-mrxdIP_uHjuA8",
+  "usage": {
+   "promptTokenCount": 22,
+   "candidatesTokenCount": 586,
+   "totalTokenCount": 608,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 22
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "requested_model": "gemini-3.5-flash-lite",
+  "rail": "studio_free"
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Stoneridge Mall",
+  "Downtown Pleasanton",
+  "Patients",
+  "Choice Dental",
+  "Next Steps Before You Call",
+  "Your Dental Insurance Card",
+  "Your Schedule",
+  "Your History",
+  "X-rays"
+ ],
+ "engine_stated_criteria": [
+  "Your Dental Insurance Card",
+  "Your Schedule",
+  "Your History"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "To give you the best recommendations, it helps to know what matters most to you (e.g., in-network with a specific insurance, open on Saturdays, highly rated for nervous patients, or near a specific landmark like Stoneridge Mall or Downtown Pleasanton). \n\nHowever, based on local reputation, patient reviews, and comprehensive care for routine checkups and cleanings, here are four well-regarded dental practices in Pleasanton that you should consider calling, along with why each stands out:\n\n### 1. Pleasanton Dental\n* **Why call them:** They are widely praised for their friendly, welcoming staff and efficient handling of routine preventative care. Patients frequently note that the hygienists are thorough yet gentle during cleanings, and the dentists take time to explain things without being pushy about unnecessary treatments. \n* **Best for:** Patients looking for a reliable, all-around family practice with a comfortable, stress-free environment.\n\n### 2. Heritage Dental\n* **Why call them:** Known for combining modern dental technology with a personalized, boutique-style feel. Dr. and the team focus heavily on patient education and preventive care. The office environment is modern, clean, and designed to put patients at ease.\n* **Best for:** Those who appreciate state-of-the-art technology (like digital X-rays and intraoral cameras) and a contemporary office setting.\n\n### 3. All Seasons Dental\n* **Why call them:** Highly rated for accommodating scheduling and a warm, community-focused atmosphere. They are efficient at getting patients in and out for routine checkups and cleanings without making you feel rushed, and they are very transparent about insurance coverage and costs.\n* **Best for:** Busy professionals or families who need flexible scheduling and straightforward, honest administrative communication.\n\n### 4. Choice Dental Care\n* **Why call them:** If you have dental anxiety, Choice Dental is frequently recommended for their gentle approach. The dentists and hygienists are patient-centric, checking in frequently during cleanings to ensure you are comfortable.\n* **Best for:** Individuals who may have avoided the dentist for a while due to anxiety and need a compassionate, non-judgmental team.\n\n---\n\n### Next Steps Before You Call:\nTo make your call as efficient as possible, have these three things ready:\n1. **Your Dental Insurance Card:** Ask specifically, *\"Are you an in-network provider for my specific plan?\"* (Being \"accepted\" isn't always the same as being \"in-network,\" which affects your out-of-pocket cost).\n2. **Your Schedule:** Let them know if you need early morning, late afternoon, or Saturday appointments.\n3. **Your History:** Mention if it’s been more than 6 months since your last cleaning so they can block out the appropriate amount of time.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

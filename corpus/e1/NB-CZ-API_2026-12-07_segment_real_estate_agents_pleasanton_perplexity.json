@@ -1,0 +1,82 @@
+{
+ "check_id": "NB-CZ-API_2026-12-07_segment_real_estate_agents_pleasanton_perplexity",
+ "date_utc": "2026-12-07",
+ "business": "SEGMENT: real estate agents, Pleasanton",
+ "niche": "real estate agents",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best real estate agent in Pleasanton CA to sell my house?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_9bbedb8a-1c6e-48bb-aa77-4c6edefb6bcb",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00247,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00086,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00597
+   },
+   "input_tokens": 10431,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 9881,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 344,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 10775
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Sue Flashberger (Compass)",
+  "Tim McGuire (Compass)",
+  "Julia Murtagh and The Murtagh Team (Compass)",
+  "Sue Flashberger",
+  "Compass",
+  "Tim McGuire",
+  "Julia Murtagh and The Murtagh Team",
+  "Julia Murtagh"
+ ],
+ "engine_stated_criteria": [
+  "recent seller-side sales in your neighborhood and price range"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "7c2d1254f8e8c9d9faac5a8d1a55904032e37c2c2a8aec4d4495c135e1735de7",
+ "answer_chars": 1255,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "26191a46c65ed3c8ca2c6c96bb09984513d53e995b661df414f685177823361c",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

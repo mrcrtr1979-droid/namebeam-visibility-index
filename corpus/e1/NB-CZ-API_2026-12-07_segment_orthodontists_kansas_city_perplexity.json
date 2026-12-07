@@ -1,0 +1,87 @@
+{
+ "check_id": "NB-CZ-API_2026-12-07_segment_orthodontists_kansas_city_perplexity",
+ "date_utc": "2026-12-07",
+ "business": "SEGMENT: orthodontists, Kansas City",
+ "niche": "orthodontists",
+ "market": "Kansas City MO",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best orthodontist in Kansas City Missouri for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_eb59d24c-c3d9-438c-9e9f-443987f2a5b1",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00108,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00115,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00487
+   },
+   "input_tokens": 4874,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4325,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 460,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5334
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Dr. Henry Hoffman",
+  "Dr. Neil Kanning, Kanning Orthodontics",
+  "Dr. Heidi Harman, Heidi Harman Orthodontics",
+  "Fry Orthodontics",
+  "My practical recommendation",
+  "American Board of Orthodontics",
+  "Dr. Neil Kanning",
+  "Kanning Orthodontics",
+  "Invisalign",
+  "Dr. Heidi Harman",
+  "Heidi Harman Orthodontics",
+  "Offers",
+  "Practice",
+  "Kansas City, Missouri",
+  "American Association of Orthodontists"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "70c66e7b7210a190c55a119ed33e63a59f6ff15b70c2ee4b7ce05accd0208f45",
+ "answer_chars": 1589,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "541dc95a92d6c5b311bcaf09754b37c7b36a4dade212c93ef01da96d7a46e8d5",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

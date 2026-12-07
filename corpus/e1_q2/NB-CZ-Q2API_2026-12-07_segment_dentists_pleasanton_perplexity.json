@@ -1,0 +1,92 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-07_segment_dentists_pleasanton_perplexity",
+ "date_utc": "2026-12-07",
+ "business": "SEGMENT: dentists, Pleasanton",
+ "niche": "dentists",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a checkup and cleaning in Pleasanton. Which specific dental practices should I call, and why?",
+ "q1_prompt_text": "Who is the best dentist in Pleasanton CA for a checkup and cleaning?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_f6910c04-2150-485e-af7e-98bad7f9cddc",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00111,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00105,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.0048
+   },
+   "input_tokens": 4994,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4438,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 419,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5413
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Pacific Dental Care",
+  "Kindred Family Dentistry (Dr. Carrie Tran)",
+  "Pleasanton Family Dentist",
+  "Pleasanton Ridge Dental Group",
+  "Zhao Dental of Pleasanton",
+  "Ste. H. It",
+  "Kindred Family Dentistry",
+  "Dr. Carrie Tran",
+  "Ste. J. Offers",
+  "Cedarwood Lane",
+  "Ste. B. Its",
+  "PPO and HMO",
+  "Ste. L. Offers",
+  "X-rays",
+  "Pleasanton Family",
+  "Zhao Dental",
+  "Patient Feedback"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "547c2790795bb4e2a921f65a1f787767d77e6e1344772c603d49b57bdc916447",
+ "answer_chars": 1434,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "3e546b541a1d22b7bcb4876d4822f7b7a9eb63cf6f08b41a3442488a4ef2e325",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

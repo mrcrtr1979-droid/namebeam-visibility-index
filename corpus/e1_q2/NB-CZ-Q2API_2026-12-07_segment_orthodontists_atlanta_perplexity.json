@@ -1,0 +1,108 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-07_segment_orthodontists_atlanta_perplexity",
+ "date_utc": "2026-12-07",
+ "business": "SEGMENT: orthodontists, Atlanta",
+ "niche": "orthodontists",
+ "market": "Atlanta GA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need braces or Invisalign in Atlanta. Which specific orthodontists should I call, and why?",
+ "q1_prompt_text": "Who is the best orthodontist in Atlanta for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_61aeb50e-d9f7-4ad0-a18c-e93c32713d48",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.001,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00152,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00516
+   },
+   "input_tokens": 4564,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4011,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 608,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5172
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Buckhead Orthodontics — Dr. Michael Everson",
+  "Harris Orthodontics — Dr. Peyton Harris",
+  "Atlanta Orthodontic Specialists",
+  "Rêve Orthodontics — Dr. Meagan Sturm",
+  "Buckhead Orthodontics",
+  "Dr. Michael Everson",
+  "Dr. Everson",
+  "American Board of Orthodontics",
+  "West Paces Ferry Orthodontics",
+  "Drs. Huber and Yurfest",
+  "W Paces Ferry Rd NW",
+  "Diamond Plus Invisalign",
+  "Invisalign. Worth",
+  "Invisalign",
+  "Harris Orthodontics",
+  "Dr. Peyton Harris",
+  "Marietta St NW",
+  "Dr. Harris",
+  "Invisalign. This",
+  "Howell Mill",
+  "Midtown",
+  "Peachtree Dunwoody",
+  "Dr. Meagan Sturm",
+  "Monroe Dr NE",
+  "Dr. Sturm",
+  "BeltLine",
+  "Diamond",
+  "Buckhead",
+  "Diamond Plus",
+  "American Board of Orthodontics (ABO)",
+  "West Paces Ferry",
+  "Rêve Orthodontics",
+  "Diamond Plus Invisalign Providers"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "f8ea694b01dbfe9cb0ca5a42f2ede5cb90596f489e89536e88ea280238b99ae9",
+ "answer_chars": 2281,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "e2cf17cf036df9e4f67a84ac2bc6919386672185c7a8a6802215496e8dd1c997",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

@@ -1,0 +1,66 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-07_segment_short_term_rental_branson_openai",
+ "date_utc": "2026-12-07",
+ "business": "SEGMENT: short-term rental, Branson",
+ "niche": "short-term rental / Airbnb",
+ "market": "Branson MO",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I want a vacation rental for a trip to Branson. Which specific rental companies should I call, and why?",
+ "q1_prompt_text": "Where should I stay in Branson Missouri, an Airbnb or a hotel, and which specific places are best?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EsZsEVWzlBld091UCMbZVQVUojr8n",
+  "usage": {
+   "prompt_tokens": 29,
+   "completion_tokens": 1174,
+   "total_tokens": 1203,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 374,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Rent Branson",
+  "Sunset Nightly Rentals",
+  "Thousand Hills Vacations",
+  "Branson Vacation Rentals",
+  "Branson Family Retreats",
+  "Going to Silver Dollar City",
+  "Traveling with a dog",
+  "Vrbo. They",
+  "Indian Point",
+  "Thousand Hills",
+  "Start",
+  "Wanting Table Rock Lake",
+  "Table Rock",
+  "The Strip",
+  "Hollister",
+  "Near Silver Dollar City",
+  "Central Branson",
+  "Couples",
+  "Indian Point Area",
+  "Vacation Rentals"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For Branson, I’d call these **local/property-management rental companies directly** before relying only on Airbnb or Vrbo. They can often explain location tradeoffs, confirm amenities, and sometimes offer better terms or lower total fees for direct bookings.\n\n| Rental company | Why call them | Best for |\n|---|---|---|\n| **Rent Branson** | One of the larger local managers, with cabins, condos, resort units, and larger homes across Branson, Table Rock Lake, and the Silver Dollar City/Indian Point area. | Families, multi-generation groups, lake trips, pet-friendly stays, and travelers wanting lots of inventory. |\n| **Sunset Nightly Rentals** | Strong selection of Branson-area condos and homes, especially around **Table Rock Lake, Indian Point, and near Silver Dollar City**. | Visitors prioritizing lake access, pools, resort amenities, or being close to Silver Dollar City. |\n| **Thousand Hills Vacations** | Specializes in accommodations at and around the Thousand Hills area, which is relatively central to the Strip, shows, restaurants, and golf. | Couples, golfers, and families who want a convenient in-town condo rather than a remote cabin. |\n| **Branson Vacation Rentals** | A local vacation-rental operator worth comparing for cabins, condos, and homes in the broader Branson/Hollister/Table Rock Lake market. Local managers can be particularly helpful with matching a house to your group. | Groups with specific needs—boat parking, a view, a hot tub, accessible entry, or a particular bedroom/bathroom setup. |\n| **Branson Family Retreats** | Focus tends toward larger vacation homes and group-friendly lodging in the Branson area. | Reunions, church groups, sports teams, and several families traveling together. |\n\n### Who I’d call first based on your trip\n\n- **Going to Silver Dollar City:** Start with **Sunset Nightly Rentals** and **Rent Branson**. Ask specifically for Indian Point or properties with a stated drive time to the park.\n- **Wanting Table Rock Lake or boating:** Start with **Rent Branson**, **Sunset Nightly Rentals**, and **Branson Vacation Rentals**. Ask about dock/slip access, trailer parking, launch ramps, and whether lake access is walkable rather than merely “nearby.”\n- **Wanting shows, dining, golf, and central Branson access:** Start with **Thousand Hills Vacations**, then Rent Branson.\n- **Need a large house for 10+ people:** Start with **Rent Branson** and **Branson Family Retreats**.\n- **Traveling with a dog:** Ask Rent Branson and Sunset Nightly Rentals for their pet-friendly inventory and total pet fees; policies differ property by property.\n\n### Questions to ask each company\nDon’t just ask for the nightly rate. Ask for the **all-in total** and confirm:\n\n1. Is the property actually available for my exact dates?\n2. What is the total after cleaning, resort, booking, pet, and tax fees?\n3. How far is it *in normal traffic* from the attractions we plan to visit?\n4. Is the unit on steep roads, and is the driveway manageable for our vehicle?\n5. Are the pool, hot tub, dock, fireplace, grill, and parking available year-round?\n6. Is there a cancellation policy or travel-insurance option?\n7. Is there an on-call local contact if something fails after check-in?\n8. For condos: What floor is it on, is there an elevator, and how many parking spaces are included?\n\nA good approach is to call **Rent Branson, Sunset Nightly Rentals, and Thousand Hills Vacations** first, give all three the same dates, guest count, budget, and must-haves, then compare the all-in quotes—not just the nightly rate.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

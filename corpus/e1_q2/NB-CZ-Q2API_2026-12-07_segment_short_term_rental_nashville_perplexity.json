@@ -1,0 +1,86 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-07_segment_short_term_rental_nashville_perplexity",
+ "date_utc": "2026-12-07",
+ "business": "SEGMENT: short-term rental, Nashville",
+ "niche": "short-term rental / Airbnb",
+ "market": "Nashville TN",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a vacation rental in Nashville for a family of four. Which specific rental companies should I call, and why?",
+ "q1_prompt_text": "What is the best Airbnb or short term rental to book in Nashville for a family of four?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_a4834ef9-9376-4db4-955f-cc2ae2d9316c",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00104,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00115,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00483
+   },
+   "input_tokens": 4719,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4161,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 459,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5178
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Playlist Properties",
+  "Call (615) 913-7837",
+  "PMI Broadway Management",
+  "Call (615) 558-4941",
+  "CousinsBNB",
+  "Call (615) 301-8720",
+  "UrbanNashville Vacation Rentals",
+  "Call (615) 669-1293",
+  "Grand Ole Opry",
+  "Mt. Juliet",
+  "UrbanNashville"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "9b20f9a5d41e3048e84263fcb7340f8811acf3231255ffdde4126e6b9c5af4f9",
+ "answer_chars": 1646,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "f62b7f3db798b7f6900a40eabe4068467774a56a224f0d176ca21fd5599abcca",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

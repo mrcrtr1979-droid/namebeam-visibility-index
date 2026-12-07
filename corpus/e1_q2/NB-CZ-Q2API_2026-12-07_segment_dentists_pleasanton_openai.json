@@ -1,0 +1,57 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-07_segment_dentists_pleasanton_openai",
+ "date_utc": "2026-12-07",
+ "business": "SEGMENT: dentists, Pleasanton",
+ "niche": "dentists",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a checkup and cleaning in Pleasanton. Which specific dental practices should I call, and why?",
+ "q1_prompt_text": "Who is the best dentist in Pleasanton CA for a checkup and cleaning?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EsZW0mdJGpBcFdxrQwTGGZcVx06XB",
+  "usage": {
+   "prompt_tokens": 28,
+   "completion_tokens": 1872,
+   "total_tokens": 1900,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1283,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Pleasanton, California",
+  "Pleasanton Ridge Dental Group and Orthodontics",
+  "Downtown Pleasanton Dental",
+  "Parkside Dental Care",
+  "Stoneridge Dental Care",
+  "Pleasanton Dental Care",
+  "Pleasanton Ridge Dental Group",
+  "X-rays",
+  "Stoneridge",
+  "Downtown Pleasanton",
+  "Stoneridge Dental"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "Assuming you mean **Pleasanton, California**, I’d start with these general-dentistry offices for a routine exam and cleaning:\n\n1. **Pleasanton Ridge Dental Group and Orthodontics**  \n   - Worth calling first if you want the earliest available appointment: larger multi-provider offices often have more hygiene and new-patient slots.  \n   - Ask whether they can do the **exam, X-rays if needed, and routine cleaning in one visit**.\n\n2. **Downtown Pleasanton Dental**  \n   - A good option if you prefer a practice near central/downtown Pleasanton and want a more traditional general-dentistry office rather than a large dental group.  \n   - Ask whether they accept your plan and whether the hygienist cleaning is included at the first appointment.\n\n3. **Parkside Dental Care**  \n   - Reasonable choice to call if convenience around the Stoneridge/Hopyard area matters.  \n   - Confirm new-patient availability and whether they are taking adults for preventive care only—not just restorative work.\n\n4. **Stoneridge Dental Care**  \n   - Another practical call for routine preventive dentistry, particularly if you live or work near the I-580/Stoneridge area.  \n   - Ask whether they have a cancellation list; this can get you in substantially sooner.\n\n5. **Pleasanton Dental Care**  \n   - Worth including as an independent comparison option for pricing, insurance participation, and appointment availability.  \n   - If you are paying cash, ask for the bundled new-patient exam/cleaning/X-ray price before scheduling.\n\nBecause dental-office ownership, insurance contracts, clinicians, and availability can change, I’d treat this as a **call shortlist rather than a quality ranking**. Before booking, confirm the practice is still open, accepts your insurance, and has a hygienist appointment—not merely a dentist consultation.\n\nWhen you call, use this script:\n\n> “I’m a new adult patient looking for a routine checkup and cleaning. Do you have an appointment in the next few weeks? Can the exam and cleaning be done at the same visit? Are you in-network with **[insurance plan]**? What would my estimated out-of-pocket cost be, including X-rays if needed?”\n\nTwo important details:\n- Ask your insurer to verify in-network status too; office information can occasionally be outdated.  \n- If they say you need a “deep cleaning,” ask for the **periodontal charting, diagnosis, and written estimate** before agreeing. A routine cleaning and periodontal scaling are different services with very different prices.\n\nIf you want the fastest path, call **Pleasanton Ridge Dental Group**, **Downtown Pleasanton Dental**, and **Parkside Dental Care** first, then take whichever can confirm the soonest in-network hygiene appointment.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

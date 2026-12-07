@@ -1,0 +1,54 @@
+{
+ "check_id": "NB-CZ-API_2026-12-07_segment_hvac_houston_openai",
+ "date_utc": "2026-12-07",
+ "business": "SEGMENT: HVAC, Houston",
+ "niche": "hvac repair and replacement",
+ "market": "Houston TX",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best HVAC company in Houston for AC repair?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EsZI303Ghmp9LJTvyYYq57wUMpprd",
+  "usage": {
+   "prompt_tokens": 18,
+   "completion_tokens": 549,
+   "total_tokens": 567,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 241,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Air Tech of Houston",
+  "John Moore Services",
+  "Village Plumbing & Air",
+  "Mission Air Services",
+  "Houston AC-repair",
+  "Houston-area",
+  "HVAC-focused",
+  "Village Plumbing",
+  "Texas HVAC",
+  "AC repair",
+  "John Moore"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "There isn’t one objectively “best” Houston AC-repair company—availability, your part of town, pricing, and the specific diagnosis matter a lot. For a reputable starting point, look for established Houston-area providers such as:\n\n- **Air Tech of Houston** — commonly considered a strong local HVAC-focused option.\n- **John Moore Services** — large, established company with broad availability, including emergency service.\n- **Village Plumbing & Air** — another established Houston-area option for HVAC and home-service work.\n- **Mission Air Services** — often worth checking for residential AC repair and replacement.\n\nBefore booking, compare **two written estimates** if the system is not an emergency. The best company should:\n\n1. Hold an active Texas HVAC contractor license (verify through TDLR).\n2. Give a diagnostic finding—not just “you need a new unit.”\n3. Break out the service-call fee, parts, labor, refrigerant, and warranty.\n4. Offer repair options before pushing replacement, especially if your system is under about 10–12 years old.\n5. Provide a clear warranty on both parts and labor.\n\nFor Houston’s heat and humidity, I’d prioritize a company that can diagnose **drain-line issues, refrigerant leaks, capacitor/contactor failures, blower problems, and duct/static-pressure issues**, not just replace equipment. If you share your ZIP code and whether it’s an emergency, I can help narrow down what type of company/service call to look for.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

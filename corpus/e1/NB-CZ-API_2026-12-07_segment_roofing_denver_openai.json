@@ -1,0 +1,49 @@
+{
+ "check_id": "NB-CZ-API_2026-12-07_segment_roofing_denver_openai",
+ "date_utc": "2026-12-07",
+ "business": "SEGMENT: roofing, Denver",
+ "niche": "residential roofing",
+ "market": "Denver CO",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best roofer in Denver for hail damage repair?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EsZL6oXLMmX5uHEoe0WdTabHgJm9j",
+  "usage": {
+   "prompt_tokens": 19,
+   "completion_tokens": 637,
+   "total_tokens": 656,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 360,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Formula Roofing & Remodeling",
+  "Roof Brokers",
+  "Pinnacle Roofing Associates",
+  "Formula Roofing",
+  "Denver-area",
+  "Denver Hail Roofer"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "There isn’t one objectively “best” Denver hail roofer, but for a first call I’d look at established local firms such as **Formula Roofing & Remodeling**, **Roof Brokers**, and **Pinnacle Roofing Associates**—then choose based on the actual inspection, written scope, warranty, and current license/review record rather than ads or storm-chaser promises.\n\nFor hail claims, the best contractor should:\n\n- Have a real Denver-area office and several years of local history.\n- Be properly licensed for work in your municipality and insured.\n- Provide a detailed written estimate matching the insurance scope—not just “we’ll handle everything.”\n- Photograph and document hail damage before work begins.\n- Explain whether they recommend repair versus full replacement.\n- Offer a clear workmanship warranty in writing.\n- Never offer to “cover” or waive your insurance deductible; that is generally prohibited under Colorado insurance law.\n- Avoid demanding a large upfront payment or pressuring you to sign immediately after a storm.\n\nA practical approach: get **three inspections**, ask each contractor for the same items—damage photos, material brand/model, ventilation and flashing scope, deductible explanation, workmanship warranty, and total out-of-pocket cost. The roofer who is most transparent and whose scope matches your insurer’s estimate is usually the right choice, not necessarily the one with the lowest bid.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

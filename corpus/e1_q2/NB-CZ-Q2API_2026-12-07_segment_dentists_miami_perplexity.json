@@ -1,0 +1,89 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-07_segment_dentists_miami_perplexity",
+ "date_utc": "2026-12-07",
+ "business": "SEGMENT: dentists, Miami",
+ "niche": "dentists",
+ "market": "Miami FL",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a dental implant in Miami. Which specific dental practices should I call, and why?",
+ "q1_prompt_text": "Who is the best dentist in Miami for a dental implant?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_61b7c788-db52-4b94-af43-28ebe232b972",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.0011,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00155,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00529
+   },
+   "input_tokens": 4958,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4405,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 621,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5579
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Brickell Oral Surgery",
+  "South Florida Periodontics & Dental Implants",
+  "Garazi Periodontics & Dental Implants",
+  "University of Miami Health System",
+  "Maxillofacial Surgery",
+  "South Florida Periodontics",
+  "Dental Implants",
+  "Dr. Bradley Ross",
+  "Garazi Periodontics",
+  "Dr. Arsalan Danesh",
+  "Dr. William P. Lamas",
+  "Lamas Dental Specialists",
+  "South Florida",
+  "University of Miami"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "0163d041fc5f79b120ca26f9fc0b533b6af7495cb01265158c6929b9f902077e",
+ "answer_chars": 2456,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "f51d24075714002e262afad34a2d4c21289414df08720f726d601c4babfcd7e2",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}
