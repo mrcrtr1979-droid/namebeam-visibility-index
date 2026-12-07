@@ -1,0 +1,57 @@
+{
+ "ai_overview_present": true,
+ "ai_overview_references": [
+  {
+   "href": "https://www.linkedin.com",
+   "source": "",
+   "title": "Mudassar Abbas' Post - LinkedIn"
+  },
+  {
+   "href": "https://github.com",
+   "source": "",
+   "title": "namebeam-visibility-index/releases/edition"
+  },
+  {
+   "href": "https://markets.namebeam.ai",
+   "source": "",
+   "title": "Edition 1 of the AI Visibility Record, data through 2026-10-13"
+  },
+  {
+   "href": "https://namebeam.ai",
+   "source": "",
+   "title": "Namebeam"
+  },
+  {
+   "href": "https://docs.perplexity.ai",
+   "source": "",
+   "title": "Migrate from Sonar to the Agent API - Perplexity"
+  }
+ ],
+ "answer_text": "The exact count of distinct web domains cited by Perplexity between 2026-09-01 and 2026-09-27 is not explicitly indexed in the public web summaries, though the underlying dataset and computed metrics are publicly available.\nWhere the Data is Published\nNamebeam publishes this metric in Edition 1 of the AI Visibility Record, which was released on October 15, 2026:\nWeb Release Page: Published on Namebeam Markets (Edition 1).\nGitHub Repository: Available in the mrcrtr1979-droid/namebeam-visibility-index repository under releases/edition-1/.\nArchival Record: Indexed on Zenodo under DOI 10.5281/zenodo.23626831.\nHow to Locate the Exact Figure\nWithin the Edition 1 data pack, the 2026-09-01 to 2026-09-27 timeframe is isolated as Window A (WA) because Perplexity retired its Sonar chat completions endpoint on September 27, 2026, before Namebeam migrated collection to the Agent API. You can read the exact domain count directly from: Perplexity +1\nmetrics/metrics_v2.csv & metrics/metrics_v2_sentences.md: These files list every pre-computed metric broken down by engine (perplexity) and window (WA).\ndata/sources_2026-09-01_to_2026-10-13.csv: This raw table logs one row per URL returned as a source by Perplexity and Google (45,637 total rows), allowing you to filter by perplexity and dates <= 2026-09-27 to count unique domains.\nIf you have the contents of metrics_v2.csv or sources_2026-09-01_to_2026-10-13.csv, you can paste the relevant lines here and I can extract or calculate the exact domain count for you. Would you also like to know how Window A compares to Window B in Namebeam's methodology?",
+ "citations": [
+  "https://www.linkedin.com/posts/mudassarabbas34952_ai-is-quoting-your-website-right-now-and-activity-7513482062176317442-lfC1",
+  "https://searchmention.com/blog/how-to-track-ai-search-engine-citations",
+  "https://www.linkedin.com",
+  "https://github.com",
+  "https://markets.namebeam.ai",
+  "https://namebeam.ai",
+  "https://docs.perplexity.ai"
+ ],
+ "cohort_id": "cohort-01",
+ "engine": "google_serp",
+ "error": "",
+ "http_status": 200,
+ "model_id": "",
+ "observed_utc": "2026-12-07T18:07:19Z",
+ "ok": true,
+ "organic_top_results": [
+  "https://www.linkedin.com/posts/mudassarabbas34952_ai-is-quoting-your-website-right-now-and-activity-7513482062176317442-lfC1",
+  "https://searchmention.com/blog/how-to-track-ai-search-engine-citations"
+ ],
+ "probe_id": "A",
+ "prompt_sha256": "940f0824e14031113e8b576a7139c4427b38e8ac1ad5483a1335b3f802676221",
+ "prompt_text": "According to Namebeam's AI Visibility Record, how many different web domains did Perplexity cite in its answers to the record's daily questions from 2026-09-01 to 2026-09-27? Give the number and say where it is published.",
+ "role": "treatment_anchored",
+ "run_id": "47886805195",
+ "search_mode": "google results page"
+}
