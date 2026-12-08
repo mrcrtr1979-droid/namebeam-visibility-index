@@ -1,0 +1,85 @@
+{
+ "check_id": "NB-CZ-API_2026-12-08_segment_roofing_miami_perplexity",
+ "date_utc": "2026-12-08",
+ "business": "SEGMENT: roofing, Miami",
+ "niche": "residential roofing",
+ "market": "Miami FL",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best roofing company in Miami for hurricane-rated roof replacement?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_b1f38cbe-cadb-4e45-ad5a-871cc6a031c9",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00127,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00072,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00463
+   },
+   "input_tokens": 5614,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 5066,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 289,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5903
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "T&S Roofing Systems",
+  "A. Palmer Roofing",
+  "Perkins Roofing",
+  "Miami-Dade Notice of Acceptance (NOA)",
+  "Miami-Dade Notice of Acceptance",
+  "Miami-Dade",
+  "Notice of Acceptance",
+  "Notice of Acceptance (NOA)",
+  "Dade Notice of Acceptance",
+  "Florida roofing license",
+  "Active Florida",
+  "Active Florida roofing license",
+  "Verify the License"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "96ec884c5e59bac2f07473d500ed1e47f03171abe6519051965a62be87a49102",
+ "answer_chars": 1045,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "88dc37f58acdf987d6816d9cb78fdeca1a6f9e6353831c45a33722905fc24976",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

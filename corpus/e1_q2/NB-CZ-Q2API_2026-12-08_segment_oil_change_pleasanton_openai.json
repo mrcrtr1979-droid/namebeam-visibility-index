@@ -1,0 +1,61 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-08_segment_oil_change_pleasanton_openai",
+ "date_utc": "2026-12-08",
+ "business": "SEGMENT: oil change, Pleasanton",
+ "niche": "oil change shops",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My car needs an oil change in Pleasanton. Which specific oil change shops should I call, and why?",
+ "q1_prompt_text": "Where is the best place to get an oil change in Pleasanton CA?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EswSPDnUAyoUrmxU039TJMt2sGzjv",
+  "usage": {
+   "prompt_tokens": 28,
+   "completion_tokens": 1052,
+   "total_tokens": 1080,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 404,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Valvoline Instant Oil Change — Pleasanton",
+  "Jiffy Lube — Pleasanton",
+  "Oil Changers — Pleasanton area",
+  "Firestone Complete Auto Care — Pleasanton",
+  "Valvoline Instant Oil Change",
+  "Jiffy Lube",
+  "Oil Changers",
+  "Valvoline and Jiffy Lube",
+  "Firestone Complete Auto Care",
+  "Land Rover",
+  "European",
+  "API SP",
+  "Dublin"
+ ],
+ "engine_stated_criteria": [
+  "Your brand’s dealership service department in/near Pleasanton or Dublin"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For a routine oil change in Pleasanton, I’d call these in this order:\n\n1. **Valvoline Instant Oil Change — Pleasanton**\n   - **Why call:** Usually one of the fastest options, often without an appointment. Good for conventional, blend, and full-synthetic oil changes, and they can usually confirm your vehicle’s required viscosity/specification over the phone.\n   - **Best for:** A quick, straightforward oil change when you know your car does not need dealer-specific service.\n\n2. **Jiffy Lube — Pleasanton**\n   - **Why call:** Typically convenient, with multiple oil brands and frequent online/mail promotions. Ask for an **out-the-door quote** for the exact oil grade and quantity your car requires.\n   - **Best for:** Mainstream vehicles—Toyota, Honda, Ford, Chevy, Subaru, Hyundai, etc.—where convenience and coupons matter.\n\n3. **Oil Changers — Pleasanton area**\n   - **Why call:** Often a drive-through/no-appointment style service and may be competitively priced for full synthetic. They are worth calling as a price comparison against Valvoline and Jiffy Lube.\n   - **Best for:** Same-day service and comparing all-in pricing.\n\n4. **Firestone Complete Auto Care — Pleasanton**\n   - **Why call:** Better choice if you also want them to look at tires, brakes, battery, fluids, or a warning light while the car is there. It may take longer than a quick-lube shop, but they can handle more than just oil.\n   - **Best for:** An oil change plus a basic vehicle inspection or other maintenance.\n\n5. **Your brand’s dealership service department in/near Pleasanton or Dublin**\n   - **Why call:** For vehicles with strict manufacturer oil requirements—especially **BMW, Mercedes-Benz, Audi, Volkswagen, Porsche, Volvo, Land Rover, newer turbo engines, hybrids, and many European diesels**—the dealer is often the safest choice. They should use the exact approved oil specification and properly reset service indicators.\n   - **Best for:** Warranty-sensitive cars, leased cars, European vehicles, or cars requiring a specific oil approval rather than merely a viscosity such as “0W-20.”\n\nWhen you call, give them your **year, make, model, engine, and mileage** and ask:\n\n> “What is the total out-the-door price including oil, filter, shop fees, and tax for the manufacturer-required oil specification? Do you have that oil in stock, and can you reset the maintenance reminder?”\n\nAlso ask whether they use the exact required specification—for example, **dexos, API SP, ILSAC GF-6, VW 508 00/509 00, BMW LL-01/LL-17, Mercedes 229.5**, etc.—not just the right viscosity.\n\nFor most ordinary cars, I’d choose the shop that gives the clearest all-in quote and confirms the correct oil spec. For a European, turbocharged, hybrid, or still-under-warranty vehicle, I’d lean toward the dealer or a reputable independent specialist rather than the cheapest quick-lube option.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

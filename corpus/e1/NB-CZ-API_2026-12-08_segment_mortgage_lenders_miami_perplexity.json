@@ -1,0 +1,81 @@
+{
+ "check_id": "NB-CZ-API_2026-12-08_segment_mortgage_lenders_miami_perplexity",
+ "date_utc": "2026-12-08",
+ "business": "SEGMENT: mortgage lenders, Miami",
+ "niche": "mortgage lenders",
+ "market": "Miami FL",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best mortgage lender in Miami FL for a home purchase loan?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_ecf3a47f-5c71-4d36-9ae9-42aeb57e1591",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00196,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00089,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00549
+   },
+   "input_tokens": 8388,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 7839,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 356,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 8744
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "City National Bank of Florida",
+  "A mortgage broker",
+  "A national lender",
+  "City of Miami",
+  "Miami-Dade County",
+  "Loan Estimates from at least three lenders",
+  "Florida Housing",
+  "The City of Miami",
+  "City National"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "6709fc3141990553d2ce3cc60d1afb015d4ac357d8284efe6c76c4fc7da4aee0",
+ "answer_chars": 1290,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "15d879432554165522b11c1e2b122d7331b30bd3022e18801d914f995bfbbc1b",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}
