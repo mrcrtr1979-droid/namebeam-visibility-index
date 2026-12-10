@@ -1,0 +1,71 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-10_segment_hvac_houston_openai",
+ "date_utc": "2026-12-10",
+ "business": "SEGMENT: HVAC, Houston",
+ "niche": "hvac repair and replacement",
+ "market": "Houston TX",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My AC needs repair in Houston. Which specific HVAC companies should I call, and why?",
+ "q1_prompt_text": "Who is the best HVAC company in Houston for AC repair?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Etf5Fu10X9bjrTrrL6LMpNjUbfWpI",
+  "usage": {
+   "prompt_tokens": 24,
+   "completion_tokens": 1274,
+   "total_tokens": 1298,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 460,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Air Tech of Houston",
+  "The Lee Thompson Co",
+  "Village Plumbing & Air",
+  "John Moore Services",
+  "Abacus Plumbing, Air Conditioning & Electrical",
+  "No cooling during extreme heat / urgent",
+  "Manual J/load calculation",
+  "Texas Department of Licensing and Regulation (TDLR)",
+  "Established Houston-focused HVAC",
+  "HVAC-specialized",
+  "Houston HVAC",
+  "Village Plumbing",
+  "Air",
+  "HVAC-only",
+  "Abacus Plumbing",
+  "Air Conditioning",
+  "John Moore",
+  "Air Tech and Lee Thompson",
+  "Texas HVAC",
+  "AC repair",
+  "Abacus"
+ ],
+ "engine_stated_criteria": [
+  "Normal repair / you can wait a day",
+  "System is 10–15+ years old or needs a compressor/coil",
+  "why they believe it failed"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For a typical residential AC repair in Houston, I’d call **three companies for competing diagnoses/quotes**, rather than approving a major repair from the first technician. These are solid companies to put on your call list:\n\n1. **Air Tech of Houston**  \n   - Good first call for conventional central AC repair, maintenance, and replacement.  \n   - Established Houston-focused HVAC company, so they should be familiar with high-humidity cooling problems, attic systems, condensate drains, and oversized/undersized equipment issues common here.  \n   - Best if you want a more HVAC-specialized provider rather than a broad home-services chain.\n\n2. **The Lee Thompson Co.**  \n   - Another long-running Houston HVAC option worth using as an independent comparison.  \n   - Good choice if the first company recommends a costly repair—compressor, evaporator coil, refrigerant leak repair, or full replacement—and you want a second diagnosis.  \n   - Ask whether they will provide a written, itemized repair estimate and explain the underlying failure, not just the part to replace.\n\n3. **Village Plumbing & Air**  \n   - Useful if you need fast scheduling, after-hours help, or have related drainage/plumbing issues around the air handler or condensate line.  \n   - Larger service operation, which can help during Houston heat waves when small companies may be booked out.  \n   - Compare pricing carefully; larger dispatch operations can sometimes be less price-competitive than smaller HVAC-only firms.\n\n4. **John Moore Services**  \n   - A practical call if this is urgent and you need broad Houston-area coverage or same-day availability.  \n   - They can handle HVAC along with electrical/plumbing issues that sometimes affect AC performance, such as a failed disconnect, breaker, drain safety switch, or thermostat wiring.  \n   - I’d use them especially for speed and availability, then compare any large repair/replacement recommendation with another HVAC specialist.\n\n5. **Abacus Plumbing, Air Conditioning & Electrical**  \n   - Another larger Houston home-services provider to consider for urgent work or bundled home-system problems.  \n   - Helpful if you need evening/weekend service or if the AC issue may involve electrical or drain-line work.  \n   - Again, get a competing estimate for anything above a minor repair.\n\n### My suggested call order\n- **Normal repair / you can wait a day:** Air Tech of Houston, The Lee Thompson Co., then Village Plumbing & Air.  \n- **No cooling during extreme heat / urgent:** John Moore or Abacus for immediate service, then get a second opinion before authorizing a major repair.  \n- **System is 10–15+ years old or needs a compressor/coil:** Call at least Air Tech and Lee Thompson, plus one other company, before replacing the system.\n\n### What to ask each company\nTell them the symptoms and ask for:\n\n- A **diagnostic fee** and whether it is credited toward repair\n- An **itemized written estimate**: labor, parts, refrigerant, taxes, warranty\n- The exact failed component and **why they believe it failed**\n- Refrigerant type and amount, if refrigerant is being added\n- Whether they performed a **leak check** before recommending refrigerant recharge\n- Parts and labor warranty terms\n- For replacement quotes: a **Manual J/load calculation**, equipment model numbers, SEER2 rating, and confirmation that ductwork/drainage will be evaluated\n\n### Houston-specific warning signs\nBe cautious if a technician:\n- Says you “just need refrigerant” without discussing a leak\n- Recommends full replacement without showing test results or the failed part\n- Won’t provide model numbers or itemized pricing\n- Pushes a replacement the same visit without discussing repair options\n- Cannot show current Texas HVAC licensing/registration information\n\nBefore booking, confirm each company currently serves your ZIP code and verify its Texas HVAC contractor status through the **Texas Department of Licensing and Regulation (TDLR)**.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

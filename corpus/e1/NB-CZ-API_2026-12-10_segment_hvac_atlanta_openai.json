@@ -1,0 +1,60 @@
+{
+ "check_id": "NB-CZ-API_2026-12-10_segment_hvac_atlanta_openai",
+ "date_utc": "2026-12-10",
+ "business": "SEGMENT: HVAC, Atlanta",
+ "niche": "hvac repair and replacement",
+ "market": "Atlanta GA",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best HVAC company in Atlanta to replace my air conditioner?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EtcspZv8OSyJvkngrRdx2BEKicmwe",
+  "usage": {
+   "prompt_tokens": 20,
+   "completion_tokens": 607,
+   "total_tokens": 627,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 131,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "PV Heating, Cooling & Plumbing",
+  "Manual J load calculation",
+  "Conditioned Air, Inc",
+  "Moncrief Heating & Air Conditioning",
+  "Estes Services",
+  "R.S. Andrews",
+  "Coolray",
+  "Manual J heating/cooling load calculation",
+  "PV Heating",
+  "Conditioned Air",
+  "Long-established Atlanta",
+  "Moncrief Heating",
+  "Air Conditioning",
+  "AC replacement",
+  "Moncrief Heating & Air",
+  "Moncrief",
+  "Estes"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "There isn’t one objectively “best” HVAC company for every Atlanta home, but for an AC replacement, I’d start by getting detailed bids from these well-established Atlanta-area companies:\n\n- **PV Heating, Cooling & Plumbing** — Often a strong choice if you want a more technical, home-performance-focused contractor. Ask whether they will perform a **Manual J load calculation** and evaluate ductwork rather than simply replacing the existing unit size.\n- **Conditioned Air, Inc.** — Long-established Atlanta company with a solid reputation for residential replacement and service.\n- **Moncrief Heating & Air Conditioning** — Established local provider, particularly worth considering for older/intown homes and full-system projects.\n- **Estes Services** — Large local company with broad availability; useful for comparing equipment options and financing.\n- **R.S. Andrews** or **Coolray** — Larger providers with extensive service coverage, though it is especially important to compare the specific proposal, sizing, and installation scope—not just the brand name.\n\nIf I had to prioritize one type of contractor, I’d choose the company that will do all of the following—even if its quote is not the lowest:\n\n1. Perform a **Manual J heating/cooling load calculation**.  \n2. Inspect ducts, airflow, return-air capacity, insulation, and drain setup.  \n3. Provide the exact equipment model numbers, efficiency ratings, warranty terms, and labor warranty in writing.  \n4. Pull the required permit and arrange inspection.  \n5. Include startup/commissioning details: refrigerant charge, static pressure, airflow, and thermostat setup.  \n6. Explain whether you need just an outdoor condenser, or a properly matched **full system** (condenser + coil/air handler/furnace).\n\nFor Atlanta’s humid summers, proper sizing and humidity control matter more than buying the highest SEER number. An oversized system can cool quickly but leave the house clammy and cycle excessively.\n\nA practical approach: get **three quotes**—for example PV Heating, Conditioned Air, and Moncrief/Estes—and compare the scope line by line. The best bid is usually the one with a documented load calculation, duct/airflow review, matched equipment, permit, and a strong labor warranty—not necessarily the cheapest or the company with the most ads.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

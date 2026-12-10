@@ -1,0 +1,84 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-10_segment_personal_injury_law_denver_perplexity",
+ "date_utc": "2026-12-10",
+ "business": "SEGMENT: personal injury law, Denver",
+ "niche": "personal injury attorneys",
+ "market": "Denver CO",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a personal injury lawyer in Denver after a car accident. Which specific law firms should I call, and why?",
+ "q1_prompt_text": "Who is the best personal injury lawyer in Denver for a car accident case?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_631bf6ed-42b7-4538-b644-1aa0c65d7733",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00092,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.0014,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00496
+   },
+   "input_tokens": 4256,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 3698,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 562,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 4818
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Anderson Hemmat",
+  "Levine Law",
+  "Flesch Law Firm",
+  "Johnson Law",
+  "Jordan Law",
+  "Front Range",
+  "Serves Denver",
+  "Greenwood Village",
+  "Colorado Supreme Court"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "eec418e97c2d778ef85fa87f80246306da46adbee78180de4091d6814df2b4da",
+ "answer_chars": 1972,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "8bf1d171d572faef0df00b5e657784d0e7bcb8a92b462228ce885cf688c0601f",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

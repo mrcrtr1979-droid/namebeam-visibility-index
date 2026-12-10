@@ -1,0 +1,62 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-10_segment_roofing_denver_openai",
+ "date_utc": "2026-12-10",
+ "business": "SEGMENT: roofing, Denver",
+ "niche": "residential roofing",
+ "market": "Denver CO",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My roof has hail damage in Denver. Which specific roofing companies should I call, and why?",
+ "q1_prompt_text": "Who is the best roofer in Denver for hail damage repair?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Etf6xw8yw5WG1VmNSEj6Cu9rPxpvP",
+  "usage": {
+   "prompt_tokens": 25,
+   "completion_tokens": 1124,
+   "total_tokens": 1149,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 477,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Formula Roofing & Remodeling",
+  "Roper Roofing & Solar",
+  "Roof Brokers, Inc",
+  "Colorado Roofing, Inc",
+  "Colorado Roofing",
+  "Formula Roofing",
+  "Long-established Denver-area",
+  "Roper Roofing",
+  "Solar",
+  "Roof Brokers",
+  "Inc",
+  "Front Range",
+  "Denver-area",
+  "Denver Metro"
+ ],
+ "engine_stated_criteria": [
+  "Do not use a roofer who offers to waive or absorb your deductible"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For a Denver hail-loss roof, I’d get **three independent inspections/estimates** from established local firms rather than signing with the first door-knocker. A practical shortlist to call is:\n\n1. **Formula Roofing & Remodeling**  \n   **Why call:** Long-established Denver-area roofing contractor with residential and commercial experience. They are worth including if you want a company that can assess whether repair is realistic versus a full replacement and can provide a detailed scope for an insurance claim.\n\n2. **Roper Roofing & Solar**  \n   **Why call:** A long-running Colorado contractor with a substantial Denver metro presence and experience with storm-damage and insurance-funded projects. Useful as a comparison bid, especially if you may also be considering gutters, solar removal/reinstall, or exterior work tied to the claim.\n\n3. **Roof Brokers, Inc.**  \n   **Why call:** Another established Front Range roofing company that commonly handles hail claims. Ask them specifically for a line-item estimate and their opinion on repairability, not just a “full replacement” recommendation.\n\n4. **Colorado Roofing, Inc.**  \n   **Why call:** A local, long-tenured company to use as an additional independent opinion. Especially worthwhile if your roof is older, has a less-common material, or you want a contractor focused primarily on roofing rather than a storm-restoration sales operation.\n\n### What to ask each company\nUse the same questions so the bids are comparable:\n\n- “Can you document hail hits with photos, chalk marks, and a written inspection report?”\n- “Is the roof repairable, or why does it require replacement?”\n- “Will you provide a detailed estimate by roofing component—shingles, underlayment, flashing, vents, gutters, decking, etc.?”\n- “What manufacturer certification do you currently hold, and what workmanship warranty do you provide?”\n- “Can you give me three recent Denver-area references for hail/insurance jobs?”\n- “Who actually performs the work—your crews or subcontractors?”\n- “Will you meet the adjuster if I file a claim?”\n\n### Important Denver/Colorado cautions\n- **Do not sign an “assignment of benefits,” broad authorization, or contingency contract** until you understand the cancellation terms and your insurer has had a chance to inspect.\n- **Do not use a roofer who offers to waive or absorb your deductible.** That can create insurance-fraud problems and is a major red flag.\n- Verify the company’s **current Denver contractor licensing/registration, liability insurance, workers’ compensation coverage, and recent reviews** before signing. Those statuses can change, so check them now rather than relying on past reputation.\n- Your insurer decides coverage—not the roofer. A good roofer can document damage and help explain the scope, but should not promise claim approval or a “free roof.”\n- If there is active leaking, make temporary emergency repairs and keep receipts/photos; notify your insurer promptly.\n\nIf you only make three calls, I’d start with **Formula Roofing, Roper Roofing & Solar, and Roof Brokers**, then use **Colorado Roofing** as a fourth independent comparison if the first bids or damage assessments differ materially.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

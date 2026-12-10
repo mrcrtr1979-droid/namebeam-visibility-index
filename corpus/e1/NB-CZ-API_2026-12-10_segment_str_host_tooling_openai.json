@@ -1,0 +1,50 @@
+{
+ "check_id": "NB-CZ-API_2026-12-10_segment_str_host_tooling_openai",
+ "date_utc": "2026-12-10",
+ "business": "SEGMENT: STR host tooling",
+ "niche": "short-term rental software",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best tool for an Airbnb host to set nightly pricing and analyze a market before buying?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EteeinG1DfyEupX4atiboKXIItYjK",
+  "usage": {
+   "prompt_tokens": 26,
+   "completion_tokens": 400,
+   "total_tokens": 426,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 94,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "AirDNA",
+  "After buying",
+  "PriceLabs",
+  "Beyond",
+  "Wheelhouse",
+  "Buying decision / market research",
+  "Daily pricing after launch"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "If you want **one tool that does both market analysis before buying and ongoing pricing**, **AirDNA** is usually the best starting point for an Airbnb host.\n\n- **Before buying:** AirDNA’s market data helps evaluate occupancy, ADR (average daily rate), RevPAR, seasonality, comparable listings, regulations, and estimated revenue for a potential property.\n- **After buying:** Its pricing tools can help set rates, although many experienced hosts prefer a dedicated dynamic-pricing tool for day-to-day pricing.\n\nFor the strongest setup:\n\n1. **AirDNA** — best for **investment research and market underwriting** before purchase.  \n2. **PriceLabs** — best-value choice for **automated nightly pricing** once the listing is live. It adjusts for seasonality, local demand, events, booking pace, lead time, and occupancy gaps.\n3. **Beyond** or **Wheelhouse** — strong alternatives if you want more hands-on revenue-management strategy and are comfortable paying more or using a more complex system.\n\n### Simple recommendation\n- **Buying decision / market research:** AirDNA  \n- **Daily pricing after launch:** PriceLabs  \n- **If forced to choose only one:** AirDNA, because a bad market or overpaid property matters far more than fine-tuning nightly rates later.\n\nDo not rely solely on any platform’s revenue estimate. Cross-check a target property against real comparable listings, local STR rules, cleaning/management costs, taxes, and conservative occupancy assumptions.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

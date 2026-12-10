@@ -1,0 +1,98 @@
+{
+ "check_id": "NB-CZ-API_2026-12-10_segment_short_term_rental_santa_cruz_county_perplexity",
+ "date_utc": "2026-12-10",
+ "business": "SEGMENT: short-term rental, Santa Cruz County",
+ "niche": "short-term rental / Airbnb",
+ "market": "Santa Cruz County CA",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What are the best vacation rentals in Santa Cruz County California and how do I pick one?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_9b5dac39-5a9a-4a37-9837-eb5f227bb055",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00115,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00181,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.0056
+   },
+   "input_tokens": 5133,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4581,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 724,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5857
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Capitola Village",
+  "Capitola Nook Along the Creek",
+  "Coastal Architectural Gem in Capitola.",
+  "Aptos / Seascape",
+  "Santa Cruz near the Boardwalk and Wharf",
+  "Aptos redwoods",
+  "Peaceful Treehouse with Ocean View.",
+  "Davenport and the north coast",
+  "Pick the area first",
+  "Compare the full cost",
+  "Read recent reviews for practical details",
+  "Check the rules before booking",
+  "Coastal Architectural Gem",
+  "Capitola",
+  "Aptos",
+  "Seascape Beach Resort",
+  "Boardwalk and Wharf",
+  "Peaceful Treehouse",
+  "Ocean View",
+  "Visit Santa Cruz County",
+  "Davenport",
+  "Boardwalk",
+  "Seascape"
+ ],
+ "engine_stated_criteria": [
+  "Match the home to your group",
+  "Verify the rental is authorized"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "41a5cd26a7cb985a04b2aa0e2aacff7b4cc632e41bae3d613d94ab5a36eb3d71",
+ "answer_chars": 3022,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "870e84465f843d695698aa421c1795c32ca95f09d377836a16892bc090787e2f",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

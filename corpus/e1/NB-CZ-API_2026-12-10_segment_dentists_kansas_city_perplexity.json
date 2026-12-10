@@ -1,0 +1,81 @@
+{
+ "check_id": "NB-CZ-API_2026-12-10_segment_dentists_kansas_city_perplexity",
+ "date_utc": "2026-12-10",
+ "business": "SEGMENT: dentists, Kansas City",
+ "niche": "dentists",
+ "market": "Kansas City MO",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best dentist in Kansas City Missouri for a dental implant?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_dc996837-7e8e-4874-b635-1bc398a1bf19",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00115,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00066,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00445
+   },
+   "input_tokens": 5144,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4596,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 263,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5407
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Periodontal Specialists",
+  "Country Club Plaza",
+  "Drs. Daniel Thomas",
+  "Jonathan Thomas",
+  "Sara Linstadt",
+  "Melissa Combs",
+  "Kansas City, Missouri"
+ ],
+ "engine_stated_criteria": [
+  "A strong place to start in Kansas City, Missouri, is Periodontal Specialists"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "b1e5e96afb58842d97d3327875b72032a88cda9d977289a2d5fddd0e5f8c31d2",
+ "answer_chars": 798,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "6544623039c2c94ef3fba7f2da6249c21d1e09488d822e2f34c3b9e532954266",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

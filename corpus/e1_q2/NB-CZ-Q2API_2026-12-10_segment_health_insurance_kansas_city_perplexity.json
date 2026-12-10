@@ -1,0 +1,92 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-10_segment_health_insurance_kansas_city_perplexity",
+ "date_utc": "2026-12-10",
+ "business": "SEGMENT: health insurance, Kansas City",
+ "niche": "health insurance brokers",
+ "market": "Kansas City MO",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need help choosing a health insurance plan in Kansas City. Which specific brokers should I call, and why?",
+ "q1_prompt_text": "Who is the best health insurance broker in Kansas City to help me pick a plan?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_847eb348-64e4-4486-a1cd-582791bf3c4b",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.001,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.0014,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00504
+   },
+   "input_tokens": 4564,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4008,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 558,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5122
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Missouri and Kansas",
+  "BBS Insurance — (816) 205-4664",
+  "KC Secured Health Solutions — (913) 439-0752",
+  "Medicare",
+  "Benefits Made Great — (913) 243-3412",
+  "BBS Insurance",
+  "BBB A",
+  "KC Secured Health Solutions",
+  "Kansas and Missouri. Confirm",
+  "LewerBenefits",
+  "Benefits Made Great",
+  "Marketplace Plans",
+  "Kansas and Missouri",
+  "BBB A+ accreditation"
+ ],
+ "engine_stated_criteria": [
+  "LewerBenefits — use the contact form on its website",
+  "Before you enroll"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "7b47028f792b42a894482c4be97cf63f78e0e77bf4c6cba1e9c818260ad0f4d5",
+ "answer_chars": 2281,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "84987c25ea6a3c77641c44753329967ba828f9620a63007a4f66070b3e222ea1",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

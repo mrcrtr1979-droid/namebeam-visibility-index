@@ -1,0 +1,62 @@
+{
+ "check_id": "NB-CZ-API_2026-12-10_segment_hvac_houston_openai",
+ "date_utc": "2026-12-10",
+ "business": "SEGMENT: HVAC, Houston",
+ "niche": "hvac repair and replacement",
+ "market": "Houston TX",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best HVAC company in Houston for AC repair?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EtcwDCAVZFFMVbr6KfMwsunUbWkDP",
+  "usage": {
+   "prompt_tokens": 18,
+   "completion_tokens": 508,
+   "total_tokens": 526,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 180,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "John Moore Services",
+  "Abacus Plumbing, Air Conditioning & Electrical",
+  "Village Plumbing & Air",
+  "ARS/Rescue Rooter Houston",
+  "Air Tech of Houston",
+  "Abacus Plumbing",
+  "Air Conditioning",
+  "Village Plumbing",
+  "Rescue Rooter Houston",
+  "AC repair",
+  "John Moore",
+  "Abacus",
+  "Texas Department of Licensing and Regulation (TDLR)",
+  "Rescue Rooter",
+  "Inside the Loop"
+ ],
+ "engine_stated_criteria": [
+  "Is there a diagnostic/service-call fee, and is it applied to the repair?",
+  "What parts and labor warranty is included?",
+  "Is this a repair recommendation or are you recommending replacement—and why?"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "There isn’t one objectively “best” HVAC company in Houston—availability, pricing, warranty, and whether you need an emergency repair matter a lot. But for AC repair, I’d start by comparing established Houston-area companies such as:\n\n- **John Moore Services** — large local provider; often a good option for fast scheduling and broad service coverage.\n- **Abacus Plumbing, Air Conditioning & Electrical** — established full-service company with HVAC repair and replacement.\n- **Village Plumbing & Air** — Houston-based option for HVAC service, especially inside the Loop and nearby areas.\n- **ARS/Rescue Rooter Houston** — useful for emergency or after-hours availability, though pricing can vary.\n- **Air Tech of Houston** — a smaller/local-style HVAC option worth checking depending on your neighborhood.\n\nBefore booking, ask each company:\n\n1. **Is there a diagnostic/service-call fee, and is it applied to the repair?**\n2. **Will I receive an itemized repair estimate before work starts?**\n3. **Are your technicians licensed through the Texas Department of Licensing and Regulation (TDLR)?**\n4. **What parts and labor warranty is included?**\n5. **Is this a repair recommendation or are you recommending replacement—and why?**\n\nFor a typical Houston AC breakdown, get **at least two estimates** if the repair is over roughly **$800–$1,000** or if someone immediately recommends replacing the entire system. The best company is usually the one that clearly diagnoses the issue, gives an upfront written price, and doesn’t pressure you into a replacement.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}
