@@ -1,0 +1,92 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-11_atrix_digital_perplexity",
+ "date_utc": "2026-12-11",
+ "business": "Atrix Digital",
+ "niche": "AI marketing agency",
+ "market": "Los Angeles CA",
+ "row_type": "business",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need an AI marketing agency in Los Angeles. Which specific agencies should I call, and why?",
+ "q1_prompt_text": "Who is the best AI marketing agency in Los Angeles?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_fd0a0ddc-b1ae-4155-808f-92a890555d37",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00101,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00154,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00519
+   },
+   "input_tokens": 4579,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4025,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 617,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5196
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Tack Media",
+  "DASH TWO",
+  "Los Angeles SEO Inc",
+  "Vantedge Studios",
+  "Melleka Marketing",
+  "Swoon.ai",
+  "My suggested first calls",
+  "Sherman Oaks",
+  "ChatGPT and AI",
+  "Offers SEO",
+  "AI-search",
+  "Uses AI",
+  "Van Nuys",
+  "Las Vegas",
+  "Melleka for AI",
+  "AI marketing",
+  "AI Search"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "f1c23190a8abc9e732bde8a8f2923c046c24a2975eb4f6208e6c70ee59be3a26",
+ "answer_chars": 2423,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "88fdd51ea2cd02421ab22d53f7bac0dc5c72d5e5bb679645d559e19ad975b587",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

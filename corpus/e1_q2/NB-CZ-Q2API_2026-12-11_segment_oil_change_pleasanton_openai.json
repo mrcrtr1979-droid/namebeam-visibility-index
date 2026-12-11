@@ -1,0 +1,72 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-11_segment_oil_change_pleasanton_openai",
+ "date_utc": "2026-12-11",
+ "business": "SEGMENT: oil change, Pleasanton",
+ "niche": "oil change shops",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My car needs an oil change in Pleasanton. Which specific oil change shops should I call, and why?",
+ "q1_prompt_text": "Where is the best place to get an oil change in Pleasanton CA?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Eu1FYVZIHm9Nm5NpNyseDx57Nosau",
+  "usage": {
+   "prompt_tokens": 28,
+   "completion_tokens": 1246,
+   "total_tokens": 1274,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 385,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Pleasanton, California",
+  "Valvoline Instant Oil Change (Pleasanton)",
+  "SpeeDee Oil Change & Auto Service (Pleasanton)",
+  "Jiffy Lube (Pleasanton)",
+  "Especially worth choosing if",
+  "VW 508/509",
+  "BMW LL-01/LL-17",
+  "MB 229.5",
+  "Older car with possible issues",
+  "Valvoline Instant Oil Change",
+  "SpeeDee Oil Change",
+  "Auto Service",
+  "SpeeDee",
+  "Whether",
+  "Jiffy Lube",
+  "Your",
+  "Toyota",
+  "Honda",
+  "Subaru",
+  "Newer",
+  "OEM-quality",
+  "SpeeDee Oil Change & Auto Service",
+  "Dublin",
+  "European"
+ ],
+ "engine_stated_criteria": [
+  "Your vehicle’s local dealership service department"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "Assuming you mean **Pleasanton, California**, I’d call these first—each for a different reason:\n\n1. **Valvoline Instant Oil Change (Pleasanton)**\n   - **Best for:** Fast, no-appointment service.\n   - **Why call:** They typically specialize in oil changes, let you stay in the car, and can usually quote the total for conventional, synthetic-blend, or full-synthetic oil over the phone. Good choice if your car only needs routine maintenance and you value speed.\n   - **Ask:** “What is the out-the-door price for full synthetic for a [year/make/model], including filter, shop fees, and disposal?”\n\n2. **SpeeDee Oil Change & Auto Service (Pleasanton)**\n   - **Best for:** An oil change plus a more thorough basic vehicle check.\n   - **Why call:** SpeeDee locations generally do quick-lube work but also have broader repair capability than a pure drive-through shop. That can be useful if you have a warning light, fluid leak, brake concern, tire issue, or want someone to flag upcoming maintenance.\n   - **Ask:** Whether they use the correct oil specification for your vehicle—not just the right viscosity—and whether they reset the maintenance reminder.\n\n3. **Jiffy Lube (Pleasanton)**\n   - **Best for:** Convenient scheduling and coupons.\n   - **Why call:** Jiffy Lube often has online promotions and generally has broad availability. It is a reasonable option for a mainstream vehicle if the quoted all-in price is competitive.\n   - **Ask:** Whether the quoted price includes the required oil quantity. Some cars need more than five quarts, which can change the final bill.\n\n4. **Your vehicle’s local dealership service department** — e.g., the appropriate **Toyota, Honda, Subaru, BMW, Mercedes-Benz, Tesla-adjacent/EV service provider, etc.**\n   - **Best for:** Newer cars, cars under warranty, European/luxury vehicles, hybrids, or vehicles requiring a manufacturer-specific oil approval.\n   - **Why call:** The dealer is most likely to stock the exact factory-approved oil and filter and document the service in the manufacturer’s system. It may cost more, but it is often worth it for a newer or specialized car.\n   - **Especially worth choosing if:** Your owner’s manual specifies standards such as **dexos**, **VW 508/509**, **BMW LL-01/LL-17**, **MB 229.5**, or a specific Toyota/Honda/Subaru hybrid oil requirement.\n\n5. **A well-reviewed independent full-service mechanic in Pleasanton/Dublin/Livermore**\n   - **Best for:** Building a long-term relationship and getting an honest inspection rather than just a quick oil change.\n   - **Why call:** If your car is older or you expect other maintenance soon, an independent shop can be better value than repeatedly using quick-lube chains. Ask whether they perform oil changes as a standalone service and whether they provide digital inspection photos.\n\n### My practical order of calls\n- **Need it today / routine car:** Valvoline → SpeeDee → Jiffy Lube.  \n- **Newer, luxury, hybrid, turbo, or under warranty:** dealer first, then a reputable independent specialist.  \n- **Older car with possible issues:** SpeeDee or an independent mechanic rather than a drive-through-only location.\n\n### What to ask every shop\nGive them your **year, make, model, engine, and mileage**, then ask:\n\n1. “What is the **out-the-door total**, including oil, filter, labor, disposal, taxes, and extra quarts?”\n2. “What **oil brand, viscosity, and manufacturer specification** will you use?”\n3. “Do you use an OEM-quality filter?”\n4. “Will you reset the maintenance light and check for leaks?”\n5. “Do I need an appointment, and how long will it take?”\n\nAvoid authorizing flushes, additives, air filters, cabin filters, or other upsells unless they can show you the manufacturer’s maintenance interval or the part’s actual condition.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

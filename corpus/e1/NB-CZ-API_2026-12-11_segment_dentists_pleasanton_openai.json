@@ -1,0 +1,47 @@
+{
+ "check_id": "NB-CZ-API_2026-12-11_segment_dentists_pleasanton_openai",
+ "date_utc": "2026-12-11",
+ "business": "SEGMENT: dentists, Pleasanton",
+ "niche": "dentists",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best dentist in Pleasanton CA for a checkup and cleaning?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EtzqORz9HfrBSKa6Nr1AHeVwqyM3a",
+  "usage": {
+   "prompt_tokens": 22,
+   "completion_tokens": 425,
+   "total_tokens": 447,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 142,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "California Dental Board license lookup",
+  "ADA Find-a-Dentist",
+  "California Dental Board",
+  "X-rays"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "There isn’t one objectively “best” dentist for everyone, especially for a routine checkup and cleaning—fit depends on insurance, appointment availability, anxiety level, and whether you need periodontal care.\n\nFor Pleasanton, I’d choose a **general/family dentist** who has:\n\n- Current California dental license and no disciplinary issues\n- Strong recent patient feedback specifically mentioning cleanings, gentle hygienists, and transparent billing\n- In-network status with your insurance, if applicable\n- New-patient exam plus cleaning availability within a few weeks\n- Clear policy on whether the advertised cleaning includes periodontal scaling if needed\n\nGood places to verify candidates:\n- **California Dental Board license lookup:** https://www.dbc.ca.gov\n- **ADA Find-a-Dentist:** https://findadentist.ada.org\n- Your dental insurer’s provider directory\n- Recent Google/Yelp reviews—focus on the newest reviews, not only the overall star rating\n\nWhen you call, ask: “For a new patient with no current dental pain, what is the total estimated cost for exam, X-rays, and routine cleaning, and do you take my insurance?” That avoids surprises.\n\nIf you share your insurance plan, whether you prefer a gentle/anxiety-friendly office, and your preferred area of Pleasanton, I can help narrow down what to look for and compare specific offices.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

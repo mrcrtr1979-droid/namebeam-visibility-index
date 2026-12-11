@@ -1,0 +1,77 @@
+{
+ "check_id": "NB-CZ-API_2026-12-11_segment_roofing_dallas_perplexity",
+ "date_utc": "2026-12-11",
+ "business": "SEGMENT: roofing, Dallas",
+ "niche": "residential roofing",
+ "market": "Dallas TX",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best roofing company in Dallas for a roof replacement?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_0e0737f5-b6da-4cdb-abbc-011b5c5e0a23",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00226,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00054,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00544
+   },
+   "input_tokens": 9582,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 9035,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 218,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 9800
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Priority Roofing",
+  "Firehouse Roofing",
+  "Bert Roofing",
+  "Dallas-area",
+  "Recent Dallas-area"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "8295e04ae394f8c6c8f4c8ffd4b0374be4da1bee90b3bb9bc79d8ad10ab08c9d",
+ "answer_chars": 724,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "b9bfedd5cb3694f27565ff743ff59981537c787475ec49709217499b8827fadb",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

@@ -1,0 +1,64 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-11_segment_hvac_houston_openai",
+ "date_utc": "2026-12-11",
+ "business": "SEGMENT: HVAC, Houston",
+ "niche": "hvac repair and replacement",
+ "market": "Houston TX",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My AC needs repair in Houston. Which specific HVAC companies should I call, and why?",
+ "q1_prompt_text": "Who is the best HVAC company in Houston for AC repair?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Eu15AQQCh3v7rACmIGw8ajEmWIQOW",
+  "usage": {
+   "prompt_tokens": 24,
+   "completion_tokens": 900,
+   "total_tokens": 924,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 213,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "The Lee Thompson Co",
+  "Air Tech of Houston",
+  "John Moore Services",
+  "Abacus Plumbing, Air Conditioning & Electrical",
+  "Clear the Air Cooling & Heating",
+  "Village Plumbing & Air",
+  "HVAC-focused",
+  "Abacus Plumbing",
+  "Air Conditioning",
+  "Clear the Air Cooling",
+  "Village Plumbing",
+  "HVAC-related",
+  "Texas HVAC",
+  "AC repair",
+  "John Moore",
+  "Abacus",
+  "Texas Department of Licensing and Regulation (TDLR)",
+  "Houston-area HVAC"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For a typical Houston residential AC repair, I’d call **2–3 companies for diagnosis/pricing rather than approving the first replacement quote**. These are established Houston-area options worth contacting:\n\n1. **The Lee Thompson Co.**  \n   - Good first call for a conventional central AC repair or maintenance issue.  \n   - Long-standing local HVAC-focused company; generally a solid choice if you want a detailed diagnosis and options rather than a quick “replace it” recommendation.\n\n2. **Air Tech of Houston**  \n   - Good for repair, tune-ups, indoor-air-quality work, and larger system issues.  \n   - Worth calling if you want a company that handles both immediate repairs and longer-term system recommendations.\n\n3. **John Moore Services**  \n   - Useful if you need broad home-service support—HVAC plus electrical or plumbing issues that may be related to the AC problem.  \n   - Often a practical option for urgent scheduling, but confirm the diagnostic charge and repair pricing before dispatch.\n\n4. **Abacus Plumbing, Air Conditioning & Electrical**  \n   - Another broad-service provider with Houston coverage.  \n   - A sensible call if your AC issue may involve a thermostat, breaker, drain line, or electrical concern in addition to cooling.\n\n5. **Clear the Air Cooling & Heating**  \n   - A Houston-area HVAC-specialty option to include when comparing a repair quote or replacement recommendation.  \n   - Particularly worth contacting if your concern is humidity, uneven cooling, airflow, ductwork, or indoor air quality—not just a dead unit.\n\n6. **Village Plumbing & Air**  \n   - Good option in much of the Houston metro, especially if you value a company that can address condensate-drain, plumbing, and HVAC-related issues together.  \n   - Confirm that they service your ZIP code and ask about same-day availability.\n\n### What to ask when you call\nUse the same questions with each company so you can compare fairly:\n\n- “Do you service my ZIP code today, and what is the **diagnostic/service-call fee**?”\n- “Is the diagnostic fee applied toward the repair?”\n- “What are the **labor and parts warranties** on this repair?”\n- “Will you provide the diagnosis and options in writing before doing work?”\n- “If refrigerant is needed, will you identify and document the leak rather than only adding refrigerant?”\n- “If you recommend replacement, can you give a repair-only estimate first and explain why replacement is justified?”\n\n### Houston-specific advice\nHouston’s heat and humidity make these especially common: clogged condensate drains, failed capacitors/contactors, dirty coils, low airflow from filters or blower issues, thermostat problems, and refrigerant leaks. A reputable technician should check those systematically—not jump straight to “you need a new unit.”\n\nBefore booking, verify the company’s **Texas HVAC contractor license through the Texas Department of Licensing and Regulation (TDLR)** and check recent local reviews for your specific branch/technician, since service quality can vary by crew.\n\nIf the unit is running but not cooling, turn the thermostat a few degrees higher, check/replace the filter, make sure the outdoor unit has clear airflow, and check that the breaker has not tripped. If you smell burning, see damaged wiring, or the breaker repeatedly trips, turn the system off and request service rather than resetting it repeatedly.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

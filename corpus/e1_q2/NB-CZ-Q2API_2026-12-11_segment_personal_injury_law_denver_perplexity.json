@@ -1,0 +1,89 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-11_segment_personal_injury_law_denver_perplexity",
+ "date_utc": "2026-12-11",
+ "business": "SEGMENT: personal injury law, Denver",
+ "niche": "personal injury attorneys",
+ "market": "Denver CO",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a personal injury lawyer in Denver after a car accident. Which specific law firms should I call, and why?",
+ "q1_prompt_text": "Who is the best personal injury lawyer in Denver for a car accident case?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_5cc311fb-0573-4025-a53a-d0f2450f949e",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00118,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00126,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00508
+   },
+   "input_tokens": 5276,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4718,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 503,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5779
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Fuicelli & Lee",
+  "Fang Injury Lawyers",
+  "Jordan Law Accident & Injury Lawyers",
+  "Robinson & Henry, P.C",
+  "Denver Trial Lawyers",
+  "Frank Azar Car & Truck Accident Lawyers",
+  "Jordan Law Accident",
+  "Injury Lawyers",
+  "Greenwood Village",
+  "Frank Azar Car",
+  "Truck Accident Lawyers",
+  "Frank Azar",
+  "Jordan Law",
+  "Fang Injury"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "1cada538c382db0de1bc137c80ae7ff3b4836e2b5d304ab2d553816555d3b161",
+ "answer_chars": 1851,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "5583080fd6482234b6ff876904955b0eba97fffc5d69623f2842fd29dfa1fe97",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

@@ -1,0 +1,49 @@
+{
+ "check_id": "NB-CZ-API_2026-12-11_segment_tanning_salons_columbus_openai",
+ "date_utc": "2026-12-11",
+ "business": "SEGMENT: tanning salons, Columbus",
+ "niche": "tanning salons",
+ "market": "Columbus OH",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best tanning salon in Columbus OH?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EtzdxaSFUbZNl3AoQ9CwtMqtCp9Ma",
+  "usage": {
+   "prompt_tokens": 16,
+   "completion_tokens": 538,
+   "total_tokens": 554,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 325,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "The Tan Company",
+  "GLO Tanning",
+  "Palm Beach Tan",
+  "Sun Tan City",
+  "Short North",
+  "Palm Beach"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "A strong local pick is **The Tan Company**—it has multiple Columbus-area locations and is generally known for clean facilities, a range of UV beds, spray-tan options, and membership packages.\n\nThat said, the “best” choice depends on what you want:\n\n- **Best all-around/local-chain option:** **The Tan Company**\n- **Best for spray tanning and spa-style add-ons:** **GLO Tanning** or **Palm Beach Tan**\n- **Best budget/convenient chain option:** **Sun Tan City**\n- **Best choice for avoiding UV exposure:** a salon offering **custom airbrush or DHA spray tans** rather than tanning beds\n\nBefore buying a package, check the reviews for the *specific location*—cleanliness, bed maintenance, staff pressure around memberships, and spray-tan consistency can vary a lot by branch. If you tell me what part of Columbus you’re in—Downtown, Dublin, Short North, Polaris, Easton, etc.—I can narrow it down.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

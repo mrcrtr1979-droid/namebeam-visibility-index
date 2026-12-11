@@ -1,0 +1,221 @@
+{
+ "check_id": "NB-CZ-AGREE_2026-12-11_segment_oil_change_pleasanton",
+ "date_utc": "2026-12-11",
+ "business": "SEGMENT: oil change, Pleasanton",
+ "row_type": "agreement",
+ "prompt_text": "Where is the best place to get an oil change in Pleasanton CA?",
+ "engines_compared": [
+  "anthropic",
+  "gemini",
+  "openai",
+  "perplexity"
+ ],
+ "engines_usable": 4,
+ "pairs": [
+  {
+   "terser_names": [
+    "SpeeDee Oil Change",
+    "Auto Service",
+    "CARFAX",
+    "Mission Dr",
+    "Superior Auto Werks",
+    "Wyoming St"
+   ],
+   "verbose_names": [
+    "Quick Lubes",
+    "Jiffy Lube Multicare",
+    "Pleasanton Ave",
+    "Valvoline Instant Oil Change",
+    "Rosewood Dr",
+    "Stoneridge Mall",
+    "Pleasanton Automotive",
+    "Chabot Dr",
+    "AutoNation Service Center Pleasanton",
+    "Main Street Mechanic",
+    "OEM-specific",
+    "Crest Chevrolet",
+    "On Johnson Drive",
+    "Valvoline",
+    "Jiffy Lube"
+   ],
+   "extraction_suspect": true,
+   "suspect_note": "Zero shared entities while BOTH engines named several. That is more often an extraction defect than real disagreement. Do not publish this pair until the name lists above have been read.",
+   "engine_a": "perplexity",
+   "engine_b": "gemini",
+   "named_by_a": false,
+   "named_by_b": false,
+   "naming_disagreement": false,
+   "terser_engine": "perplexity",
+   "terser_entity_count": 6,
+   "verbose_entity_count": 15,
+   "containment_pct": 0.0,
+   "shared_count": 0,
+   "answer_chars_a": 537,
+   "answer_chars_b": 2537,
+   "zero_shared": true
+  },
+  {
+   "terser_names": [
+    "Valvoline Instant Oil Change",
+    "ASE-certified",
+    "Jiffy Lube"
+   ],
+   "verbose_names": [
+    "SpeeDee Oil Change",
+    "Auto Service",
+    "CARFAX",
+    "Mission Dr",
+    "Superior Auto Werks",
+    "Wyoming St"
+   ],
+   "extraction_suspect": true,
+   "suspect_note": "Zero shared entities while BOTH engines named several. That is more often an extraction defect than real disagreement. Do not publish this pair until the name lists above have been read.",
+   "engine_a": "perplexity",
+   "engine_b": "openai",
+   "named_by_a": false,
+   "named_by_b": false,
+   "naming_disagreement": false,
+   "terser_engine": "openai",
+   "terser_entity_count": 3,
+   "verbose_entity_count": 6,
+   "containment_pct": 0.0,
+   "shared_count": 0,
+   "answer_chars_a": 537,
+   "answer_chars_b": 1423,
+   "zero_shared": true
+  },
+  {
+   "terser_names": [
+    "Jiffy Lube",
+    "Google Search"
+   ],
+   "verbose_names": [
+    "SpeeDee Oil Change",
+    "Auto Service",
+    "CARFAX",
+    "Mission Dr",
+    "Superior Auto Werks",
+    "Wyoming St"
+   ],
+   "extraction_suspect": true,
+   "suspect_note": "Zero shared entities while BOTH engines named several. That is more often an extraction defect than real disagreement. Do not publish this pair until the name lists above have been read.",
+   "engine_a": "perplexity",
+   "engine_b": "anthropic",
+   "named_by_a": false,
+   "named_by_b": false,
+   "naming_disagreement": false,
+   "terser_engine": "anthropic",
+   "terser_entity_count": 2,
+   "verbose_entity_count": 6,
+   "containment_pct": 0.0,
+   "shared_count": 0,
+   "answer_chars_a": 537,
+   "answer_chars_b": 914,
+   "zero_shared": true
+  },
+  {
+   "terser_names": [
+    "Valvoline Instant Oil Change",
+    "ASE-certified",
+    "Jiffy Lube"
+   ],
+   "verbose_names": [
+    "Quick Lubes",
+    "Jiffy Lube Multicare",
+    "Pleasanton Ave",
+    "Valvoline Instant Oil Change",
+    "Rosewood Dr",
+    "Stoneridge Mall",
+    "Pleasanton Automotive",
+    "Chabot Dr",
+    "AutoNation Service Center Pleasanton",
+    "Main Street Mechanic",
+    "OEM-specific",
+    "Crest Chevrolet",
+    "On Johnson Drive",
+    "Valvoline",
+    "Jiffy Lube"
+   ],
+   "extraction_suspect": false,
+   "suspect_note": "",
+   "engine_a": "gemini",
+   "engine_b": "openai",
+   "named_by_a": false,
+   "named_by_b": false,
+   "naming_disagreement": false,
+   "terser_engine": "openai",
+   "terser_entity_count": 3,
+   "verbose_entity_count": 15,
+   "containment_pct": 66.7,
+   "shared_count": 2,
+   "answer_chars_a": 2537,
+   "answer_chars_b": 1423,
+   "zero_shared": false
+  },
+  {
+   "terser_names": [
+    "Jiffy Lube",
+    "Google Search"
+   ],
+   "verbose_names": [
+    "Quick Lubes",
+    "Jiffy Lube Multicare",
+    "Pleasanton Ave",
+    "Valvoline Instant Oil Change",
+    "Rosewood Dr",
+    "Stoneridge Mall",
+    "Pleasanton Automotive",
+    "Chabot Dr",
+    "AutoNation Service Center Pleasanton",
+    "Main Street Mechanic",
+    "OEM-specific",
+    "Crest Chevrolet",
+    "On Johnson Drive",
+    "Valvoline",
+    "Jiffy Lube"
+   ],
+   "extraction_suspect": false,
+   "suspect_note": "",
+   "engine_a": "gemini",
+   "engine_b": "anthropic",
+   "named_by_a": false,
+   "named_by_b": false,
+   "naming_disagreement": false,
+   "terser_engine": "anthropic",
+   "terser_entity_count": 2,
+   "verbose_entity_count": 15,
+   "containment_pct": 50.0,
+   "shared_count": 1,
+   "answer_chars_a": 2537,
+   "answer_chars_b": 914,
+   "zero_shared": false
+  },
+  {
+   "terser_names": [
+    "Jiffy Lube",
+    "Google Search"
+   ],
+   "verbose_names": [
+    "Valvoline Instant Oil Change",
+    "ASE-certified",
+    "Jiffy Lube"
+   ],
+   "extraction_suspect": false,
+   "suspect_note": "",
+   "engine_a": "openai",
+   "engine_b": "anthropic",
+   "named_by_a": false,
+   "named_by_b": false,
+   "naming_disagreement": false,
+   "terser_engine": "anthropic",
+   "terser_entity_count": 2,
+   "verbose_entity_count": 3,
+   "containment_pct": 50.0,
+   "shared_count": 1,
+   "answer_chars_a": 1423,
+   "answer_chars_b": 914,
+   "zero_shared": false
+  }
+ ],
+ "method_note": "Directional containment, NOT set overlap. Set overlap has a ceiling set by verbosity: if one engine names 27 companies and the other names 8, perfect agreement still caps Jaccard near 30 percent. Entities are extracted ORTHOGRAPHICALLY (capitalisation), not from bolding, because engines bold to their own taste. Matching is mechanical and reproducible; errors run toward under-counting agreement, so the true figure is more likely higher than reported than lower."
+}

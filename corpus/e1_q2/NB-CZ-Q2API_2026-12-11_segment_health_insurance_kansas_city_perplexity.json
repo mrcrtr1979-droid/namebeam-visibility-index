@@ -1,0 +1,96 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-11_segment_health_insurance_kansas_city_perplexity",
+ "date_utc": "2026-12-11",
+ "business": "SEGMENT: health insurance, Kansas City",
+ "niche": "health insurance brokers",
+ "market": "Kansas City MO",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need help choosing a health insurance plan in Kansas City. Which specific brokers should I call, and why?",
+ "q1_prompt_text": "Who is the best health insurance broker in Kansas City to help me pick a plan?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_e2868987-a8cc-4d4e-a29c-a37771202579",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00125,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.0016,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00549
+   },
+   "input_tokens": 5556,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 5000,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 638,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 6194
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "ACA individual/family coverage",
+  "Medicare",
+  "BBS Insurance",
+  "AIS Health Advisors",
+  "Other possibilities",
+  "KC Secured Health Solutions",
+  "NuLight Consulting",
+  "Apollo Health Insurance",
+  "HealthCare.gov’s Find Local Help",
+  "ACA Marketplace",
+  "Kansas and Missouri. A",
+  "Kansas and Missouri",
+  "Medicare. Their",
+  "Says",
+  "Missouri and Kansas",
+  "ACA-compliant",
+  "Your Kansas City ZIP",
+  "In Kansas",
+  "Marketplace Plans",
+  "ACA Marketplace plans",
+  "Kansas City ZIP"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "72afc883c2f54aef22d3768265980c32ee4b4193915e9704ab881ac3e9b5acb5",
+ "answer_chars": 2682,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "7f47b79e228a7dfcdbad489a447a74714997b7653732044686d5aa7671ba6b27",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

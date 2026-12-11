@@ -1,0 +1,90 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-11_segment_dentists_kansas_city_perplexity",
+ "date_utc": "2026-12-11",
+ "business": "SEGMENT: dentists, Kansas City",
+ "niche": "dentists",
+ "market": "Kansas City MO",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a dental implant in Kansas City. Which specific dental practices should I call, and why?",
+ "q1_prompt_text": "Who is the best dentist in Kansas City Missouri for a dental implant?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_e8fc7b8c-6759-417f-b9ed-a97e206e80a3",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00132,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00145,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00541
+   },
+   "input_tokens": 5843,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 5289,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 578,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 6421
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Periodontal Specialists",
+  "KC Dental Implants & Oral Surgery",
+  "Gordon Dental Implants & Cosmetics",
+  "Midwest Oral and Maxillofacial Surgery",
+  "KC Dental Implants",
+  "Oral Surgery",
+  "Gordon Dental Implants",
+  "Leawood",
+  "Dr. Philip Gordon",
+  "Parallel Pkwy",
+  "Maxillofacial Surgery",
+  "Oral and Maxillofacial Surgery",
+  "Oral and Maxillofacial Surgeons",
+  "Dental Implants",
+  "Midwest Oral"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "0bf83ac5931a53386be88a2a2b757213f66cc1a92556ab2fe4181b36183761ee",
+ "answer_chars": 2171,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "1ab6f876f907a5ed22a32c1f208de569c5800e2c2f1927b529175ec1de663eec",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

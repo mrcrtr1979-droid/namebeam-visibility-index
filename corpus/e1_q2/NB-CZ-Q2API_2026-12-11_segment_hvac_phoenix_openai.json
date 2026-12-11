@@ -1,0 +1,79 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-11_segment_hvac_phoenix_openai",
+ "date_utc": "2026-12-11",
+ "business": "SEGMENT: HVAC, Phoenix",
+ "niche": "hvac repair and replacement",
+ "market": "Phoenix AZ",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My air conditioning needs fixing in Phoenix. Which specific HVAC companies should I call, and why?",
+ "q1_prompt_text": "Who is the best HVAC company in Phoenix to fix my air conditioning?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Eu15cuymyB5XRTxHJUEGiFRM9rqgU",
+  "usage": {
+   "prompt_tokens": 25,
+   "completion_tokens": 963,
+   "total_tokens": 988,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 255,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Hobaica Services",
+  "George Brazil Air Conditioning & Heating",
+  "Parker & Sons",
+  "Howard Air",
+  "AC completely dead / Phoenix heat emergency",
+  "Hobaica, Howard Air, and one larger provider",
+  "Arizona Registrar of Contractors (ROC)",
+  "Long-established Phoenix",
+  "Offers AC",
+  "George Brazil Air Conditioning",
+  "Large Phoenix-area",
+  "Parker",
+  "Sons",
+  "Well-established Valley",
+  "Phoenix-based HVAC",
+  "Night Air Conditioning",
+  "Offers HVAC",
+  "George Brazil",
+  "Hobaica",
+  "Sons. Don",
+  "Registrar of Contractors",
+  "In Phoenix",
+  "Air Conditioning",
+  "AC repair",
+  "Arizona Registrar of Contractors",
+  "Day & Night",
+  "Day & Night Air",
+  "Night Air",
+  "Valley",
+  "Day & Night Air Conditioning",
+  "Phoenix-area"
+ ],
+ "engine_stated_criteria": [
+  "You were told you need a new unit"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For Phoenix-area residential AC repair, I’d call **three companies for diagnosis/quotes**, especially if the repair is expensive. These are established local options worth trying:\n\n1. **Hobaica Services** — Good first call for a conventional residential split-system repair or replacement.  \n   - Long-established Phoenix company with a strong local reputation.  \n   - Offers AC, heating, plumbing, and electrical, so it can help if the problem turns out to be electrical, drainage, or thermostat-related rather than the condenser itself.  \n   - Ask for a written diagnosis separating “must repair now” from “recommended maintenance.”\n\n2. **George Brazil Air Conditioning & Heating** — Best choice if you need fast or after-hours help.  \n   - Large Phoenix-area operation and commonly used for emergency HVAC calls.  \n   - Useful when the system is completely down during a heat event and scheduling speed matters.  \n   - Because larger emergency-service companies can have higher pricing, use their diagnosis as one comparison point before authorizing a major repair, if your situation allows.\n\n3. **Parker & Sons** — Good for same-day service and for homes where the issue may involve more than HVAC.  \n   - Well-established Valley company with broad home-service capability.  \n   - Convenient if you need repair quickly or have a possible thermostat/electrical/condensate-line issue.  \n   - Ask whether the diagnostic fee is credited toward the repair and request the part number and warranty terms.\n\n4. **Howard Air** — A solid option for a second opinion, especially for older systems or replacement decisions.  \n   - Phoenix-based HVAC specialist with long local experience.  \n   - Worth including if another company recommends a compressor, coil, or full-system replacement; those are the situations where a second diagnosis can save substantial money.\n\n5. **Day & Night Air Conditioning, Heating & Plumbing** — Good additional local option, particularly for service availability.  \n   - Offers HVAC and plumbing support, helpful if water leakage or a clogged condensate drain is involved.  \n   - Ask for an itemized repair quote and whether they can verify refrigerant leaks rather than simply “adding refrigerant.”\n\n### Who I’d call first\n- **AC completely dead / Phoenix heat emergency:** George Brazil or Parker & Sons, then Hobaica for comparison if the repair is significant.  \n- **System runs but blows warm air, freezes up, or trips breakers:** Hobaica, Howard Air, and one of George Brazil/Parker & Sons.  \n- **You were told you need a new unit:** Get quotes from **Hobaica, Howard Air, and one larger provider** such as Parker & Sons. Don’t replace solely on one technician’s recommendation unless there is clear, documented catastrophic failure.\n\n### Before you authorize work\nAsk each company:\n\n- “What is the exact failed component and what tests confirmed it?”\n- “Is this a repair, a temporary fix, or evidence the system should be replaced?”\n- “What is the total price—including diagnostic fee, labor, refrigerant, permits, and tax?”\n- “What are the parts and labor warranties?”\n- “Can you send the estimate in writing?”\n\nAlso verify the company’s current **Arizona Registrar of Contractors (ROC)** license and check very recent reviews—not just the overall star rating. In Phoenix, beware of a recommendation to add refrigerant without finding the leak; refrigerant loss generally indicates a leak that should be located and discussed.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

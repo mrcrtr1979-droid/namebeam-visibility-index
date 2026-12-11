@@ -1,0 +1,64 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-11_segment_short_term_rental_branson_openai",
+ "date_utc": "2026-12-11",
+ "business": "SEGMENT: short-term rental, Branson",
+ "niche": "short-term rental / Airbnb",
+ "market": "Branson MO",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I want a vacation rental for a trip to Branson. Which specific rental companies should I call, and why?",
+ "q1_prompt_text": "Where should I stay in Branson Missouri, an Airbnb or a hotel, and which specific places are best?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Eu1Xkh0kzTzqLQZVajOAABQJjXQL1",
+  "usage": {
+   "prompt_tokens": 29,
+   "completion_tokens": 1050,
+   "total_tokens": 1079,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 443,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Rent Branson / Branson Vacation Rentals",
+  "Sunset Nightly Rentals",
+  "Thousand Hills Vacations",
+  "Branson Lakes Lodging",
+  "Branson Regal",
+  "Rent Branson",
+  "For a condo with pools/golf/resort amenities",
+  "Vrbo. They",
+  "Branson Vacation Rentals",
+  "First-time Branson",
+  "Branson Strip",
+  "Branson. Especially",
+  "Table Rock",
+  "The Strip",
+  "Thousand Hills",
+  "Near the Strip",
+  "Central Branson",
+  "Silver Dollar City area"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For Branson, I’d call a mix of local property managers rather than relying only on Airbnb/Vrbo. They can often confirm the exact unit, disclose all fees, and help match you to the right part of town.\n\n| Company to call | Best for | Why call them |\n|---|---|---|\n| **Rent Branson / Branson Vacation Rentals** | First-time Branson visitors, families, cabins and condos | A broad local inventory around Branson, Table Rock Lake, and the Silver Dollar City area. Good first call if you are not yet sure whether you want to be near the Strip, the lake, or the theme parks. |\n| **Sunset Nightly Rentals** | Biggest selection and varied budgets | Known for a large range of condos, cabins, and lake properties in the Branson area. Worth calling if you need specific features—pet-friendly, indoor pool, boat slip, elevator access, or a larger home. |\n| **Thousand Hills Vacations** | Staying close to the Branson Strip, golf, shows, and restaurants | A strong option for resort-style condo stays near central Branson. Especially practical if your trip is more about shows, shopping, golf, and attractions than being directly on the lake. |\n| **Branson Lakes Lodging** | Table Rock Lake, larger groups, reunions | Focus on lake-area homes and larger vacation rentals. Call them if you want lake views, a dock/boat access, multiple families under one roof, or a quieter location outside the main entertainment corridor. |\n| **Branson Regal** | Nicer condos and resort amenities | A useful option for travelers looking for a more upscale condo/resort experience, particularly around golf and lake communities. Ask about the exact building, view, pool access, and distance to your planned activities. |\n\n### How I’d prioritize the calls\n- **For a couple or small family wanting shows and restaurants:**  \n  **Thousand Hills Vacations** and **Rent Branson** first.\n- **For Silver Dollar City plus a cabin atmosphere:**  \n  **Rent Branson** and **Sunset Nightly Rentals**.\n- **For a lake trip, fishing, boating, or a quieter setting:**  \n  **Branson Lakes Lodging** and **Sunset Nightly Rentals**.\n- **For a large family reunion or several couples:**  \n  **Branson Lakes Lodging**, then **Sunset Nightly Rentals**.\n- **For a condo with pools/golf/resort amenities:**  \n  **Thousand Hills Vacations** and **Branson Regal**.\n\nWhen you call, give every company the same details—dates, guest count, budget, pets, and must-haves—then compare the *all-in* price. Specifically ask about cleaning fees, resort fees, parking, cancellation terms, seasonal pool availability, the actual property location, and whether the photos are of the exact unit you would book.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}
