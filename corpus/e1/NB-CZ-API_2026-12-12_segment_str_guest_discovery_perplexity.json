@@ -1,0 +1,83 @@
+{
+ "check_id": "NB-CZ-API_2026-12-12_segment_str_guest_discovery_perplexity",
+ "date_utc": "2026-12-12",
+ "business": "SEGMENT: STR guest discovery",
+ "niche": "short-term rental",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "I am planning a trip. Should I book on Airbnb, Vrbo, or Booking.com, and how do I find a good host?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_e5bd01f6-77b1-4a83-8073-bc6d1af54f7f",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00153,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00134,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00551
+   },
+   "input_tokens": 6674,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 6112,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 535,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 7209
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Airbnb",
+  "Vrbo",
+  "Booking.com",
+  "Check the listing carefully",
+  "Message the host before booking",
+  "Compare the full cost and cancellation deadline",
+  "Keep communication and payment on the platform",
+  "Save the listing and booking details",
+  "Quick rule of thumb",
+  "Keep",
+  "Quick rule"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "41581be45993d9dda4dc87c93db46f777deb49dc6e4c8d3b29d215476d72481a",
+ "answer_chars": 2108,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "3e61b4a125e0c75a64fac24150c4f46e8b5e9f5a51a009cc2a4ee7f1ca526360",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

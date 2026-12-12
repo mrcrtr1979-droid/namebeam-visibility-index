@@ -1,0 +1,93 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-12_segment_dentists_denver_perplexity",
+ "date_utc": "2026-12-12",
+ "business": "SEGMENT: dentists, Denver",
+ "niche": "dentists",
+ "market": "Denver CO",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a dental implant in Denver. Which specific dental practices should I call, and why?",
+ "q1_prompt_text": "Who is the best dentist in Denver for a dental implant?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_243370df-2384-4ecf-ae5e-17441de97d6c",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.0011,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00184,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00558
+   },
+   "input_tokens": 4958,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4405,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 737,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5695
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Brian Gurinsky, DDS, MS — 303-296-8527",
+  "Poulos, Somers & Marshall — 303-832-4867",
+  "Denver Metro OMS — 303-321-0333",
+  "Gregory G. Farthing, DDS, MSD — 303-753-1717",
+  "Meridian Periodontics & Dental Implants — 303-741-3300",
+  "In Denver",
+  "Brian Gurinsky",
+  "Practice",
+  "Cherry Creek Oral Surgery",
+  "Dental Implants",
+  "Denver Metro OMS",
+  "Cherry Creek Dr. South",
+  "Gregory G. Farthing",
+  "Meridian Periodontics",
+  "Greenwood Village",
+  "Cherry Creek",
+  "Denver Metro",
+  "Poulos, Somers & Marshall"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "ef44ab79c283ee10ed8cdd4b0de60a7e474c4951db03edfee47603faecbf85e8",
+ "answer_chars": 2732,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "492552664fcccd30555e770542310898cee761976abf39d08b21613c0b453619",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

@@ -1,0 +1,88 @@
+{
+ "check_id": "NB-CZ-API_2026-12-12_segment_orthodontists_charlotte_perplexity",
+ "date_utc": "2026-12-12",
+ "business": "SEGMENT: orthodontists, Charlotte",
+ "niche": "orthodontists",
+ "market": "Charlotte NC",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best orthodontist in Charlotte for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_97c741d4-9e04-434a-90cf-1f1b15c92f79",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00119,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00082,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00465
+   },
+   "input_tokens": 5296,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4749,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 329,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5625
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Webb & Goldsmith Orthodontics",
+  "Bond Orthodontics",
+  "Clearsmile Orthodontics",
+  "Mockaitis Orthodontics",
+  "Quimby & Collins Orthodontics",
+  "Goldsmith Orthodontics",
+  "Invisalign",
+  "Diamond Plus Invisalign",
+  "Diamond Plus",
+  "Collins Orthodontics",
+  "South Charlotte",
+  "American Board of Orthodontics",
+  "Diamond",
+  "Diamond Plus Invisalign Provider",
+  "American Board of Orthodontics certification",
+  "Dr. Bond"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "906dcae6d1a19f16b511afeecb8a3f5d2668250ca110611134eeea975424c470",
+ "answer_chars": 1259,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "082f8dfa9dfb2a87ef5e0162edfdb07bbeb03f807ace33801e9f7bc35ad3b8ef",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

@@ -1,0 +1,81 @@
+{
+ "check_id": "NB-CZ-API_2026-12-12_segment_dentists_miami_perplexity",
+ "date_utc": "2026-12-12",
+ "business": "SEGMENT: dentists, Miami",
+ "niche": "dentists",
+ "market": "Miami FL",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best dentist in Miami for a dental implant?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_2cda0a81-7ae4-4ad4-95de-4c8c3193fbdf",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00167,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00094,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00525
+   },
+   "input_tokens": 7214,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 6668,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 376,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 7590
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Dr. Rodrigo Romano",
+  "Dr. Isaac Garazi",
+  "RomanoPerio",
+  "South Miami",
+  "Profile",
+  "Garazi Periodontics and Dental Implants",
+  "Dental Implants",
+  "Periodontics and Dental Implants",
+  "Garazi Periodontics"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "6bc7389a3a6609bd5f4b7807517f1d296255ccedb47ae375ed6a8bf3e9b3e4ca",
+ "answer_chars": 1330,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "205eb2bc5666df472a3fd8e92820997fca0e3ce9fe638549b05bdb221cf9ffc5",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

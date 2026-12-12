@@ -1,0 +1,97 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-12_segment_dentists_columbus_perplexity",
+ "date_utc": "2026-12-12",
+ "business": "SEGMENT: dentists, Columbus",
+ "niche": "dentists",
+ "market": "Columbus OH",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a dental implant in Columbus. Which specific dental practices should I call, and why?",
+ "q1_prompt_text": "Who is the best dentist in Columbus Ohio for a dental implant?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_d7f1ecee-b491-4948-91bd-1366cc1b3a51",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00115,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00175,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00554
+   },
+   "input_tokens": 5134,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4581,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 702,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5836
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Columbus, Ohio",
+  "Central Ohio Periodontics",
+  "Stoner Periodontic & Implant Specialists",
+  "Affordable Dentures & Implants – East Columbus",
+  "Columbus Oral and Maxillofacial Surgery",
+  "Columbus Dentures and Implants",
+  "Powell",
+  "Ohio State Dental Center",
+  "Oral and Maxillofacial Surgery",
+  "Stoner Periodontic",
+  "Implant Specialists",
+  "Upper Arlington. Consider",
+  "Affordable Dentures",
+  "East Columbus",
+  "Dr. Hatim Leghuel",
+  "Dr. Douglas Porr",
+  "Ohio State",
+  "Upper Arlington",
+  "Dublin",
+  "Columbus Oral"
+ ],
+ "engine_stated_criteria": [
+  "When you call, ask"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "89e6846c8cda6a039ee4d454f005f92b70be1be77abdd0197305f4b5f48fa5ee",
+ "answer_chars": 2710,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "0a930fa5d162a585a5185fa6f66ba56e44b200723ab8e9345c3683f5715ab993",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}
