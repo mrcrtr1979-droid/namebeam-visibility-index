@@ -132,19 +132,17 @@ test("receipts_index rejects limit 501 and a non-integer start before any API ca
   assert.equal(log.length, 0);
 });
 
-test("paid-route tool receipts_pricing returns the x402 payment terms and never touches a paid route", async () => {
+test("receipts_pricing returns the paused object, makes no API call, and matches the stdio server", async () => {
   const log: string[] = [];
   const { json } = await rpc(stub(FREE, log), { jsonrpc: "2.0", id: 10, method: "tools/call", params: { name: "receipts_pricing", arguments: {} } });
-  assert.deepEqual(log, ["/.well-known/x402", "/v1/manifest"]);
+  assert.deepEqual(log, []);
   const data = JSON.parse(textOf(json.result));
-  assert.equal(data.currency, "USDC");
-  const by = Object.fromEntries(data.routes.map((r: { route: string }) => [r.route, r]));
-  assert.equal(by["/v1/row/{row_id}"].price_usdc, "0.27");
-  assert.equal(by["/v1/row/{row_id}"].amount_atomic, "270000");
-  assert.equal(by["/v1/day/{YYYY-MM-DD}"].price_usdc, "1.81");
-  assert.equal(by["/v1/corpus"].price_usdc, "540");
-  assert.ok(data.note.includes("never pays"));
-  // The shape matches what the stdio server returns for the same fixtures.
+  assert.deepEqual(data, {
+    status: "paid routes paused",
+    message: "The paid routes of the Receipts Index are paused and no price is on offer. The free routes /v1/index and /v1/sample keep working.",
+    charged: false
+  });
+  assert.doesNotMatch(textOf(json.result), /USDC|price_usdc|pay_to/);
   const stdio = createServer({
     fetchImpl: async (url: string) => {
       const p = new URL(url).pathname;
