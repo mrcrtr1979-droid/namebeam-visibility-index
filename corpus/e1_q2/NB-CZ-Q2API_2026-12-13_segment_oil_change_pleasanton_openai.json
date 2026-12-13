@@ -1,0 +1,68 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-13_segment_oil_change_pleasanton_openai",
+ "date_utc": "2026-12-13",
+ "business": "SEGMENT: oil change, Pleasanton",
+ "niche": "oil change shops",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My car needs an oil change in Pleasanton. Which specific oil change shops should I call, and why?",
+ "q1_prompt_text": "Where is the best place to get an oil change in Pleasanton CA?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EujyciNLwwcM60P7rktfd2MFNghlP",
+  "usage": {
+   "prompt_tokens": 28,
+   "completion_tokens": 1378,
+   "total_tokens": 1406,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 512,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Valvoline Instant Oil Change in/near Pleasanton",
+  "Jiffy Lube in Pleasanton",
+  "ILSAC GF-6",
+  "ACEA",
+  "Midas in Pleasanton",
+  "Big O Tires in Pleasanton",
+  "Valvoline",
+  "Jiffy Lube",
+  "Midas",
+  "Oil change plus tire-related needs",
+  "Big O Tires",
+  "Porsche",
+  "Mercedes",
+  "Audi",
+  "EV-adjacent",
+  "European",
+  "Valvoline Instant Oil Change",
+  "Dublin",
+  "Big O"
+ ],
+ "engine_stated_criteria": [
+  "Normal commuter car and you need it today",
+  "Older vehicle or you want someone to look for problems"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "Assuming you mean Pleasanton, California, I’d call these in this order, depending on your car and priorities:\n\n1. **Your brand’s dealer service department — e.g., Porsche/BMW/Mercedes/Audi/Toyota/Honda dealer in Pleasanton–Dublin**\n   - **Best for:** Newer cars, cars under warranty, hybrids/EV-adjacent maintenance, and European vehicles with strict oil requirements.\n   - **Why call:** They are most likely to use the exact manufacturer-approved oil specification and correct filter, document the service in the OEM system, and handle service-light resets correctly. This matters especially for VW/Audi, BMW, Mercedes, Porsche, Subaru turbo, diesel, and newer GM/Ford vehicles.\n   - Ask whether they have an **oil-change coupon**; dealer pricing is sometimes closer to quick-lube pricing than expected.\n\n2. **Valvoline Instant Oil Change in/near Pleasanton**\n   - **Best for:** A fast, no-appointment synthetic-oil change on a mainstream Japanese, Korean, or domestic vehicle.\n   - **Why call:** Usually a convenient drive-through option; they typically let you stay in the vehicle and can quote the full price before starting. Good choice if time matters.\n   - Confirm they have your exact oil spec—not merely “full synthetic”—and ask whether the quoted price includes the filter, shop fees, disposal, and maintenance-light reset.\n\n3. **Jiffy Lube in Pleasanton**\n   - **Best for:** Convenience, online coupons, and straightforward routine oil changes.\n   - **Why call:** They often have promotions and multiple oil/filter tiers, so they can be cost-competitive if your car takes a common oil grade such as 0W-20, 5W-20, or 5W-30.\n   - Be specific about the required certification: for example, **dexos**, **ILSAC GF-6**, **ACEA**, or a VW/BMW/Mercedes approval.\n\n4. **Midas in Pleasanton**\n   - **Best for:** An oil change plus a more complete inspection—tires, brakes, battery, fluids, leaks, etc.\n   - **Why call:** A good middle ground if you want a conventional repair shop rather than a quick-lube-only location. This can be worthwhile if you have an older car, are planning a trip, or have noticed any noises, warning lights, or fluid leaks.\n   - Ask whether they use the specified oil brand/approval and whether the inspection is complimentary.\n\n5. **Big O Tires in Pleasanton**\n   - **Best for:** Combining an oil change with tire rotation, tire repair, alignment concerns, or brake inspection.\n   - **Why call:** If your tires are due for rotation or you have uneven wear, doing both in one visit can be more efficient than a quick-lube stop.\n   - Confirm whether tire rotation is included or separately priced.\n\n### My practical recommendation\n- **New, leased, luxury, European, turbocharged, hybrid, or still under warranty:** call the **dealer first**.\n- **Normal commuter car and you need it today:** call **Valvoline** and **Jiffy Lube**, compare out-the-door quotes and wait times.\n- **Older vehicle or you want someone to look for problems:** call **Midas**.\n- **Oil change plus tire-related needs:** call **Big O Tires**.\n\n### What to say when you call\nHave your **year, make, model, engine size, mileage, and plate/VIN** ready. Ask:\n\n> “What is the total out-the-door price for an oil and filter change for my [year/model/engine]? Does that include full synthetic oil, the correct manufacturer specification, filter, labor, disposal fees, and resetting the maintenance reminder? How long is the wait, and do I need an appointment?”\n\nAvoid choosing solely on an advertised low price; those offers often apply to conventional oil or only a limited number of quarts. If you tell me your car’s year, make, model, engine, mileage, and whether you prioritize lowest cost or fastest service, I can narrow this to the best two shops to call first.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

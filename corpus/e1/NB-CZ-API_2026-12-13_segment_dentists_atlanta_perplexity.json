@@ -1,0 +1,85 @@
+{
+ "check_id": "NB-CZ-API_2026-12-13_segment_dentists_atlanta_perplexity",
+ "date_utc": "2026-12-13",
+ "business": "SEGMENT: dentists, Atlanta",
+ "niche": "dentists",
+ "market": "Atlanta GA",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best dentist in Atlanta for a dental implant?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_be7087f8-57f4-43bc-9a54-1450cda356dc",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00112,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00081,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00457
+   },
+   "input_tokens": 5028,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4482,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 323,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5351
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Dr. Brock Pumphrey",
+  "Dr. Rosemary Davis",
+  "Atlanta Center for Advanced Periodontics",
+  "Sandy Springs",
+  "Dr. Brandon Frodge",
+  "Southern Roots Periodontics",
+  "Implant Dentistry",
+  "Dr. Damion Rockwell",
+  "Rockwell Oral and Facial Surgery",
+  "Facial Surgery",
+  "Advanced Periodontics",
+  "A board-certified oral and maxillofacial surgeon",
+  "Southern Roots Periodontics & Implant Dentistry"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "352a82c86585c08ef2a56a501e55245fefac734d45086dfd321867582781162a",
+ "answer_chars": 1255,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "9a03420edefcaad1660dd745f7515f0b6a5a4b2d6f1ec701471b39a16863263f",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

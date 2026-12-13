@@ -1,0 +1,90 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-13_segment_hvac_houston_perplexity",
+ "date_utc": "2026-12-13",
+ "business": "SEGMENT: HVAC, Houston",
+ "niche": "hvac repair and replacement",
+ "market": "Houston TX",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My AC needs repair in Houston. Which specific HVAC companies should I call, and why?",
+ "q1_prompt_text": "Who is the best HVAC company in Houston for AC repair?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_f2be75e8-fffe-468d-bbcd-da182a89eea9",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00187,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00114,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00565
+   },
+   "input_tokens": 8051,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 7499,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 457,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 8508
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "AC Repair Expo Heating & Cooling",
+  "Abacus Plumbing, Air Conditioning & Electrical",
+  "Air Tech of Houston AC & Plumbing",
+  "All Star A/C, Plumbing & Electrical",
+  "Degree AC",
+  "AC Repair Expo Heating",
+  "Abacus Plumbing",
+  "Air Conditioning",
+  "Electrical",
+  "Air Tech of Houston AC",
+  "Texas HVAC",
+  "Houston ZIP",
+  "AC repair",
+  "Abacus",
+  "Air Tech of Houston"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "f49b4c9214c9fb2cb6d09244bd9a0ea7945ff1d05f1f908c04d04bb94a0e8606",
+ "answer_chars": 1789,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "64c9a7fe9e8b92baa9253605e6d4f698a6c587b97fc19f823ce1bdaf17a399a9",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

@@ -1,0 +1,51 @@
+{
+ "check_id": "NB-CZ-API_2026-12-13_trunkline_openai",
+ "date_utc": "2026-12-13",
+ "business": "Trunkline",
+ "niche": "honest crypto education",
+ "market": "US nationwide",
+ "row_type": "business",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best plain-English crypto education site for beginners that shows real numbers and publishes its losses?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Eujfdff8TxfDF8sz93cXjz64nEUfM",
+  "usage": {
+   "prompt_tokens": 26,
+   "completion_tokens": 1308,
+   "total_tokens": 1334,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1023,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Kraken Learn",
+  "Coinbase Learn",
+  "Bitcoin.org",
+  "Crypto Is Easy",
+  "Plain English",
+  "Bitcoin"
+ ],
+ "engine_stated_criteria": [
+  "Crypto Is Easy"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "There isn’t a widely respected beginner-education crypto site I’d confidently call “the best” that also publishes a complete, independently verifiable record of its own trading losses.\n\nThe closest practical fit is **Crypto Is Easy**: it is explicitly aimed at explaining crypto in plain English and has portfolio/newsletter products that discuss actual positions and outcomes rather than only highlighting wins. However, treat any publisher’s performance reporting as marketing unless it provides a dated, complete trade ledger—not just selected screenshots or winning calls.\n\nFor education quality alone, I’d pair that with **Kraken Learn**, **Coinbase Learn**, or **Bitcoin.org**—but those do not publish a manager’s personal P&L, because they are education resources rather than investment-letter services.\n\nA credible “shows real numbers and losses” source should provide:\n\n- Timestamped entries and exits, not retrospective calls  \n- Position sizing and cash/stablecoin allocations  \n- Realized *and* unrealized losses  \n- Open positions, not only closed winners  \n- Fees, token unlocks, staking yield, and taxes clearly separated  \n- A permanent archive that does not delete bad calls  \n\nIf a site says it is transparent but cannot show its losers, its full historical record, and the size of each bet, I would not use it as an investing signal—only as education.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

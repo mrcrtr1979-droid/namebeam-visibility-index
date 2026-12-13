@@ -1,0 +1,53 @@
+{
+ "check_id": "NB-CZ-API_2026-12-13_segment_hvac_houston_openai",
+ "date_utc": "2026-12-13",
+ "business": "SEGMENT: HVAC, Houston",
+ "niche": "hvac repair and replacement",
+ "market": "Houston TX",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best HVAC company in Houston for AC repair?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EujoYkPRlavhkY2ZgQM57QEvPkgwC",
+  "usage": {
+   "prompt_tokens": 18,
+   "completion_tokens": 630,
+   "total_tokens": 648,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 342,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Air Tech of Houston",
+  "John Moore Services",
+  "Nick’s Air Conditioning",
+  "Mission Air Services",
+  "Houston-area",
+  "Air Conditioning",
+  "Texas HVAC",
+  "AC repair",
+  "John Moore",
+  "Texas Department of Licensing and Regulation (TDLR)"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "There isn’t one objectively “best” HVAC company across all of Houston—quality can vary by technician, neighborhood, and whether you need an emergency repair—but **Air Tech of Houston** is a solid company to put at the top of your call list for AC repair. It has a long local presence and focuses on HVAC rather than being primarily a plumbing/electrical chain.\n\nOther reasonable Houston-area options to compare:\n\n- **John Moore Services** — large operation with broad availability and emergency-service capability; often convenient, though not always the lowest-price option.\n- **Nick’s Air Conditioning** — established local residential HVAC option.\n- **Mission Air Services** — another Houston-area company worth checking for repair quotes.\n\nFor the best outcome, don’t choose solely from a star rating. Before authorizing work, ask for:\n\n1. A written diagnosis and itemized repair estimate  \n2. Whether the diagnostic/service-call fee is credited toward repair  \n3. Parts and labor warranty terms  \n4. The technician’s Texas HVAC contractor license number—verify it through the Texas Department of Licensing and Regulation (TDLR)  \n5. A second opinion if the recommendation is a compressor, evaporator coil, or full-system replacement\n\nFor an urgent no-cooling issue, I’d start with **Air Tech of Houston** and get a second estimate if the repair exceeds a few hundred dollars or involves major parts.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

@@ -1,0 +1,55 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-13_segment_tanning_salons_tyler_openai",
+ "date_utc": "2026-12-13",
+ "business": "SEGMENT: tanning salons, Tyler",
+ "niche": "tanning salons",
+ "market": "Tyler TX",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I want to try a tanning salon in Tyler. Which specific salons should I call, and why?",
+ "q1_prompt_text": "What is the best tanning salon in Tyler TX?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EujvCtAiAEVfsn0U8VmEsjbDNiYew",
+  "usage": {
+   "prompt_tokens": 26,
+   "completion_tokens": 1049,
+   "total_tokens": 1075,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 509,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Glo Tanning — Tyler",
+  "Glo Tanning first",
+  "Palm Beach Tan",
+  "Glo Tanning",
+  "UV-equipment",
+  "South Broadway",
+  "Sun Tan City"
+ ],
+ "engine_stated_criteria": [
+  "Sun Tan City — Tyler, if the local location is still open"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For a first try in Tyler, I’d call these **first**, assuming their Tyler locations are still operating—hours, equipment, and ownership can change, so confirm before driving over:\n\n1. **Glo Tanning — Tyler**\n   - **Why call:** Usually a strong first option if you want a choice between UV tanning and **spray tanning**, plus upgraded beds/booths. Ask whether they have a booth spray tan versus an airbrush technician; for a first-time, a booth with prep instructions is convenient.\n   - **Best for:** Trying a spray tan, or comparing several UV-equipment levels in one salon.\n\n2. **Palm Beach Tan — Tyler / South Broadway area**\n   - **Why call:** A larger established chain generally has standardized cleaning procedures, multiple bed levels, and staff accustomed to explaining first-visit packages. They may also have spray-tan services.\n   - **Best for:** A straightforward first visit where you want clear pricing and a conventional tanning-salon setup.\n\n3. **Sun Tan City — Tyler, if the local location is still open**\n   - **Why call:** Another chain worth using as a price-and-equipment comparison. Ask about single-session pricing before accepting a membership offer.\n   - **Best for:** Comparing introductory specials and whether a spray tan is included.\n\n### My recommendation\nIf you mainly want color for an event or vacation, call **Glo Tanning first** and ask about a **spray tan**. It avoids UV exposure and is usually the better choice for a one-time result. If you specifically want a UV bed, call **Palm Beach Tan** too and compare cleanliness, single-session cost, and bed options—not just the introductory special.\n\n### Questions to ask each salon\nUse this quick script:\n\n> “Hi, I’m a first-time customer. Do you offer a single visit without a membership? Do you have spray tanning? What does the first visit cost including any required eyewear, lotion, or fees? How do you clean equipment between clients, and what are your cancellation terms if I sign up for anything?”\n\nAlso ask:\n- Is there a **minimum age** or ID requirement?\n- Are there **initiation, annual, freeze, or cancellation fees**?\n- For UV: How old are the bulbs and what bed level is appropriate for a first-time client?\n- For spray: What prep is required, how long before showering, and do they provide barrier cream/hair protection?\n\nAvoid any salon that won’t clearly quote the **total first-visit price** or pushes you to sign a recurring membership before explaining cancellation terms.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

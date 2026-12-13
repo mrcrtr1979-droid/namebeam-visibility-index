@@ -1,0 +1,55 @@
+{
+ "check_id": "NB-CZ-API_2026-12-13_segment_str_host_tooling_openai",
+ "date_utc": "2026-12-13",
+ "business": "SEGMENT: STR host tooling",
+ "niche": "short-term rental software",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best tool for an Airbnb host to set nightly pricing and analyze a market before buying?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EujTxb1Lf1dyQ6SGEy0WPJp5NmS4G",
+  "usage": {
+   "prompt_tokens": 26,
+   "completion_tokens": 553,
+   "total_tokens": 579,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 157,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "PriceLabs",
+  "AirDNA",
+  "AirDNA MarketMinder / Rentalizer",
+  "After listing goes live",
+  "For a more professional underwriting check",
+  "Rabbu",
+  "Mashvisor",
+  "After",
+  "AirDNA MarketMinder",
+  "Rentalizer",
+  "MarketMinder",
+  "After listing"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For most Airbnb hosts, the best setup is:\n\n- **PriceLabs** for setting and automating nightly prices\n- **AirDNA** for evaluating a market or specific property before buying\n\nIf you want to choose only one, I’d generally choose **AirDNA** for a purchase decision, because buying the wrong property or entering an oversupplied market is a much bigger financial risk than imperfect nightly pricing. After purchase, add PriceLabs.\n\n### Why AirDNA for pre-purchase analysis\nUse **AirDNA MarketMinder / Rentalizer** to assess:\n\n- Historical occupancy, ADR, and RevPAR\n- Seasonality and low-season downside\n- Supply growth and new listing competition\n- Comparable properties by bedroom count, amenities, and location\n- Estimated annual revenue for a potential property\n- Regulation and market-performance trends\n\nIt is especially useful for underwriting: compare its revenue estimate with conservative assumptions—typically do not base a purchase on the optimistic scenario.\n\n### Why PriceLabs for nightly pricing\nPriceLabs is widely used by hosts and property managers for dynamic pricing. It adjusts rates based on:\n\n- Local demand and booking pace\n- Day of week and seasonality\n- Holidays and events\n- Lead time\n- Occupancy gaps\n- Competitor pricing\n- Your own minimum prices, maximum prices, and rule sets\n\nIt integrates with most PMSs and Airbnb directly or through a channel manager.\n\n### Practical recommendation\n1. **Before buying:** AirDNA, plus local comparable-listing research on Airbnb/VRBO and a conservative spreadsheet.\n2. **After listing goes live:** PriceLabs.\n3. **For a more professional underwriting check:** compare AirDNA’s estimate with data from **Rabbu** or **Mashvisor**, and use the lower/conservative estimate in your financial model.\n\nIn short: **AirDNA helps you decide whether to buy; PriceLabs helps you maximize revenue after you own it.**",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

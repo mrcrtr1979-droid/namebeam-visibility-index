@@ -1,0 +1,102 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-13_segment_dentists_miami_perplexity",
+ "date_utc": "2026-12-13",
+ "business": "SEGMENT: dentists, Miami",
+ "niche": "dentists",
+ "market": "Miami FL",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a dental implant in Miami. Which specific dental practices should I call, and why?",
+ "q1_prompt_text": "Who is the best dentist in Miami for a dental implant?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_c47c0e66-ae19-4dd6-83a0-cbecab6d80af",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00109,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00186,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00559
+   },
+   "input_tokens": 4902,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4349,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 745,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5647
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "South Florida Periodontics & Dental Implants",
+  "Garazi Periodontics & Dental Implants",
+  "Muller, DMD",
+  "Practice",
+  "University of Miami Health System",
+  "Maxillofacial Surgery and Dentistry",
+  "South Florida Periodontics",
+  "Dental Implants",
+  "Dr. Bradley Ross",
+  "Garazi Periodontics",
+  "W Dixie Hwy",
+  "North Miami Beach",
+  "Dr. Enrique Muller",
+  "Love Your Jaws",
+  "Dimitrov Oral Surgery",
+  "Implant Dentistry",
+  "Dr. Kroum Dimitrov",
+  "South Miami",
+  "South Florida",
+  "University of Miami",
+  "Miami Beach",
+  "Oral Surgery",
+  "North Miami",
+  "University of Miami Health"
+ ],
+ "engine_stated_criteria": [
+  "Love Your Jaws / Sclar & Dimitrov Oral Surgery & Implant Dentistry",
+  "When you call, ask"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "4459be59c6ec4b73d2e7a36ac5f793dfefd5f2fa6a383d3c78e00bdf388dbc78",
+ "answer_chars": 2890,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "c33592f3a91278a190cd3df4d06769c5fc3da4ce1ec83f1d3ccc23a82fb28ac8",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

@@ -1,0 +1,79 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-13_segment_hvac_phoenix_openai",
+ "date_utc": "2026-12-13",
+ "business": "SEGMENT: HVAC, Phoenix",
+ "niche": "hvac repair and replacement",
+ "market": "Phoenix AZ",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My air conditioning needs fixing in Phoenix. Which specific HVAC companies should I call, and why?",
+ "q1_prompt_text": "Who is the best HVAC company in Phoenix to fix my air conditioning?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EujpBZQzfDqRrjm6uBVBMKYQ7NVed",
+  "usage": {
+   "prompt_tokens": 25,
+   "completion_tokens": 1123,
+   "total_tokens": 1148,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 326,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Hobaica Services",
+  "Howard Air",
+  "George Brazil Air Conditioning & Heating",
+  "Parker & Sons",
+  "Chas Roberts",
+  "Goettl Air Conditioning & Plumbing",
+  "George Brazil, Parker & Sons, and Hobaica",
+  "Hobaica, Howard Air, and Chas Roberts",
+  "Arizona Registrar of Contractors (ROC)",
+  "Phoenix-area HVAC",
+  "Arizona HVAC",
+  "George Brazil Air Conditioning",
+  "Large Valley",
+  "Parker",
+  "Sons",
+  "Large Phoenix",
+  "Goettl Air Conditioning",
+  "Broad Phoenix-area",
+  "George Brazil",
+  "Hobaica",
+  "My AC",
+  "Arizona ROC-licensed HVAC",
+  "Typical Phoenix",
+  "Registrar of Contractors",
+  "In Phoenix",
+  "Air Conditioning",
+  "AC repair",
+  "Arizona Registrar of Contractors",
+  "Valley",
+  "Arizona ROC",
+  "Phoenix-area"
+ ],
+ "engine_stated_criteria": [
+  "not cooling well / has weak airflow / makes noise"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For a Phoenix AC repair, I’d call **three companies for diagnosis/quotes**, especially if anyone says you need a full replacement. These are established Phoenix-area HVAC providers with broad service coverage:\n\n1. **Hobaica Services**\n   - **Why call:** Long-standing local Phoenix company with a strong reputation for residential HVAC service and maintenance. Good first choice if you want a repair-focused evaluation from a locally rooted provider.\n   - **Best for:** Standard repairs, tune-ups, maintenance plans, and second opinions.\n\n2. **Howard Air**\n   - **Why call:** Another established Arizona HVAC specialist with experience in Phoenix’s extreme-heat conditions and common heat-pump/split-system issues.\n   - **Best for:** Diagnostics, efficiency problems, airflow issues, ductwork concerns, and equipment replacement comparisons if necessary.\n\n3. **George Brazil Air Conditioning & Heating**\n   - **Why call:** Large Valley service operation that is often useful when you need fast scheduling or after-hours/emergency service.\n   - **Best for:** Urgent no-cooling calls, weekend service, and getting a prompt diagnosis.\n\n4. **Parker & Sons**\n   - **Why call:** Large Phoenix home-services company with substantial HVAC capacity and generally easy scheduling.\n   - **Best for:** Same-day availability, repair work, and situations where you may also need electrical or plumbing service.\n\n5. **Chas Roberts**\n   - **Why call:** A very established Arizona HVAC name, particularly useful if the issue turns into a larger repair, system replacement, or warranty/maintenance question.\n   - **Best for:** Older systems, replacement estimates, and comparing brands/financing—but still get a second opinion before replacing equipment.\n\n6. **Goettl Air Conditioning & Plumbing**\n   - **Why call:** Broad Phoenix-area coverage and emergency-service capacity.\n   - **Best for:** Fast availability and a comparison quote. Ask explicitly for a **repair-first diagnosis** before discussing replacement options.\n\n### My practical recommendation\n- If your AC is **completely out in Phoenix heat**, call **George Brazil, Parker & Sons, and Hobaica** first and take whichever can arrive soonest.\n- If it’s running but **not cooling well / has weak airflow / makes noise**, call **Hobaica, Howard Air, and Chas Roberts** for estimates.\n- If the first technician recommends a new system costing several thousand dollars, get a **second diagnosis from another company** before authorizing replacement.\n\n### Questions to ask when you call\nUse this script:\n\n> “My AC is [not cooling / blowing warm air / leaking / making noise]. What is your diagnostic fee, is it applied toward repair, do you have same-day availability, and will you provide a written repair estimate before doing work? Please send an Arizona ROC-licensed HVAC technician.”\n\nAlso ask:\n- Is the diagnostic fee waived or credited if you approve the repair?\n- Is there an after-hours surcharge?\n- What warranty applies to parts and labor?\n- Will they provide photos or meter readings for major recommendations?\n- If refrigerant is low, will they locate the leak rather than only recharge it?\n\n### Typical Phoenix repair-price reality check\nPrices vary, but these rough ranges can help spot an unreasonable quote:\n- Diagnostic/service call: **about $75–$175**\n- Capacitor or contactor: **roughly $200–$600**\n- Condensate drain/float switch issue: **roughly $150–$500**\n- Blower or condenser fan motor: **roughly $500–$1,500+**\n- Refrigerant leak diagnosis/repair: highly variable; often **hundreds to several thousand dollars** depending on location and refrigerant type.\n\nBefore booking, verify the company’s current **Arizona Registrar of Contractors (ROC)** license and read the most recent reviews for the specific Phoenix branch—not just the brand overall.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}
