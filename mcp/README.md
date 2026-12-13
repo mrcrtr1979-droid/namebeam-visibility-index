@@ -16,7 +16,7 @@ This server reads the free routes and reports the paid-route status. It never pa
 |---|---|---|---|
 | `receipts_index` | `GET /v1/index` | free | Row ids and UTC dates (no row content), row count, first and last date, the dates that have rows. Optional `start` (integer, 1 or more) and `limit` (integer, 1 to 500) page through row ids. |
 | `receipts_sample` | `GET /v1/sample` | free | One real record row labeled as a sample, its row id, the row as fields and as CSV. No parameters. |
-| `receipts_pricing` | `GET /.well-known/x402`, `GET /v1/manifest` | free | The paid-route status as the API reports it. Read 2026-12-13: paid routes paused, no price on offer. |
+| `receipts_pricing` | none while paused | free | The paid-route status: paid routes paused, no price on offer, charged false. No parameters. |
 
 ## Paid routes
 
