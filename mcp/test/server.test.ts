@@ -8,6 +8,7 @@ import { fileURLToPath } from "node:url";
 import { Client } from "@modelcontextprotocol/sdk/client/index.js";
 import { InMemoryTransport } from "@modelcontextprotocol/sdk/inMemory.js";
 import { createServer } from "../src/server.js";
+import { INSTRUCTIONS } from "../src/remote.js";
 import type { FetchLike } from "../src/api.js";
 
 // Compiled location: dist/test/server.test.js, so the package root is two levels up.
@@ -84,62 +85,32 @@ test("receipts_sample returns the recorded sample row", async () => {
   assert.match(data.csv, /^date_utc,check_id,/);
 });
 
-test("receipts_pricing joins the discovery url list with manifest prices", async () => {
+const PAUSED = {
+  status: "paid routes paused",
+  message: "The paid routes of the Receipts Index are paused and no price is on offer. The free routes /v1/index and /v1/sample keep working.",
+  charged: false
+};
+
+test("receipts_pricing returns the paused object and makes no API call", async () => {
   const log: string[] = [];
   const c = await connect(
     mockFetch({ "/.well-known/x402": { body: fx("well-known-x402.json") }, "/v1/manifest": { body: fx("manifest.json") } }, log)
   );
   const res = await c.callTool({ name: "receipts_pricing", arguments: {} });
-  assert.deepEqual(log, ["/.well-known/x402", "/v1/manifest"]);
-  const data = JSON.parse(textOf(res));
-  const by = Object.fromEntries(data.routes.map((r: { route: string }) => [r.route, r]));
-  assert.equal(by["/v1/row/{row_id}"].price_usdc, "0.27");
-  assert.equal(by["/v1/row/{row_id}"].amount_atomic, "270000");
-  assert.equal(by["/v1/day/{YYYY-MM-DD}"].price_usdc, "1.81");
-  assert.equal(by["/v1/corpus"].price_usdc, "540");
-  assert.equal(by["/v1/feed/founding-partner"].price_usdc, "200");
-  assert.equal(by["/v1/feed/founding-partner"].note, "per month");
-  assert.equal(by["/v1/row/{row_id}"].url, "https://api.receiptsindex.com/v1/row/{row_id}");
-  assert.equal(data.currency, "USDC");
+  assert.deepEqual(log, []);
+  assert.deepEqual(JSON.parse(textOf(res)), PAUSED);
 });
 
-test("receipts_pricing reads pay_to, network and asset from the manifest payment block", async () => {
-  const mf = JSON.parse(fx("manifest.json"));
-  mf.payment = { scheme: "exact", network: "eip155:8453", asset: "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913", pay_to: "0x608260991Af56eFa1380E0e7bA7F3Ae239f5421a", facilitator: "https://facilitator.payai.network" };
-  const c = await connect(
-    mockFetch({ "/.well-known/x402": { body: fx("well-known-x402.json") }, "/v1/manifest": { body: JSON.stringify(mf) } })
-  );
-  const data = JSON.parse(textOf(await c.callTool({ name: "receipts_pricing", arguments: {} })));
-  assert.equal(data.pay_to, "0x608260991Af56eFa1380E0e7bA7F3Ae239f5421a");
-  assert.equal(data.network, "eip155:8453");
-  assert.equal(data.asset, "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913");
-  assert.equal(data.facilitator, "https://facilitator.payai.network");
+test("receipts_pricing output carries no price and no payment terms", async () => {
+  const c = await connect(mockFetch({}));
+  const text = textOf(await c.callTool({ name: "receipts_pricing", arguments: {} }));
+  assert.doesNotMatch(text, /USDC|price_usdc|pay_to|amount_atomic/);
 });
 
-test("receipts_pricing leaves pay_to null when neither source carries it", async () => {
-  const c = await connect(
-    mockFetch({ "/.well-known/x402": { body: fx("well-known-x402.json") }, "/v1/manifest": { body: fx("manifest.json") } })
-  );
-  const data = JSON.parse(textOf(await c.callTool({ name: "receipts_pricing", arguments: {} })));
-  assert.equal(data.pay_to, null);
-});
-
-test("receipts_pricing reads the older discovery format that carries prices inline", async () => {
-  const c = await connect(mockFetch({ "/.well-known/x402": { body: fx("well-known-x402-1019.json") } }));
-  const res = await c.callTool({ name: "receipts_pricing", arguments: {} });
-  const data = JSON.parse(textOf(res));
-  assert.equal(data.routes.length, 4);
-  assert.equal(data.network, "eip155:8453");
-  assert.equal(data.routes.find((r: { route: string }) => r.route === "/v1/corpus").amount_atomic, "540000000");
-});
-
-test("receipts_pricing makes only GET calls to the two free paths and never touches a paid route", async () => {
-  const log: string[] = [];
-  const c = await connect(
-    mockFetch({ "/.well-known/x402": { body: fx("well-known-x402.json") }, "/v1/manifest": { body: fx("manifest.json") } }, log)
-  );
-  await c.callTool({ name: "receipts_pricing", arguments: {} });
-  for (const p of log) assert.ok(p === "/.well-known/x402" || p === "/v1/manifest", "unexpected path " + p);
+test("the stdio server sends the live initialize instructions", async () => {
+  const c = await connect(mockFetch({}));
+  assert.equal(c.getInstructions(), INSTRUCTIONS);
+  assert.match(c.getInstructions() ?? "", /paid routes are paused/);
 });
 
 test("an HTTP error becomes an error result with the status", async () => {

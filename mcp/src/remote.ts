@@ -18,8 +18,11 @@ export const DEFAULT_PROTOCOL_VERSION = "2025-03-26"; // assumed when the MCP-Pr
 export const SUPPORTED_PROTOCOL_VERSIONS = [LATEST_PROTOCOL_VERSION, "2025-06-18", "2025-03-26", "2024-11-05"];
 export const MAX_BODY_BYTES = 65536;
 
+// Same switch as the live Worker. While true, receipts_pricing reports the pause and calls no API route.
+export const PAID_ROUTES_PAUSED = true;
+
 export const INSTRUCTIONS =
-  "Read-only access to the Receipts Index API. receipts_index and receipts_sample are free; receipts_pricing lists the paid x402 routes and prices. This server never pays and never signs anything; paid rows are bought with an x402 client against the listed route.";
+  "Receipts Index is a public record of AI answer checks for businesses, niches and markets. This server provides free, read-only access. Use receipts_index for the total row count and counts by UTC date. The date list can omit rows, and the index reports how many it omits. Use receipts_sample to see one fixed example with the business, engine, prompt and recorded findings. The sample is fixed, and this server cannot look up a business. No tool returns the full text of an engine answer. receipts_pricing reports that the paid routes are paused and no price is on offer. The record takes no payment and no payment changes it. This server never pays and never signs anything.";
 
 type Json = null | boolean | number | string | Json[] | { [k: string]: Json };
 type Obj = Record<string, unknown>;
@@ -44,12 +47,12 @@ export const TOOLS: ToolDef[] = [
     name: "receipts_index",
     title: "Receipts Index: free row index",
     description:
-      "Calls GET /v1/index on the Receipts API. Free. Returns row ids and UTC dates (no row content), the row count, the first and last dates, and the list of dates that have rows. Use start and limit to page through row ids. Row content is sold per call through x402 and is not returned here.",
+      "Use when the user asks how many rows the record holds, which UTC dates it lists or how many rows are listed for a date. Returns row_count, days with date_utc and rows for each listed date, first_date_utc and last_date_utc for that list, and rows_outside_days for rows excluded from that list. Each page entry has row_id and date_utc. Row ids are 1-based and follow record order. Use page.next_start while another page is available. The full days list accompanies each successful page, so use limit 1 for coverage. This tool provides no business names, engines, prompts or answers. It offers no search or date filter. It is free to call. Example: receipts_index with limit 1.",
     inputSchema: {
       type: "object",
       properties: {
-        start: { description: "First row id of the page. Default 1.", type: "integer", minimum: 1, maximum: 9007199254740991 },
-        limit: { description: "Rows per page, 1 to 500. The API default applies when omitted.", type: "integer", minimum: 1, maximum: 500 }
+        start: { description: "First row ID to request. Default 1. Use page.next_start from the previous result when another page is available.", type: "integer", minimum: 1, maximum: 9007199254740991 },
+        limit: { description: "Rows per page, 1 to 500. Default 100. Use 1 when only the coverage summary and the days list are needed.", type: "integer", minimum: 1, maximum: 500 }
       },
       $schema: DRAFT07
     },
@@ -60,21 +63,23 @@ export const TOOLS: ToolDef[] = [
     name: "receipts_sample",
     title: "Receipts Index: free sample row",
     description:
-      "Calls GET /v1/sample on the Receipts API. Free. Returns one real record row labeled as a sample, with its row id, the paid route and price for that row, and the row as fields and as CSV. It takes no parameters and is not a purchase.",
+      "Use when the user wants to see what a Receipts Index row looks like. Takes no parameters. Returns a sample marker, a label, row_id 602 and a row dated 2026-09-01 in the live response read on 2026-12-11. The row contains date_utc, check_id, business, niche, market, engine, prompt_variant, run, business_mentioned, competitors_named, sources_cited, run_channel and flags. The csv field contains a header line and one data line. The tool uses a fixed row ID and accepts no business lookup. It is free to call. Example: receipts_sample with no arguments.",
     inputSchema: { type: "object", properties: {}, $schema: DRAFT07 },
     annotations: { title: "Receipts Index: free sample row", ...ANNOTATIONS },
     execution: EXECUTION
   },
   {
     name: "receipts_pricing",
-    title: "Receipts Index: paid endpoints and prices",
+    title: "Receipts Index: paid routes status",
     description:
-      "Reads GET /.well-known/x402 (and /v1/manifest for the price text) on the Receipts API and returns the paid endpoints with their prices in USDC. Free to call. It never pays and never signs anything. Paying is done by an x402 client against the listed route.",
+      "Use when the user asks about pricing or whether paid access is available. Takes no parameters. Returns status, message and charged. The status is paid routes paused, no price is on offer and charged is false. This tool is free to call, never pays and never signs anything. Call receipts_index and receipts_sample directly for free access. Example: receipts_pricing with no arguments.",
     inputSchema: { type: "object", properties: {}, $schema: DRAFT07 },
-    annotations: { title: "Receipts Index: paid endpoints and prices", ...ANNOTATIONS },
+    annotations: { title: "Receipts Index: paid routes status", ...ANNOTATIONS },
     execution: EXECUTION
   }
 ];
+
+export const PAUSED_PRICING = { status: "paid routes paused", message: "The paid routes of the Receipts Index are paused and no price is on offer. The free routes /v1/index and /v1/sample keep working.", charged: false };
 
 type ToolResult = { content: { type: "text"; text: string }[]; isError?: boolean };
 
@@ -120,6 +125,7 @@ async function callTool(client: Client, name: string, rawArgs: unknown): Promise
     }
     if (name === "receipts_sample") return ok(await client.getJson("/v1/sample"));
     if (name === "receipts_pricing") {
+      if (PAID_ROUTES_PAUSED) return ok(PAUSED_PRICING);
       const wellKnown = await client.getJson("/.well-known/x402");
       let manifest: unknown = {};
       try {
