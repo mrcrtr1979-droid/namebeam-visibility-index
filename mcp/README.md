@@ -10,6 +10,8 @@ The Receipts Index public record is free and the same for everyone. Payment cann
 
 This server reads the free routes and reports the paid-route status. It never pays and never signs anything.
 
+Directory listings: [Glama](https://glama.ai/mcp/servers/mrcrtr1979-droid/namebeam-visibility-index), [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=receipts-index), [mcp.so](https://mcp.so/servers/namebeam-visibility-index).
+
 ## Tools
 
 | Tool | Calls | Cost | Returns |
