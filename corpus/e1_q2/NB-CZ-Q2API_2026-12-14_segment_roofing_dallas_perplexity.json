@@ -1,0 +1,83 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-14_segment_roofing_dallas_perplexity",
+ "date_utc": "2026-12-14",
+ "business": "SEGMENT: roofing, Dallas",
+ "niche": "residential roofing",
+ "market": "Dallas TX",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need my roof replaced in Dallas. Which specific roofing companies should I call, and why?",
+ "q1_prompt_text": "Who is the best roofing company in Dallas for a roof replacement?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_9b2b6dda-901e-4970-82d5-79b85076ddd2",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00154,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00108,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00526
+   },
+   "input_tokens": 6700,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 6147,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 433,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 7133
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Arrington Roofing",
+  "Results Roofing",
+  "New View Roofing",
+  "Dallas-area",
+  "Fort Worth",
+  "Texas RCAT",
+  "CertainTeed",
+  "CertainTeed ShingleMaster"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "baffa921c63431b7f09b8b52713e2820369e71df2a99e0a6f3ef058e1a87ce1f",
+ "answer_chars": 1717,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "5116ff0b53188078af7f9286debe18e14dcba68385ea369f50468ea6eb67ab7d",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

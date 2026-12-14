@@ -1,0 +1,61 @@
+{
+ "check_id": "NB-CZ-API_2026-12-14_segment_hvac_houston_openai",
+ "date_utc": "2026-12-14",
+ "business": "SEGMENT: HVAC, Houston",
+ "niche": "hvac repair and replacement",
+ "market": "Houston TX",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best HVAC company in Houston for AC repair?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Ev77VGXkWOd18R0X6z6IwyvOlEXCm",
+  "usage": {
+   "prompt_tokens": 18,
+   "completion_tokens": 502,
+   "total_tokens": 520,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 138,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Air Tech of Houston",
+  "The Lee Thompson Co",
+  "Clear the Air Cooling & Heating",
+  "Village Plumbing & Air",
+  "John Moore Services",
+  "Abacus Plumbing, Air Conditioning & Electrical",
+  "Clear the Air Cooling",
+  "Village Plumbing",
+  "Abacus Plumbing",
+  "Air Conditioning",
+  "AC repair",
+  "John Moore",
+  "Abacus"
+ ],
+ "engine_stated_criteria": [
+  "Is there a diagnostic/service-call fee, and is it credited toward repair?",
+  "Will you provide the repair price in writing before work begins?",
+  "Are your technicians licensed through Texas/TDLR, and is the company insured?",
+  "Do you offer same-day or emergency service?"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "There isn’t one objectively “best” HVAC company for every Houston homeowner, but for AC repair, **Air Tech of Houston** is often a strong first company to call because it is a long-established local specialist with a reputation for residential HVAC service rather than being primarily a plumbing/electrical company.\n\nOther well-known Houston-area options worth comparing include:\n\n- **The Lee Thompson Co.** — established local HVAC company; good option for service plans and replacement work.\n- **Clear the Air Cooling & Heating** — commonly considered for residential AC diagnostics and repairs.\n- **Village Plumbing & Air** — broad service coverage and convenient if you also need plumbing work.\n- **John Moore Services** — large company with broad availability, though it can be worth getting a second quote on bigger repairs.\n- **Abacus Plumbing, Air Conditioning & Electrical** — another larger, full-service option.\n\nBefore booking, ask these questions—especially in Houston’s high-demand summer season:\n\n1. **Is there a diagnostic/service-call fee, and is it credited toward repair?**\n2. **Will you provide the repair price in writing before work begins?**\n3. **Are your technicians licensed through Texas/TDLR, and is the company insured?**\n4. **Do you offer same-day or emergency service?**\n5. **Will you diagnose the cause, not just recommend replacing parts or the entire system?**\n6. **What warranty applies to parts and labor?**\n\nFor an expensive recommendation—such as compressor replacement, evaporator coil replacement, or full system replacement—get **at least two written estimates**. A good HVAC company should explain the diagnosis, show relevant readings or photos when practical, and give you repair-versus-replacement options rather than pressuring you immediately.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

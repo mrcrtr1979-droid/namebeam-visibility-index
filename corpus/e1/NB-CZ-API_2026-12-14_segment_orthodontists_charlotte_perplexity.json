@@ -1,0 +1,86 @@
+{
+ "check_id": "NB-CZ-API_2026-12-14_segment_orthodontists_charlotte_perplexity",
+ "date_utc": "2026-12-14",
+ "business": "SEGMENT: orthodontists, Charlotte",
+ "niche": "orthodontists",
+ "market": "Charlotte NC",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best orthodontist in Charlotte for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_e2dd6cf4-5474-44a3-9a62-3c46b2e37844",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00123,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.0008,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00467
+   },
+   "input_tokens": 5468,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4921,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 321,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5789
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Dr. Christopher Harris at Harris Orthodontics",
+  "Webb & Goldsmith Orthodontics",
+  "Dr. Reed Mockaitis, Mockaitis Orthodontics",
+  "Bond Orthodontics",
+  "Invisalign. Based",
+  "Dr. Christopher Harris",
+  "Harris Orthodontics",
+  "American Association of Orthodontists",
+  "Invisalign",
+  "Goldsmith Orthodontics",
+  "Dr. Reed Mockaitis",
+  "Mockaitis Orthodontics",
+  "Invisalign. You",
+  "Dr. Victor Bond"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "4a2ea6f636039c290dc33af57ea430a62cc49877176dd3258e3d4159cbb90b3d",
+ "answer_chars": 1151,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "e74a18df90ec85c812f4443cd4a23ea7e139b8e63a7c02b47ef80f2ca2f74d2b",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}
