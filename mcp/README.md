@@ -53,6 +53,33 @@ curl -sS https://api.receiptsindex.com/mcp -H 'content-type: application/json' -
 
 The handler is `src/remote.ts` (no SDK dependency, Fetch API only). `npm run build` plus `node scripts/build-worker-module.mjs` writes `dist/worker/mcp-remote.worker.js`, the single-file form that is pasted into the Worker. `test/remote.test.ts` checks that its tool list matches the stdio server's field by field.
 
+## Try it: match a sample to its index entry
+
+Run these two hosted MCP calls in a shell with `curl` and `jq`. The first reads the index entry for row 602. The second reads the fixed sample. Compare their row IDs and dates.
+
+```sh
+receipts_call() {
+  curl -fsS https://api.receiptsindex.com/mcp \
+    -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' \
+    --data "$1" |
+    jq -ec '.result | if .isError then error(.content[0].text) else .content[0].text | fromjson end'
+}
+
+receipts_call '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"receipts_index","arguments":{"start":602,"limit":1}}}' | jq -ec '.rows[0] | {row_id,date_utc}'
+receipts_call '{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"receipts_sample","arguments":{}}}' | jq -ec '{sample,row_id,row:(.row | {date_utc,business,niche,market,engine,business_mentioned})}'
+```
+
+Selected output, in call order. MCP returns JSON inside `result.content[0].text`. The commands above decode it and print only the fields used here.
+
+```jsonl
+{"row_id":602,"date_utc":"2026-09-01"}
+{"sample":true,"row_id":602,"row":{"date_utc":"2026-09-01","business":"Namebeam","niche":"AI visibility","market":"US","engine":"grok","business_mentioned":"false"}}
+```
+
+**What if you need residential roofing in Dallas?** Neither tool accepts an industry or location filter. The index lists row IDs and dates, and the sample stays fixed. Report "Market coverage unknown" in your application. A different sample does not establish that Dallas has zero records.
+
+Developers, email terry@namebeam.ai with your industry, location and intended use. Use the subject "Receipts Index integration".
+
 ## Install
 
 Requires Node.js 20.20 or newer (or 22.22 or newer).
