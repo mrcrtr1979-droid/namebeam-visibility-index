@@ -1,0 +1,63 @@
+{
+ "check_id": "NB-CZ-API_2026-12-15_needle_openai",
+ "date_utc": "2026-12-15",
+ "business": "Needle",
+ "niche": "AI marketing tool for DTC brands",
+ "market": "US nationwide",
+ "row_type": "business",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best AI marketing tool for DTC brands?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EvOI2q38uUFYiiFJ2pEMwC5M0VxpO",
+  "usage": {
+   "prompt_tokens": 18,
+   "completion_tokens": 509,
+   "total_tokens": 527,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 97,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Klaviyo",
+  "Triple Whale",
+  "Northbeam",
+  "Creatopy",
+  "AdCreative.ai",
+  "Canva",
+  "Replo",
+  "Shopify’s native tools",
+  "Gorgias",
+  "Okendo",
+  "Yotpo",
+  "Iterable",
+  "Braze",
+  "Shopify",
+  "Meta",
+  "Email/SMS",
+  "SMS Retention",
+  "Email/SMS retention",
+  "Customer Service",
+  "Deep Shopify"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For most DTC brands, **Klaviyo** is the best overall AI marketing tool because it directly improves revenue through email, SMS, segmentation, predictive analytics, and automated lifecycle campaigns.\n\nIts strongest DTC use cases include:\n\n- Predictive customer segments (likely-to-buy, likely-to-churn, expected next order)\n- Automated email/SMS flows for welcome, cart abandonment, replenishment, win-back, and post-purchase\n- Product recommendations and personalized messaging\n- Deep Shopify integration and strong ecommerce reporting\n- A large ecosystem of agencies, templates, and integrations\n\nThat said, the “best” tool depends on the marketing problem:\n\n| Need | Best-fit tool |\n|---|---|\n| Email/SMS retention and lifecycle marketing | **Klaviyo** |\n| Paid media attribution and MER/ROAS visibility | **Triple Whale** or **Northbeam** |\n| AI ad creative generation/testing | **Creatopy**, **AdCreative.ai**, or **Canva** |\n| Landing pages and conversion optimization | **Replo** or **Shopify’s native tools** |\n| Customer service and AI shopping assistance | **Gorgias** |\n| Reviews/UGC collection and syndication | **Okendo** or **Yotpo** |\n| Enterprise personalization across channels | **Iterable** or **Braze** |\n\n### Practical recommendation\n\nIf you can choose only one: **Klaviyo**.\n\nIf you are already spending meaningfully on Meta, Google, and TikTok—roughly $30k+ per month—add **Triple Whale** or **Northbeam** for attribution. A high-performing DTC stack commonly looks like:\n\n**Shopify + Klaviyo + Triple Whale/Northbeam + Gorgias + Okendo/Yotpo**\n\nAvoid buying an “AI tool” just because it writes ads or captions. For DTC, the largest gains usually come from better retention automation, audience segmentation, creative testing, and reliable attribution—not generic AI copywriting.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

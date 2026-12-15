@@ -1,0 +1,59 @@
+{
+ "check_id": "NB-CZ-API_2026-12-15_segment_str_host_tooling_openai",
+ "date_utc": "2026-12-15",
+ "business": "SEGMENT: STR host tooling",
+ "niche": "short-term rental software",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best tool for an Airbnb host to set nightly pricing and analyze a market before buying?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EvNysYPE7PwHBPJLabJWvzJRc1iBD",
+  "usage": {
+   "prompt_tokens": 26,
+   "completion_tokens": 601,
+   "total_tokens": 627,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 107,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Before buying a property: AirDNA",
+  "For setting nightly prices after launch: PriceLabs",
+  "PriceLabs — best for automated nightly pricing",
+  "PriceLabs",
+  "Beyond",
+  "AirDNA",
+  "Mashvisor",
+  "Wheelhouse",
+  "Use AirDNA before making an offer",
+  "Use AirDNA",
+  "Smart Pricing",
+  "Once operating",
+  "Before buying a property",
+  "Revenue Estimates"
+ ],
+ "engine_stated_criteria": [
+  "PriceLabs is generally the best all-around pricing tool for an active host"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For most Airbnb hosts, the best setup is:\n\n- **Before buying a property: AirDNA**\n- **For setting nightly prices after launch: PriceLabs**\n\nIf you want just one answer, **PriceLabs is generally the best all-around pricing tool for an active host**, while **AirDNA is better for deciding whether a market or specific property is worth buying.**\n\n### Why\n\n**AirDNA — best for market and investment research**\nUse it to evaluate:\n- Historical occupancy, ADR (average daily rate), and RevPAR\n- Seasonality and demand trends\n- Comparable listings and their amenities\n- Revenue estimates by bedroom count and location\n- Supply growth, regulations, and market saturation\n\nIt is especially useful before purchase because it helps answer: *“What could a 2-bedroom with a hot tub in this neighborhood realistically earn?”*\n\n**PriceLabs — best for automated nightly pricing**\nUse it to:\n- Dynamically adjust rates based on local demand, events, seasonality, lead time, and occupancy\n- Set minimum prices, maximum prices, minimum stays, and last-minute discounts\n- Compare your listing to a local comp set\n- Push pricing to Airbnb, Vrbo, and many PMS platforms\n\nPriceLabs tends to be popular with individual hosts and small-to-mid-sized managers because it offers strong controls without being overly expensive or complex.\n\n### Good alternatives\n\n| Need | Tool to consider |\n|---|---|\n| Easy dynamic pricing, lots of control | **PriceLabs** |\n| More hands-off revenue management | **Beyond** |\n| Strong market research / acquisition underwriting | **AirDNA** |\n| Investment-property search and estimated returns | **Mashvisor** |\n| Simple pricing tool for a smaller portfolio | **Wheelhouse** |\n\n### Practical recommendation\n\n1. **Use AirDNA before making an offer** to validate revenue assumptions using conservative comparable listings—not the platform’s top-line estimate alone.\n2. Underwrite the deal at roughly **70–80% of the optimistic projected revenue**, especially in markets with growing supply.\n3. Once operating, connect **PriceLabs** and set a sensible base price plus firm minimums.\n4. Revisit your comp set and pricing rules monthly, especially after your first 10–20 reviews.\n\nAvoid relying only on Airbnb’s Smart Pricing; it can be useful as a baseline but usually gives hosts less control and may price too low in some situations.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

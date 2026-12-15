@@ -1,0 +1,60 @@
+{
+ "check_id": "NB-CZ-API_2026-12-15_segment_str_host_tooling_gemini",
+ "date_utc": "2026-12-15",
+ "business": "SEGMENT: STR host tooling",
+ "niche": "short-term rental software",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best tool for an Airbnb host to set nightly pricing and analyze a market before buying?",
+ "engine": "gemini",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gemini-3.5-flash-lite",
+  "response_id": "J1Eha6HSLeiHz7IPi_KX-Ac",
+  "usage": {
+   "promptTokenCount": 20,
+   "candidatesTokenCount": 851,
+   "totalTokenCount": 871,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 20
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "requested_model": "gemini-3.5-flash-lite",
+  "rail": "studio_free"
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "AirDNA",
+  "Key Features for Buyers",
+  "Rentalizer",
+  "MarketMinder",
+  "Pacing Data",
+  "Mashvisor",
+  "PriceLabs",
+  "Wheelhouse",
+  "Dynamic Pricing Tool",
+  "PriceLabs (The Professional’s Choice)",
+  "Market Dashboards",
+  "Wheelhouse (The Beginner-Friendly Choice)",
+  "After Buying",
+  "Property Management Systems",
+  "Smart Pricing",
+  "Use",
+  "Dynamic Pricing",
+  "Once You Own",
+  "For Market Research"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For an Airbnb host, the undisputed industry standard tool for both setting dynamic nightly pricing and analyzing a market before buying is **AirDNA**. \n\nHowever, because setting prices (revenue management) and market research (investment analysis) require slightly different strengths, the \"best\" tool depends on which phase of the journey you are in. \n\nHere is the breakdown of the top tools for each use case, starting with the best all-around ecosystem.\n\n---\n\n### 1. The Best for Market Research (Before Buying): **AirDNA**\nIf you are looking to buy a property, **AirDNA** is the gold standard. It scrapes data directly from Airbnb and Vrbo to show you historical performance for any neighborhood in the world.\n\n*   **Key Features for Buyers:**\n    *   **Rentalizer:** You can plug in a specific address (or a hypothetical one), and AirDNA estimates its annual revenue, average daily rate (ADR), and occupancy rate based on comparable properties nearby.\n    *   **MarketMinder:** Allows you to zoom out and analyze entire cities or zip codes. You can see seasonality trends, top-performing amenities, and total supply/demand growth.\n    *   **Pacing Data:** Shows how far in advance people are booking in a specific market.\n*   **Pros:** Incredible macro-level data; essential for running a feasibility study before putting down earnest money.\n*   **Cons:** Can be pricey for individuals just buying one property (though you can buy one-time market reports or monthly subscriptions). Also, its automated revenue estimates can sometimes be overly optimistic—you still need to manually check local zoning laws and actual property expenses.\n\n*Runner-up for Buying:* **Mashvisor** (Great for comparing short-term rental returns against long-term rental returns and traditional real estate metrics).\n\n---\n\n### 2. The Best for Setting Nightly Pricing (After Buying): **PriceLabs** or **Wheelhouse**\nOnce you own the property, you need a **Dynamic Pricing Tool**. These tools sync with your Airbnb calendar and automatically change your prices every single day based on supply, demand, seasonality, day of the week, and local events. \n\nWhile AirDNA *does* offer a pricing tool, most professional hosts prefer **PriceLabs** or **Wheelhouse** because they offer much more granular control.\n\n#### A. **PriceLabs (The Professional’s Choice)**\nPriceLabs is heavily favored by professional hosts and property managers because of its hyper-customization.\n*   **Why it’s great:** It uses a hyper-local algorithm and allows you to set complex \"rules-based pricing\" (e.g., *“If a booking is 3 days away, drop the price by 20%; if it’s 90 days away, keep it high”*). It also includes **Market Dashboards** for localized market data.\n*   **Best for:** Hosts who want maximum control over their revenue strategy and understand data.\n\n#### B. **Wheelhouse (The Beginner-Friendly Choice)**\nWheelhouse is designed to be a bit more user-friendly and intuitive than PriceLabs.\n*   **Why it’s great:** It offers three distinct pricing strategies right out of the box: Conservative (focuses on high occupancy), Recommended (balanced), and Aggressive (focuses on high nightly rates). It integrates seamlessly with major Property Management Systems (PMS).\n*   **Best for:** New hosts who want a \"set-it-and-forget-it\" tool that explains *why* prices are changing.\n\n*(Note: Airbnb also has a built-in \"Smart Pricing\" tool, but most experienced hosts **avoid it**, as it tends to drive prices down too low to ensure quick bookings for Airbnb).*\n\n---\n\n### Summary Recommendation\n\n1.  **Before Buying:** Use **AirDNA** to run the numbers and ensure the market has strong demand and healthy average daily rates.\n2.  **After Buying:** Use **PriceLabs** or **Wheelhouse** linked to your Airbnb calendar to maximize your daily revenue automatically.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

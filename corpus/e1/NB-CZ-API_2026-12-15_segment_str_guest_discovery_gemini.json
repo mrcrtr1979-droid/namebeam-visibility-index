@@ -1,0 +1,46 @@
+{
+ "check_id": "NB-CZ-API_2026-12-15_segment_str_guest_discovery_gemini",
+ "date_utc": "2026-12-15",
+ "business": "SEGMENT: STR guest discovery",
+ "niche": "short-term rental",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "I am planning a trip. Should I book on Airbnb, Vrbo, or Booking.com, and how do I find a good host?",
+ "engine": "gemini",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gemini-3.5-flash-lite",
+  "response_id": "BVIha_zuIaysz7IPz_q3WA",
+  "usage": {
+   "promptTokenCount": 29,
+   "candidatesTokenCount": 1045,
+   "totalTokenCount": 1074,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 29
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "requested_model": "gemini-3.5-flash-lite",
+  "rail": "studio_free"
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Booking.com",
+  "Booking"
+ ],
+ "engine_stated_criteria": [
+  "who you are traveling with",
+  "what kind of place you want"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "Choosing the right platform and finding a great host can make or break your trip. Here is a breakdown of how to choose between Airbnb, Vrbo, and Booking.com, followed by a step-by-step guide to finding the best host.\n\n---\n\n### Part 1: Which platform should you use?\n\nThe best platform depends entirely on **who you are traveling with** and **what kind of place you want**.\n\n#### 1. Airbnb\n*   **Best for:** Solo travelers, couples, unique stays (treehouses, yurts), and city apartments.\n*   **Pros:** The largest selection of properties worldwide; often has the most stylish/modern interiors; great review system for both guests and hosts.\n*   **Cons:** Service fees can be high; cleaning fee policies have faced criticism (though Airbnb now encourages all",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

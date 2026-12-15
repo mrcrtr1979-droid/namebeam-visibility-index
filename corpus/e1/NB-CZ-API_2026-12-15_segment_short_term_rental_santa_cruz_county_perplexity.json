@@ -1,0 +1,90 @@
+{
+ "check_id": "NB-CZ-API_2026-12-15_segment_short_term_rental_santa_cruz_county_perplexity",
+ "date_utc": "2026-12-15",
+ "business": "SEGMENT: short-term rental, Santa Cruz County",
+ "niche": "short-term rental / Airbnb",
+ "market": "Santa Cruz County CA",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What are the best vacation rentals in Santa Cruz County California and how do I pick one?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_7a09802f-4726-43e9-9d67-cf617e4dc591",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00123,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.0018,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00567
+   },
+   "input_tokens": 5489,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4937,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 720,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 6209
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Santa Cruz / Westside",
+  "Capitola",
+  "Aptos / Seacliff",
+  "Compare the full price",
+  "Read recent reviews closely",
+  "Check cancellation terms and house rules",
+  "Scotts Valley",
+  "DiscretionaryPermitsZoning",
+  "DiscretionaryPermits",
+  "Short-TermRentals.aspx",
+  "Aptos",
+  "Seacliff",
+  "Westside",
+  "Soquel"
+ ],
+ "engine_stated_criteria": [
+  "Start with your itinerary",
+  "Confirm the rental is permitted",
+  "best-located listing that meets your must-haves"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "1a0b6433ca1d63c549fd22adb287277679c3a1f7b7e98d3850bda61e8aaa6185",
+ "answer_chars": 2794,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "041a700c7ed1828a44b3d0a88dd856b63c38772c78f5f93f204b65bc26c08294",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

@@ -1,0 +1,61 @@
+{
+ "check_id": "NB-CZ-API_2026-12-15_segment_hvac_atlanta_openai",
+ "date_utc": "2026-12-15",
+ "business": "SEGMENT: HVAC, Atlanta",
+ "niche": "hvac repair and replacement",
+ "market": "Atlanta GA",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best HVAC company in Atlanta to replace my air conditioner?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EvOaQ63WkRmj5N8fQK0z6sKqkeN1O",
+  "usage": {
+   "prompt_tokens": 20,
+   "completion_tokens": 441,
+   "total_tokens": 461,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 137,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "PV Heating, Cooling & Plumbing",
+  "Moncrief Heating & Air Conditioning",
+  "Estes Services",
+  "R.S. Andrews",
+  "Coolray",
+  "Manual J load calculation",
+  "PV Heating",
+  "HVAC-focused",
+  "Moncrief Heating",
+  "Air Conditioning",
+  "Moncrief and Estes",
+  "AC replacement",
+  "Cooling",
+  "Metro Atlanta",
+  "Estes",
+  "Moncrief Heating & Air",
+  "Moncrief",
+  "Long-established Atlanta"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "There isn’t one objective “best,” but for a full AC replacement in metro Atlanta, **PV Heating, Cooling & Plumbing** is often a strong first call if you prioritize a technically careful installation over the lowest bid. They’re HVAC-focused and known for doing proper system design rather than simply swapping equipment.\n\nAlso worth getting competing quotes from:\n\n- **Moncrief Heating & Air Conditioning** — long-established Atlanta company; good option for higher-service installations.\n- **Estes Services** — large, established, broad metro coverage.\n- **R.S. Andrews** — convenient and well-resourced, though compare pricing carefully.\n- **Coolray** — large and available; get a detailed written scope because quotes can vary.\n\nFor the best outcome, get at least **three itemized proposals** and choose the contractor—not just the brand—that will:\n\n1. Perform a **Manual J load calculation** (not replace the unit based only on the old unit’s size).\n2. Inspect/measure ductwork, return-air capacity, drainage, electrical, and refrigerant-line condition.\n3. Specify the exact model numbers, efficiency ratings, warranty, permit, and labor warranty.\n4. Include commissioning details: airflow/static-pressure testing, refrigerant charge verification, and thermostat setup.\n5. Pull required permits and register manufacturer warranties.\n\nIf you want a single place to start: **call PV Heating for a design-focused quote, then compare it with Moncrief and Estes.**",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}
