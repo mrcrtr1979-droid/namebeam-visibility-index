@@ -1,0 +1,82 @@
+{
+ "check_id": "NB-CZ-SERP_2026-12-16_segment_dentists_pleasanton",
+ "date_utc": "2026-12-16",
+ "business": "SEGMENT: dentists, Pleasanton",
+ "niche": "dentists",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best dentist in Pleasanton CA for a checkup and cleaning?",
+ "engine": "google_serp",
+ "run_channel": "serp",
+ "schema_version": "v4",
+ "run_status": "OK",
+ "serp_diagnostics": {
+  "payload": "parsed_json",
+  "parsed_attempt": "ok, 2 links, try 3",
+  "html_bytes": 131245,
+  "href_total": 0,
+  "redirect_hrefs": 0,
+  "nongoogle_hrefs": 0,
+  "consent_phrase_present": false,
+  "looks_like_consent_wall": false,
+  "looks_like_captcha": false,
+  "extraction_ok": true,
+  "zero_reason": null,
+  "snack_pack_keys0": [
+   "cid",
+   "global_rank",
+   "image",
+   "image_base64",
+   "image_url",
+   "name",
+   "rank",
+   "rating",
+   "reviews_cnt",
+   "tags",
+   "type"
+  ]
+ },
+ "business_mentioned": false,
+ "organic_top_results": [
+  "http://www.nearme.dentist/pleasanton/dentist",
+  "https://www.facebook.com/fb-answers/pleasanton-dental-services-comparison/"
+ ],
+ "ai_overview_detected": false,
+ "ai_overview_present": true,
+ "ai_overview_text": "",
+ "ai_overview_references": [],
+ "session_note": "Organic results extracted mechanically from the returned results page. Bright Data does not document an AI Overview field, so ai_overview_detected is BEST EFFORT and may be null. Do not publish it as a measurement.",
+ "local_pack_present": true,
+ "local_pack_top": [
+  {
+   "position": 1,
+   "name": "Gateway Dental Care",
+   "link": null,
+   "address": null,
+   "rating": 5,
+   "reviews": 295
+  },
+  {
+   "position": 2,
+   "name": "Pleasanton Star Dental",
+   "link": null,
+   "address": null,
+   "rating": 5,
+   "reviews": 125
+  },
+  {
+   "position": 3,
+   "name": "Jerry A. Sanchez, DDS Inc.",
+   "link": null,
+   "address": "4466 Black Ave Ste d",
+   "rating": 5,
+   "reviews": 299
+  }
+ ],
+ "ai_overview_sha256": "99abc32399b61a73e19680b5afec7ae9cdbb912c26c1d95ca7393d176e38332b",
+ "ai_overview_chars": 2267,
+ "ai_overview_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector"
+}

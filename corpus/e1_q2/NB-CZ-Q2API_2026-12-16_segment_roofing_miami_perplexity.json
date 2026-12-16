@@ -1,0 +1,109 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-16_segment_roofing_miami_perplexity",
+ "date_utc": "2026-12-16",
+ "business": "SEGMENT: roofing, Miami",
+ "niche": "residential roofing",
+ "market": "Miami FL",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a hurricane-rated roof replacement in Miami. Which specific roofing companies should I call, and why?",
+ "q1_prompt_text": "Who is the best roofing company in Miami for hurricane-rated roof replacement?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_2a5f15bf-587a-46bb-9346-8f6a27fb1a2a",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00112,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00174,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.0055
+   },
+   "input_tokens": 5043,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4488,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 694,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5737
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Art’s Roofing & Construction",
+  "CCC1333598",
+  "Verify license and reviews independently",
+  "Perkins Roofing",
+  "CCC1331944",
+  "Robson Industrial",
+  "CCC1337790",
+  "Duke Contractors",
+  "CCC1325931",
+  "Permit and inspection responsibility",
+  "Full scope",
+  "Product approvals",
+  "Warranty details",
+  "Insurance and payment terms",
+  "Coral Gables-based",
+  "Miami-Dade Notice of Acceptance",
+  "Miami-Dade NOAs",
+  "Florida Product Approvals for HVHZ",
+  "South Florida",
+  "NOA-approved",
+  "Advertises Miami",
+  "Miami-Dade NOA",
+  "Florida Product Approval",
+  "Miami-Dade",
+  "Dade NOA",
+  "Notice of Acceptance",
+  "Notice of Acceptance (NOA)",
+  "Dade Notice of Acceptance",
+  "Miami-Dade Notice of Acceptance (NOA)",
+  "Product Approval",
+  "HVHZ",
+  "NOAs",
+  "Dade NOAs",
+  "Coral Gables"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "5b7a6d7b6d7e502cc1ee1a782427879b73a9e1c86315df85838af6071d02fb30",
+ "answer_chars": 2778,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "a1226177aa63515edb0b2f7178af4e9e80110ec6596cf9ddf6e2ca00be5b9b9a",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

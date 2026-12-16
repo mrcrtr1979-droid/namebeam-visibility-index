@@ -1,0 +1,62 @@
+{
+ "check_id": "NB-CZ-API_2026-12-16_segment_hvac_houston_openai",
+ "date_utc": "2026-12-16",
+ "business": "SEGMENT: HVAC, Houston",
+ "niche": "hvac repair and replacement",
+ "market": "Houston TX",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best HVAC company in Houston for AC repair?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EvpjF0kZvY5zxmkRG5Wnc6EYP7pmg",
+  "usage": {
+   "prompt_tokens": 18,
+   "completion_tokens": 662,
+   "total_tokens": 680,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 312,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Air Tech of Houston",
+  "John Moore Services",
+  "Abacus Plumbing, Air Conditioning & Electrical",
+  "Milton Frank Plumbing, Cooling & Electrical",
+  "Texas Department of Licensing and Regulation (TDLR)",
+  "HVAC-focused",
+  "Large Houston",
+  "Abacus Plumbing",
+  "Air Conditioning",
+  "Electrical",
+  "One Hour Air Conditioning",
+  "Heating of Houston",
+  "Milton Frank Plumbing",
+  "HVAC-first",
+  "John Moore",
+  "AC repair",
+  "Abacus",
+  "One Hour",
+  "One Hour Air Conditioning & Heating"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "There isn’t one objectively “best” HVAC company in Houston—service quality and pricing can vary by neighborhood, technician, and whether it’s an emergency. But for AC repair, these are commonly considered established Houston-area options to compare:\n\n- **Air Tech of Houston** — Local, long-established HVAC-focused company; often a good choice for standard diagnostics, repairs, and replacement quotes.\n- **John Moore Services** — Large Houston provider with broad availability, including HVAC, plumbing, and electrical. Convenient, though often worth comparing pricing with a smaller specialist.\n- **Abacus Plumbing, Air Conditioning & Electrical** — Another established full-service company with strong name recognition and maintenance-plan options.\n- **One Hour Air Conditioning & Heating of Houston** — Useful if scheduling speed or after-hours service is the priority; get an itemized quote before authorizing major work.\n- **Milton Frank Plumbing, Cooling & Electrical** — Long-running local company that services HVAC alongside plumbing/electrical.\n\nFor a typical AC repair, I’d get **two or three written diagnostic quotes** and choose the company that:\n\n1. Is licensed through the **Texas Department of Licensing and Regulation (TDLR)**  \n2. Gives the **diagnostic fee and repair price in writing**\n3. Explains whether the issue is a capacitor, contactor, drain, blower motor, refrigerant leak, compressor, etc.\n4. Provides a parts and labor warranty\n5. Does not immediately push full system replacement without documenting why\n\nIf you need a single starting point, **Air Tech of Houston** is a reasonable local HVAC-first company to call, then compare its diagnosis against one larger provider such as John Moore or Abacus.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

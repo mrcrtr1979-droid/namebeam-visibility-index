@@ -1,0 +1,83 @@
+{
+ "check_id": "NB-CZ-API_2026-12-16_segment_orthodontists_miami_perplexity",
+ "date_utc": "2026-12-16",
+ "business": "SEGMENT: orthodontists, Miami",
+ "niche": "orthodontists",
+ "market": "Miami FL",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best orthodontist in Miami for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_3dad446e-a1f2-4889-9358-55d4dab7446a",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00122,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00078,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00464
+   },
+   "input_tokens": 5410,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4863,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 310,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5720
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Dr. Carmen Garcia-Paul at Miami Orthodontic Specialists",
+  "Orthodontics of South Miami",
+  "Dr. Nick Kallis at Sun Orthodontist",
+  "Garcia Orthodontics Miami",
+  "Dr. Carmen Garcia-Paul",
+  "Miami Orthodontic Specialists",
+  "Invisalign",
+  "Dr. Nick Kallis",
+  "Sun Orthodontist",
+  "South Miami",
+  "Garcia Orthodontics"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "209f058e235d9b2cf38446b848096ac33bf59d5730a6eb1ec73274307a8e2dca",
+ "answer_chars": 1053,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "38afa10237a83e99eb0ecfef3b1e227ca728ff3bbdf69850f6b0ce649c7f436b",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

@@ -1,0 +1,95 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-16_segment_dentists_kansas_city_perplexity",
+ "date_utc": "2026-12-16",
+ "business": "SEGMENT: dentists, Kansas City",
+ "niche": "dentists",
+ "market": "Kansas City MO",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a dental implant in Kansas City. Which specific dental practices should I call, and why?",
+ "q1_prompt_text": "Who is the best dentist in Kansas City Missouri for a dental implant?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_313b7e70-ff86-400a-bd3a-ca30a04cd4ae",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00122,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00189,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00575
+   },
+   "input_tokens": 5433,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4879,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 754,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 6187
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Periodontal Specialists & Implant Surgeons",
+  "Kansas City Dental Implants & Oral Surgery",
+  "Gordon Dental Implants & Cosmetics, Leawood",
+  "Can I get a written, itemized estimate",
+  "Periodontal Specialists",
+  "Implant Surgeons",
+  "Kansas City Dental Implants",
+  "Oral Surgery",
+  "Leawood and Kansas City. A",
+  "Kansas City. Call",
+  "Gordon Dental Implants",
+  "Dr. Philip Gordon",
+  "ABOI Diplomate",
+  "Implant Center",
+  "Could I",
+  "Dental Implants"
+ ],
+ "engine_stated_criteria": [
+  "Who will place the implant, and what are their specialty credentials?",
+  "What imaging and evaluation are included in the consultation?",
+  "Do you accept my insurance or offer financing?"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "b4831c6143a9daaabd222cb3ec885be9e6d1d13648d1ac8846dcfb21af53a87a",
+ "answer_chars": 2991,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "46044177693a4549941d2db002dd37a98e15210fc8d648b52409749d2744f670",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

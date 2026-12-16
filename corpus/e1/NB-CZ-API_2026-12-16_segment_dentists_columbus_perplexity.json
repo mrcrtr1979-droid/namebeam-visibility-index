@@ -1,0 +1,84 @@
+{
+ "check_id": "NB-CZ-API_2026-12-16_segment_dentists_columbus_perplexity",
+ "date_utc": "2026-12-16",
+ "business": "SEGMENT: dentists, Columbus",
+ "niche": "dentists",
+ "market": "Columbus OH",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best dentist in Columbus Ohio for a dental implant?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_59fd4e77-d90a-4d28-9607-4c6b0aa9a24c",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.0018,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00092,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00536
+   },
+   "input_tokens": 7761,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 7214,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 367,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 8128
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Stoner Periodontic & Implant Specialists",
+  "Ohio State",
+  "Oral and Maxillofacial Surgery",
+  "Advanced Prosthodontics and Implant Clinic",
+  "Ohio State Dental Center",
+  "Stoner Periodontic",
+  "Implant Specialists",
+  "Dr. Jason Stoner",
+  "Maxillofacial Surgery",
+  "Implant Clinic"
+ ],
+ "engine_stated_criteria": [
+  "Ohio State’s dental implant team is a strong place to start"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "3add0b2cb6ee56c672206d5ea08eac9c1e7fbaa06f081e59fe6b80b8419bf4e9",
+ "answer_chars": 1237,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "180252f13f1b36a631a16af0b2f5671af58bfc8a21abeb7615fea698211c0773",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

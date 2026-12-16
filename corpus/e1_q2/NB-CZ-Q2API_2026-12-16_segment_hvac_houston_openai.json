@@ -1,0 +1,71 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-16_segment_hvac_houston_openai",
+ "date_utc": "2026-12-16",
+ "business": "SEGMENT: HVAC, Houston",
+ "niche": "hvac repair and replacement",
+ "market": "Houston TX",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My AC needs repair in Houston. Which specific HVAC companies should I call, and why?",
+ "q1_prompt_text": "Who is the best HVAC company in Houston for AC repair?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EvqLkMOwDv8A9N5B24FvA4BoDA2Ur",
+  "usage": {
+   "prompt_tokens": 24,
+   "completion_tokens": 1409,
+   "total_tokens": 1433,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 512,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "The Lee Thompson Company",
+  "Weeks Service Company",
+  "John Moore Services",
+  "Tradeoff",
+  "Village Plumbing & Air",
+  "Mission Air Services",
+  "John Moore",
+  "Lee Thompson",
+  "Weeks",
+  "Texas Department of Licensing and Regulation (TDLR)",
+  "R-22 refrigerant",
+  "HVAC-focused",
+  "Long-established Houston HVAC",
+  "Established Houston-area",
+  "Large Houston-area",
+  "Village Plumbing",
+  "Air",
+  "Houston-area HVAC-oriented",
+  "My AC",
+  "AC repair",
+  "Houston HVAC",
+  "TDLR License",
+  "Houston-area HVAC"
+ ],
+ "engine_stated_criteria": [
+  "They say you need a compressor, coil, or whole new system"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For a Houston AC repair, I’d call **three companies**: one larger 24/7 provider for speed and two established local HVAC-focused firms for comparison. Houston pricing can vary a lot, especially for refrigerant, compressors, and major electrical repairs.\n\n### Companies worth calling\n\n1. **The Lee Thompson Company**\n   - **Why call:** Long-established Houston HVAC company with a strong focus on air conditioning rather than being primarily a plumbing/electrical chain.\n   - **Best for:** A diagnostic visit, repair estimate, maintenance, and a solid second opinion on an expensive repair.\n   - **Ask for:** An itemized diagnosis before approving work—especially if they recommend a compressor, evaporator coil, or full replacement.\n\n2. **Weeks Service Company**\n   - **Why call:** Established Houston-area home-services provider with HVAC repair experience and a local-market focus.\n   - **Best for:** Standard residential AC failures such as capacitor/contactors, drain issues, blower motors, thermostats, refrigerant leaks, and maintenance.\n   - **Ask for:** Their diagnostic fee, whether it is credited toward the repair, and the warranty on both parts and labor.\n\n3. **John Moore Services**\n   - **Why call:** Large Houston-area operation with broad service coverage and generally good availability for urgent calls.\n   - **Best for:** If your AC is completely out, you need a fast appointment, or you need HVAC plus electrical/plumbing issues evaluated.\n   - **Tradeoff:** Larger companies can sometimes price higher than a small independent contractor, so use their quote as a benchmark rather than automatically accepting a major repair.\n\n4. **Village Plumbing & Air**\n   - **Why call:** Another larger Houston provider with air-conditioning service and emergency-style availability.\n   - **Best for:** Fast scheduling, after-hours problems, drainage/condensate line problems, and situations where you want one company that can handle related home-system issues.\n   - **Tradeoff:** Same as above—convenience and staffing can come at a premium.\n\n5. **Mission Air Services**\n   - **Why call:** Houston-area HVAC-oriented option worth including for a competitive quote, particularly if you are on the west, northwest, or Katy side of the metro.\n   - **Best for:** A second or third estimate on repair-versus-replace decisions.\n\n### My practical recommendation\n\n- **AC completely down in the heat / need service today:** Call **John Moore** or **Village Plumbing & Air** first, then get a second quote from **Lee Thompson** or **Weeks** if the repair is more than roughly a few hundred dollars.\n- **Not an emergency / want the best repair decision:** Start with **Lee Thompson** and **Weeks**, then compare against **Mission Air Services** or another local licensed contractor.\n- **They say you need a compressor, coil, or whole new system:** Get **at least two written estimates**. That is where second opinions matter most.\n\n### What to ask when you call\n\nUse this script:\n\n> “My AC is [not cooling / frozen / leaking / making noise / not turning on]. What is your diagnostic fee? Is it applied to the repair? Can you give me an itemized estimate before work begins, including parts, labor, refrigerant, and warranty?”\n\nAlso ask:\n\n- Is the technician/company licensed through the **Texas Department of Licensing and Regulation (TDLR)**?\n- Is there an after-hours or weekend surcharge?\n- Will they test for a **refrigerant leak** before simply adding refrigerant?\n- What is the labor warranty?\n- If replacement is suggested, can they provide the system’s age, refrigerant type, and the specific failed component in writing?\n\n### Houston-specific caution\n\nAvoid approving an immediate full-system replacement solely because the unit is not cooling. In Houston, common failures—capacitors, contactors, clogged condensate drains, float switches, blower motors, thermostats, and low-voltage wiring—can look like a “dead AC” but are often repairable. Conversely, if your system is around **12–15+ years old**, uses **R-22 refrigerant**, or has a failed compressor/major coil leak, replacement may genuinely be the better financial choice.\n\nBefore booking, verify the company’s current **TDLR license, insurance, service area, and recent reviews** for your exact ZIP code.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

@@ -1,0 +1,43 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-16_segment_dentists_houston_anthropic",
+ "date_utc": "2026-12-16",
+ "business": "SEGMENT: dentists, Houston",
+ "niche": "dentists",
+ "market": "Houston TX",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a dental implant in Houston. Which specific dental practices should I call, and why?",
+ "q1_prompt_text": "Who is the best dentist in Houston for a dental implant?",
+ "engine": "anthropic",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "anthropic.claude-haiku-4-5-20251001-v1:0",
+  "response_id": "msg_bdrk_kmfri7anhiuzvmhgsth2hn5anzhrfjfnnlbibz5sjljzb7vyi7ea",
+  "usage": {
+   "input_tokens": 27,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 285,
+   "service_tier": "standard"
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Texas State Board of Dental Examiners",
+  "Board Certification"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "I'd recommend starting with these approaches rather than me naming specific practices:\n\n**How to find good options:**\n- Check your dental insurance provider's directory for in-network implant specialists\n- Ask your general dentist for referrals (they know local practitioners well)\n- Search \"prosthodontist\" or \"oral surgeon\" in Houston—these specialists typically do implants\n- Read Google/Yelp reviews, but verify credentials independently\n- Verify any dentist is licensed through the Texas State Board of Dental Examiners\n\n**What to evaluate:**\n- Board certification in prosthodontics or oral surgery\n- Years of implant experience\n- Whether they offer a consultation (often free)\n- Cost transparency and financing options\n- Hospital/surgical center affiliations if needed\n\n**Red flags:**\n- Pressure to decide immediately\n- Unusually cheap pricing\n- No clear explanation of the procedure\n\n**Questions to ask:**\n- What's their implant success rate?\n- What's included in the cost?\n- What's their aftercare protocol?\n\nSince implants are a significant investment and procedure, it's worth calling 2-3 practices to compare. A consultation will tell you more than any recommendation I could give.\n\nIs there a specific aspect of implant treatment you want to understand better?",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}
