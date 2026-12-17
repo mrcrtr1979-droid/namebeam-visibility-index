@@ -1,0 +1,79 @@
+{
+ "check_id": "NB-CZ-API_2026-12-17_segment_dentists_kansas_city_perplexity",
+ "date_utc": "2026-12-17",
+ "business": "SEGMENT: dentists, Kansas City",
+ "niche": "dentists",
+ "market": "Kansas City MO",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best dentist in Kansas City Missouri for a dental implant?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_3cea5074-c04d-4bf9-a46d-ad1cf8ff6503",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00338,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00062,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00664
+   },
+   "input_tokens": 14056,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 13508,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 247,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 14303
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Kansas City Oral Surgery & Implant Center",
+  "Facial Surgery Group",
+  "Kansas City Oral Surgery",
+  "Implant Center",
+  "Oral Surgery",
+  "Kansas City Oral",
+  "Get a Second Opinion"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "6b66f955b4511eaf5ec06721574e921f67556c7806f4c9cc1bfb0ba17803d85d",
+ "answer_chars": 813,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "727a65c4f7b4c8ff5e205647d30f2903c4c4abfd4fdc2293e62c6bf68ef33dc5",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

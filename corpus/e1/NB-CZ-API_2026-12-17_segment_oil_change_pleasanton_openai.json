@@ -1,0 +1,50 @@
+{
+ "check_id": "NB-CZ-API_2026-12-17_segment_oil_change_pleasanton_openai",
+ "date_utc": "2026-12-17",
+ "business": "SEGMENT: oil change, Pleasanton",
+ "niche": "oil change shops",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Where is the best place to get an oil change in Pleasanton CA?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EwAAYHvYBpbfqRSlKi8MiW6foGCKS",
+  "usage": {
+   "prompt_tokens": 21,
+   "completion_tokens": 662,
+   "total_tokens": 683,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 404,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Valvoline Instant Oil Change in Pleasanton/Rosewood area",
+  "Pleasanton Auto Repair",
+  "Fastest / no appointment",
+  "Valvoline Instant Oil Change",
+  "Jiffy Lube",
+  "European",
+  "Auto Repair"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For most people, I’d choose **Valvoline Instant Oil Change in Pleasanton/Rosewood area** for a routine oil change: it’s typically fast, you can stay in the car, and they handle conventional, synthetic-blend, and full-synthetic services. It’s a good choice if convenience matters most.\n\nIf you prefer a more thorough inspection and a relationship with a mechanic, use a well-reviewed independent shop such as **Pleasanton Auto Repair** or your vehicle’s dealership—especially for European, hybrid, diesel, or newer vehicles still under warranty.\n\nQuick rule of thumb:\n\n- **Fastest / no appointment:** Valvoline Instant Oil Change  \n- **Best for a newer Toyota/Honda/Ford/etc.:** the brand dealership or reputable independent shop  \n- **Best for BMW, Mercedes, Audi, Tesla-adjacent service needs, etc.:** a European-specialty independent rather than a quick-lube chain  \n- **Best price:** compare a Valvoline/Jiffy Lube coupon with an independent shop’s full-synthetic quote; ask whether the quote includes filter, disposal fee, and tax.\n\nBefore going, confirm they use the oil grade specified in your owner’s manual and reset the maintenance reminder.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

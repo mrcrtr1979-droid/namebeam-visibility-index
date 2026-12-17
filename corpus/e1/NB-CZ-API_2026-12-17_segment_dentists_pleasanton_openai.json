@@ -1,0 +1,44 @@
+{
+ "check_id": "NB-CZ-API_2026-12-17_segment_dentists_pleasanton_openai",
+ "date_utc": "2026-12-17",
+ "business": "SEGMENT: dentists, Pleasanton",
+ "niche": "dentists",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best dentist in Pleasanton CA for a checkup and cleaning?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EwAA2H1cv1RrwEAESYmMgKbj9XZAr",
+  "usage": {
+   "prompt_tokens": 22,
+   "completion_tokens": 513,
+   "total_tokens": 535,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 236,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "California Dental Board"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "There isn’t one objectively “best” dentist in Pleasanton—especially for a routine checkup and cleaning, where insurance coverage, hygienist availability, and bedside manner matter a lot.\n\nFor a good choice, I’d prioritize a Pleasanton office that:\n\n- Is in-network with your dental plan\n- Has recent, consistently strong Google/Yelp reviews mentioning **cleanings**, **gentle hygienists**, and **not pushing unnecessary treatment**\n- Can schedule a new-patient exam and cleaning in the same visit\n- Has a California-licensed dentist you can verify through the California Dental Board\n\nA practical approach is to search Google Maps for **“general dentist Pleasanton CA”**, filter for 4.7+ ratings with a meaningful number of reviews, then call the top 2–3 and ask:\n\n1. “Do you take my insurance?”\n2. “What is the self-pay/new-patient cleaning and exam cost?”\n3. “Will I get a cleaning at the first appointment if no deep cleaning is needed?”\n4. “How far out are you scheduling hygiene appointments?”\n\nIf you tell me your insurance plan, whether you prefer a gentle/low-pressure office, and roughly what part of Pleasanton is convenient (downtown, Hacienda, Stoneridge, etc.), I can help narrow down what to look for.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

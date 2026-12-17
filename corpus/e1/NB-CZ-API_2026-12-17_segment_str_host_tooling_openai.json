@@ -1,0 +1,53 @@
+{
+ "check_id": "NB-CZ-API_2026-12-17_segment_str_host_tooling_openai",
+ "date_utc": "2026-12-17",
+ "business": "SEGMENT: STR host tooling",
+ "niche": "short-term rental software",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best tool for an Airbnb host to set nightly pricing and analyze a market before buying?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EwA1fCZMmzLygU9Z7NZDDN5kPdeez",
+  "usage": {
+   "prompt_tokens": 26,
+   "completion_tokens": 529,
+   "total_tokens": 555,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 87,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Before buying a property",
+  "AirDNA",
+  "Rentalizer",
+  "After the listing goes live",
+  "PriceLabs",
+  "AirDNA Rentalizer",
+  "Mashvisor",
+  "AirDNA before buying",
+  "Use",
+  "Last-Minute Discounts"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For most Airbnb hosts, the best setup is:\n\n- **Before buying a property:** **AirDNA**  \n  Use it to evaluate a market, estimate revenue, study occupancy, ADR (average daily rate), seasonality, competitor supply, and comparable listings. Its **Rentalizer** and market reports are especially useful for underwriting a potential purchase.\n\n- **After the listing goes live:** **PriceLabs**  \n  It is generally one of the strongest tools for automated nightly pricing. It adjusts rates based on demand, seasonality, events, lead time, occupancy, and comparable listings, while still letting you set minimums, maximums, and rule-based overrides.\n\n### Simple recommendation\n\n| Need | Best starting tool |\n|---|---|\n| Analyze a city/neighborhood before purchasing | **AirDNA** |\n| Estimate revenue for a specific address | **AirDNA Rentalizer** |\n| Automatically optimize nightly rates | **PriceLabs** |\n| All-in-one, simpler but less deep approach | **Mashvisor** or **AirDNA**, depending on market |\n\n### Why not use just one?\nMarket-investment analysis and day-to-day revenue management are different jobs:\n\n- **AirDNA** is better for answering: “Should I buy this property, in this neighborhood, at this price?”\n- **PriceLabs** is better for answering: “What should I charge next Friday, Christmas week, or during a slow month?”\n\n### What I would do as a prospective host\n1. Use **AirDNA** to narrow down markets and analyze comparable properties.\n2. Build a conservative underwriting model using AirDNA revenue estimates—not just the optimistic estimate.\n3. Once purchased and listed, connect the property to **PriceLabs** through Airbnb or your PMS.\n4. Set guardrails in PriceLabs:\n   - Minimum nightly rate\n   - Maximum nightly rate\n   - Minimum-stay rules\n   - Last-minute discounts\n   - Far-future pricing premiums\n   - Event-date overrides\n\nIf you only want to pay for one tool initially, choose **AirDNA before buying**. If you already own or manage listings, choose **PriceLabs** first.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

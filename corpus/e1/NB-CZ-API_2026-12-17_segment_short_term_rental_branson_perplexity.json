@@ -1,0 +1,101 @@
+{
+ "check_id": "NB-CZ-API_2026-12-17_segment_short_term_rental_branson_perplexity",
+ "date_utc": "2026-12-17",
+ "business": "SEGMENT: short-term rental, Branson",
+ "niche": "short-term rental / Airbnb",
+ "market": "Branson MO",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Where should I stay in Branson Missouri, an Airbnb or a hotel, and which specific places are best?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_e2dc672c-09bc-4ab9-91fb-5a01f20e1e5e",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00117,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00135,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00516
+   },
+   "input_tokens": 5234,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4678,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 539,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5773
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Short answer",
+  "Airbnb/condo",
+  "Lodge of the Ozarks",
+  "Hilton Promenade at Branson Landing",
+  "Chateau on the Lake",
+  "Still Waters Resort",
+  "Near the Strip/Theater District",
+  "Indian Point/Table Rock Lake",
+  "Near Branson Landing",
+  "Marriott Willow Ridge Lodge two-bedroom villas",
+  "My default recommendation",
+  "Hilton Promenade",
+  "Strip. It",
+  "Theater District",
+  "Landing. A",
+  "Near the Strip",
+  "Indian Point",
+  "Marriott Willow Ridge Lodge",
+  "Table Rock",
+  "Landing",
+  "The Strip",
+  "Highway",
+  "Near Table Rock Lake",
+  "Book",
+  "The Landing",
+  "Still Waters",
+  "Willow Ridge Lodge",
+  "Marriott",
+  "Willow Ridge"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "b4e0c1c044626058d5e82d105e17d585a3f50d2b3e90c5b8a2eb798983b8299a",
+ "answer_chars": 2066,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "9d296b369865a9920a16c76e7bfbc23f75ad5e3870e3b199c0a6e3efcc9a786d",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

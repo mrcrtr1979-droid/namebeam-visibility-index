@@ -1,0 +1,83 @@
+{
+ "check_id": "NB-CZ-API_2026-12-17_segment_homecare_agencies_pleasanton_perplexity",
+ "date_utc": "2026-12-17",
+ "business": "SEGMENT: homecare agencies, Pleasanton",
+ "niche": "home care agencies",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best home care agency in Pleasanton CA for an elderly parent?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_d053f45e-8f69-47f9-bacd-19ee17bdc475",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00112,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.0008,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00456
+   },
+   "input_tokens": 5013,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4463,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 320,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5333
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Always Best Care of Pleasanton",
+  "Aging in Place Home Care",
+  "Hired Hands Homecare Pleasanton",
+  "Place Home Care",
+  "Department of Social Services",
+  "California Department of Social Services",
+  "Aging",
+  "Home Care Services",
+  "Always Best Care",
+  "California license",
+  "Hired Hands Homecare"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "edada0bc49b5dfd9d7563b4f64c19799666837bc72cea40cdd29004d08bef5fb",
+ "answer_chars": 1234,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "10171efd44789a153e9d5e98b5cb8a3ad2aad64667b6ab84d46c6a06bd5eb2cd",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

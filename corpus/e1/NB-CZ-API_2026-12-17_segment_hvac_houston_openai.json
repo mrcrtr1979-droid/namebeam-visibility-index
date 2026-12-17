@@ -1,0 +1,53 @@
+{
+ "check_id": "NB-CZ-API_2026-12-17_segment_hvac_houston_openai",
+ "date_utc": "2026-12-17",
+ "business": "SEGMENT: HVAC, Houston",
+ "niche": "hvac repair and replacement",
+ "market": "Houston TX",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best HVAC company in Houston for AC repair?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EwA5asDJuYHpLYgiM0x7tRrm5Utxm",
+  "usage": {
+   "prompt_tokens": 18,
+   "completion_tokens": 531,
+   "total_tokens": 549,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 257,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Air Tech of Houston",
+  "John Moore Services",
+  "Abacus Plumbing, Air Conditioning & Electrical",
+  "Texas Air Authorities",
+  "John Moore",
+  "Abacus",
+  "HVAC-focused",
+  "Abacus Plumbing",
+  "Air Conditioning",
+  "AC repair"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "If you want one strong Houston-area pick for AC repair, **Air Tech of Houston** is a solid place to start—especially if you prefer an established local HVAC-focused company rather than a large plumbing/electrical conglomerate.\n\nAlso worth comparing for availability and warranties:\n\n- **John Moore Services** — large Houston provider; good for fast scheduling and broad service coverage.\n- **Abacus Plumbing, Air Conditioning & Electrical** — strong option if you value a large company, financing, and extended service offerings.\n- **Texas Air Authorities** — often considered a good locally focused HVAC choice.\n\nFor any Houston AC repair, get **at least two written diagnoses** if the first technician recommends a compressor, coil, or full-system replacement. Ask for:\n\n1. The exact failed part and why it failed  \n2. Repair price including labor, refrigerant, and diagnostic fee  \n3. Whether the repair carries a parts-and-labor warranty  \n4. Whether your system is still under manufacturer warranty  \n5. A Manual J load calculation before accepting a replacement quote  \n\nThe “best” company can vary by your neighborhood, system brand, and whether this is an emergency. For a normal repair, I’d call **Air Tech of Houston** first and compare against **John Moore** or **Abacus** before approving expensive work.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}
