@@ -1,0 +1,92 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-18_segment_homecare_agencies_pleasanton_perplexity",
+ "date_utc": "2026-12-18",
+ "business": "SEGMENT: homecare agencies, Pleasanton",
+ "niche": "home care agencies",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My elderly parent needs home care in Pleasanton. Which specific home care agencies should I call, and why?",
+ "q1_prompt_text": "What is the best home care agency in Pleasanton CA for an elderly parent?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_2b4c07b9-141c-4eb6-b5c5-662471a31151",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00077,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00127,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00468
+   },
+   "input_tokens": 3650,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 3094,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 507,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 4157
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Pleasanton, California",
+  "Nurse Next Door Pleasanton — 925-278-6300",
+  "Pacific Homecare Services",
+  "Aging in Place Home Care",
+  "Hired Hands Homecare Pleasanton",
+  "Nurse Next Door Pleasanton",
+  "Place Home Care",
+  "Lifeguard Home Health",
+  "Norcal Home Health Services",
+  "Attaie Home Health Care",
+  "Compassionate Home Health",
+  "Aging",
+  "Home Health Care",
+  "Parkinson",
+  "Nurse Next Door",
+  "California license",
+  "Hired Hands Homecare"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "34323ad38483f7cd1c8206f61192f555178a2134b68af4ba1e06720210c064fe",
+ "answer_chars": 2082,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "aa563e7ad664cbb62b34a07c1374cd831602d584f2a7f1aef8bbf2a7faccf3a4",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

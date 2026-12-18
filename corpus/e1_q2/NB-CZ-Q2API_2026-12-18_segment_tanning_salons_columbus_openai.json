@@ -1,0 +1,54 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-18_segment_tanning_salons_columbus_openai",
+ "date_utc": "2026-12-18",
+ "business": "SEGMENT: tanning salons, Columbus",
+ "niche": "tanning salons",
+ "market": "Columbus OH",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I want to try a tanning salon in Columbus. Which specific salons should I call, and why?",
+ "q1_prompt_text": "What is the best tanning salon in Columbus OH?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EwWhuds0h11vc6jf7OiAS5N4aan4C",
+  "usage": {
+   "prompt_tokens": 26,
+   "completion_tokens": 869,
+   "total_tokens": 895,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 512,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Columbus, Ohio",
+  "Short North",
+  "German Village",
+  "UV tanning"
+ ],
+ "engine_stated_criteria": [
+  "Do you offer custom airbrush or automated spray tans?",
+  "How is equipment sanitized between clients?",
+  "What is the full first-visit price?"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "Which Columbus do you mean—Ohio, Georgia, Indiana, or another one? If you mean **Columbus, Ohio**, send me your ZIP code or neighborhood (e.g., Short North, Polaris, Dublin, Easton, German Village), and I’ll narrow it to a short list of nearby salons to call.\n\nBefore choosing, I’d prioritize salons that offer **spray tanning** as well as UV beds. A spray tan avoids UV exposure; indoor UV tanning raises skin-cancer and premature-aging risk.\n\nWhen you call, ask these questions—these answers matter more than a salon’s star rating:\n\n1. **Do you offer custom airbrush or automated spray tans?**  \n   Custom airbrush is often more even; ask whether they provide barrier cream and prep instructions.\n\n2. **For UV beds, what equipment and bulb types do you use, and do you require an eye-protection plan?**  \n   A reputable salon should clearly explain exposure times, skin-type limits, eyewear, cleaning, and contraindications.\n\n3. **How is equipment sanitized between clients?**  \n   They should describe a documented wipe-down process, not just say “we clean it.”\n\n4. **What is the full first-visit price?**  \n   Ask about enrollment fees, auto-renewing memberships, lotion requirements, cancellation terms, and whether packages expire.\n\n5. **Can you recommend a conservative session for my skin type—or decline service if I’m likely to burn?**  \n   Avoid any place that promises a “base tan” or pushes long first sessions.\n\nTell me your Columbus area and whether you want **spray, UV, or both**, and I’ll give you specific nearby salons to call in order.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

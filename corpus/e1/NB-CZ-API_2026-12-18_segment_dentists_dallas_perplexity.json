@@ -1,0 +1,82 @@
+{
+ "check_id": "NB-CZ-API_2026-12-18_segment_dentists_dallas_perplexity",
+ "date_utc": "2026-12-18",
+ "business": "SEGMENT: dentists, Dallas",
+ "niche": "dentists",
+ "market": "Dallas TX",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best dentist in Dallas for a dental implant?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_8e37f57a-ab07-4d94-8423-0ef535d10e26",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.0012,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00068,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00452
+   },
+   "input_tokens": 5355,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4809,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 273,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5628
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Dallas-area starting point",
+  "Park Cities Periodontics & Implant Dentistry",
+  "Dr. Chris Johnson",
+  "Dr. John Wilson",
+  "North Dallas Dental Health",
+  "Park Cities Periodontics",
+  "Implant Dentistry",
+  "Dr. Beth Tomlin",
+  "Park Cities",
+  "North Dallas"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "5a97ccc14d53485905a054871f9f8ab67c5739399073a2d4808db6542ecc549f",
+ "answer_chars": 929,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "c0d4a692cd57fb90d5587764ac01953764d7e7b5430f193708f322a3f2265b4c",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

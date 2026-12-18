@@ -1,0 +1,83 @@
+{
+ "check_id": "NB-CZ-API_2026-12-18_segment_orthodontists_charlotte_perplexity",
+ "date_utc": "2026-12-18",
+ "business": "SEGMENT: orthodontists, Charlotte",
+ "niche": "orthodontists",
+ "market": "Charlotte NC",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best orthodontist in Charlotte for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_e5c576f5-d566-4281-91ad-3043a67176ea",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00124,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00075,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00463
+   },
+   "input_tokens": 5494,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4947,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 298,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5792
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Dr. Christopher Harris at Harris Orthodontics",
+  "Bond Orthodontics (Dr. Victor Bond)",
+  "Webb & Goldsmith Orthodontics",
+  "Lineberger Orthodontics",
+  "Dr. Christopher Harris",
+  "Harris Orthodontics",
+  "American Board of Orthodontics",
+  "Invisalign",
+  "Bond Orthodontics",
+  "Dr. Victor Bond",
+  "Goldsmith Orthodontics"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "44c9f2591b78d50311cc9f1d672d8fbadb8640e280dcb6c6b4201316c5614e3c",
+ "answer_chars": 1066,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "5f85da59d377ef6bfac40b1c4da90d8603b6f6ff92f388c1464b1097874fa2d8",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

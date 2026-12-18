@@ -1,0 +1,60 @@
+{
+ "check_id": "NB-CZ-API_2026-12-18_segment_str_host_tooling_openai",
+ "date_utc": "2026-12-18",
+ "business": "SEGMENT: STR host tooling",
+ "niche": "short-term rental software",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best tool for an Airbnb host to set nightly pricing and analyze a market before buying?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EwWIYFOoXOIM7xIZkNLEpxEZ6CSxu",
+  "usage": {
+   "prompt_tokens": 26,
+   "completion_tokens": 723,
+   "total_tokens": 749,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 181,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "AirDNA",
+  "After launch",
+  "AirDNA for acquisition and market analysis",
+  "PriceLabs for nightly pricing",
+  "Operating an existing Airbnb and optimizing rates",
+  "PriceLabs",
+  "Beyond",
+  "Wheelhouse",
+  "Rabbu",
+  "MarketMinder",
+  "Use",
+  "Want",
+  "Rentalizer",
+  "Use AirDNA",
+  "Start with"
+ ],
+ "engine_stated_criteria": [
+  "Buying your first STR or analyzing a market"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "If you want **one tool that does both market research before buying and ongoing nightly pricing**, **AirDNA** is usually the strongest all-in-one choice.\n\n- **Before buying:** AirDNA’s MarketMinder/Rentalizer-style tools are useful for evaluating occupancy, ADR, revenue, seasonality, comparable listings, and neighborhood-level demand.\n- **After launch:** Its dynamic-pricing offering can automate rate recommendations based on market conditions and your property settings.\n\nThat said, many experienced hosts use a **two-tool stack**:\n\n1. **AirDNA for acquisition and market analysis**\n   - Best for: choosing markets, underwriting a property, finding comparable STRs, studying seasonality and supply growth.\n   - Use it to answer: “Can this property realistically produce enough revenue to justify the purchase?”\n\n2. **PriceLabs for nightly pricing**\n   - Best for: flexible, granular dynamic pricing once the listing is live.\n   - Particularly good if you want control over minimum stays, last-minute discounts, far-future pricing, event pricing, orphan gaps, and seasonal rules.\n   - Commonly integrates with PMS/channel managers and Airbnb calendars.\n\n### My practical recommendation\n\n- **Buying your first STR or analyzing a market:** Start with **AirDNA**.\n- **Operating an existing Airbnb and optimizing rates:** Use **PriceLabs**.\n- **Want the simplest single subscription:** Choose **AirDNA**, especially if acquisition analysis matters as much as pricing.\n- **Want maximum pricing control:** Choose **PriceLabs**, and use AirDNA only during deal analysis.\n\n### Other credible options\n\n- **Beyond:** Strong automated dynamic pricing, often favored by hosts who want a more hands-off approach.\n- **Wheelhouse:** Good pricing automation and portfolio tools; worth comparing if you manage several listings.\n- **Rabbu:** Useful for quick property-revenue estimates, but I would not rely on it alone for an acquisition decision.\n\n### Important caution before buying\n\nNo platform’s revenue estimate should be your underwriting model by itself. Validate it with:\n\n- 5–10 truly comparable listings: same bedroom count, quality tier, location, amenities, and parking/view/pool profile.\n- Conservative occupancy and ADR assumptions—not the top-performing listing’s numbers.\n- Full expenses: management, cleaning, utilities, furnishings replacement, insurance, taxes, platform fees, maintenance, and vacancy.\n- Local STR regulations, permit caps, HOA rules, and potential rule changes.\n- Seasonality and new supply entering the market.\n\nA good rule: underwrite using AirDNA data, but assume roughly a **conservative/below-market case** unless you have a clear reason your property will outperform.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

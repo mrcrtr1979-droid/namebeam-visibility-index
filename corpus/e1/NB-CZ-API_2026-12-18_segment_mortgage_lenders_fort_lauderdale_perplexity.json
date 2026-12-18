@@ -1,0 +1,77 @@
+{
+ "check_id": "NB-CZ-API_2026-12-18_segment_mortgage_lenders_fort_lauderdale_perplexity",
+ "date_utc": "2026-12-18",
+ "business": "SEGMENT: mortgage lenders, Fort Lauderdale",
+ "niche": "mortgage lenders",
+ "market": "Fort Lauderdale FL",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best mortgage lender in Fort Lauderdale FL for a home purchase loan?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_77dbae41-af76-4c15-90e9-7616bf19dbef",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00137,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.0007,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00471
+   },
+   "input_tokens": 6022,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 5472,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 279,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 6301
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Society Mortgage",
+  "Americas Mortgage Professionals",
+  "Cornerstone First Mortgage",
+  "Loan Estimates from at least three lenders",
+  "NMLS Consumer Access"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "1d0e5e462d032f9b84697102b0b01327e67547a17b97f91c82ed2f515c212bb3",
+ "answer_chars": 956,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "c39a22035c4a4ae9fadbf1692f4c5b598d4f41e306ac625d43c02e836c4ac34a",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

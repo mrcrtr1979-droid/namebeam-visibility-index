@@ -1,0 +1,96 @@
+{
+ "check_id": "NB-CZ-API_2026-12-18_segment_short_term_rental_branson_perplexity",
+ "date_utc": "2026-12-18",
+ "business": "SEGMENT: short-term rental, Branson",
+ "niche": "short-term rental / Airbnb",
+ "market": "Branson MO",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Where should I stay in Branson Missouri, an Airbnb or a hotel, and which specific places are best?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_2a034bda-2f46-47b3-b46d-673e64d130bc",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00104,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.0013,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00498
+   },
+   "input_tokens": 4702,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4146,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 521,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5223
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Short answer",
+  "Highway 76 entertainment strip",
+  "Table Rock Lake and Hollister",
+  "Big Cedar Lodge",
+  "Westgate Branson Woods Resort and Cabins",
+  "Grand Country Waterpark Resort",
+  "Still Waters Resort",
+  "My default pick",
+  "Table Rock Lake. It",
+  "Lake Resort Spa",
+  "Convention Center",
+  "Chateau on the Lake",
+  "Table Rock",
+  "Highway",
+  "Lake Resort",
+  "Hollister",
+  "Big Cedar",
+  "Near Table Rock Lake",
+  "Chateau on the Lake Resort Spa",
+  "Grand Country",
+  "Still Waters",
+  "Chateau on the Lake Resort",
+  "Westgate Branson Woods",
+  "Westgate Branson Woods Resort"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "d9e72f14c717cfe32a19f61ec6e06809856a909ad4a51a5270b111ff60827b49",
+ "answer_chars": 2075,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "7c9d82c83077eac86d2e2159406912c58d2af4542c332ed71750dda7057287bd",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

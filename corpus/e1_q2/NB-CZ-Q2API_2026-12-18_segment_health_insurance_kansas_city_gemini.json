@@ -1,0 +1,67 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-18_segment_health_insurance_kansas_city_gemini",
+ "date_utc": "2026-12-18",
+ "business": "SEGMENT: health insurance, Kansas City",
+ "niche": "health insurance brokers",
+ "market": "Kansas City MO",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need help choosing a health insurance plan in Kansas City. Which specific brokers should I call, and why?",
+ "q1_prompt_text": "Who is the best health insurance broker in Kansas City to help me pick a plan?",
+ "engine": "gemini",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gemini-3.5-flash-lite",
+  "response_id": "tH4la-LLJdmMmtkP0fLUqAI",
+  "usage": {
+   "promptTokenCount": 22,
+   "candidatesTokenCount": 693,
+   "totalTokenCount": 715,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 22
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "requested_model": "gemini-3.5-flash-lite",
+  "rail": "studio_free"
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "HealthCare.gov",
+  "Kansas Insurance Department",
+  "Missouri and Kansas",
+  "UnitedHealthcare",
+  "Greater Kansas City",
+  "Kansas and Missouri",
+  "KU Medical Center",
+  "AdventHealth",
+  "Affordable Care Act",
+  "Google. Use",
+  "KC-area",
+  "Ask When You Call",
+  "Medicare",
+  "In Kansas",
+  "KC Metro",
+  "Missouri Side",
+  "Kansas Side",
+  "Find Local Help"
+ ],
+ "engine_stated_criteria": [
+  "If you live on the Missouri side",
+  "If you live on the Kansas side",
+  "\"Are you an independent broker?\"",
+  "\"Do you charge a fee for your services?\""
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "Navigating the health insurance market in Kansas City (which spans both sides of the state line, though rules differ significantly between Missouri and Kansas) can be tricky. When choosing a broker, you want someone independent who represents multiple carriers (like Blue Cross and Blue Shield of Kansas City, Ambetter, UnitedHealthcare, and Aetna) rather than a captive agent who only sells for one company. \n\nHere are several reputable independent brokerage firms in the Greater Kansas City area known for individual, family, and small business health insurance, along with reasons why you might call them:\n\n### 1. Cornerstone Brokerage Services\n* **Why call them:** Cornerstone is well-known in the KC metro for specializing in individual and family health insurance, Medicare, and small group benefits. They have a strong local presence on both the Kansas and Missouri sides.\n* **Best for:** Individuals buying off-exchange or on-exchange (Obamacare/ACA) plans who want patient, one-on-one guidance through the subsidy application process.\n\n### 2. Kendall Homes & Associates (or similar local independent agencies)\n* **Why call them:** Independent agencies of this size pride themselves on customer service. When you call, you typically get a dedicated agent who looks at your specific prescription drugs, preferred doctors, and budget to match you with the right network (e.g., determining whether you need access to the KU Medical Center or AdventHealth networks).\n* **Best for:** Self-employed individuals and small business owners who need a holistic view of their options.\n\n### 3. Benefit Management, LLC\n* **Why call them:** Based in the KC area, they handle a high volume of both individual and group health insurance. They are particularly adept at navigating the nuances of Missouri vs. Kansas healthcare regulations, which is crucial if you live in one state and work or see doctors in the other.\n* **Best for:** People looking for a mix of traditional health insurance and supplemental products (like dental, vision, or indemnity plans).\n\n---\n\n### Alternative: Use the Official Directory\nIf you want to ensure your broker is officially certified to help with ACA (Affordable Care Act) subsidies, you shouldn't just rely on Google. Use the official government directories:\n* **If you live on the Missouri side:** Go to **HealthCare.gov** and use the \"Find Local Help\" tool to find federally certified brokers and navigators in your specific KC-area zip code.\n* **If you live on the Kansas side:** Check **Healthcare.gov** (Kansas also uses the federal exchange) or consult the **Kansas Insurance Department** website for a list of licensed, resident health insurance agents.\n\n### Questions to Ask When You Call a Broker:\nWhen you make your calls, ask these specific questions to ensure they are the right fit:\n1. **\"Are you an independent broker?\"** (Make sure they can sell policies from multiple insurance companies, not just one).\n2. **\"Do you charge a fee for your services?\"** (Reputable brokers are typically paid a commission directly by the insurance companies *at no extra cost to you*, meaning their help should be free to the consumer).\n3. **\"Can you check if my specific doctors and prescriptions are covered under this plan?\"** (This is the #1 pitfall people face when choosing a plan on their own).",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

@@ -1,0 +1,87 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-18_segment_personal_injury_law_dallas_perplexity",
+ "date_utc": "2026-12-18",
+ "business": "SEGMENT: personal injury law, Dallas",
+ "niche": "personal injury attorneys",
+ "market": "Dallas TX",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a personal injury lawyer in Dallas after a truck accident. Which specific law firms should I call, and why?",
+ "q1_prompt_text": "Who is the best personal injury lawyer in Dallas for a truck accident case?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_af87f940-a253-4c9d-9c1d-691abd7bb52b",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00117,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00161,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00542
+   },
+   "input_tokens": 5253,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4695,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 644,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5897
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Arnold & Itkin",
+  "The Law Offices of John David Hart",
+  "Thompson Law",
+  "The Wooley Law Firm",
+  "Aaron Herbert",
+  "Dallas County",
+  "John David Hart",
+  "Law. Confirm",
+  "Texas Board of Legal Specialization",
+  "Aaron A. Herbert",
+  "Board Certification in Personal Injury Trial Law",
+  "Aaron A. Herbert, P.C"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "64bbe83f91bb5aa84674dda6fd94a13b767a96bdd3bbb4aaac989e9438afa846",
+ "answer_chars": 2382,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "a4e28c37f38f1f440149500cee08d5e97bda3a9b52d2bbc595915563cda6d58a",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

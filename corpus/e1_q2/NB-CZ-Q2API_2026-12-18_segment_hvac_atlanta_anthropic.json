@@ -1,0 +1,44 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-18_segment_hvac_atlanta_anthropic",
+ "date_utc": "2026-12-18",
+ "business": "SEGMENT: HVAC, Atlanta",
+ "niche": "hvac repair and replacement",
+ "market": "Atlanta GA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a new air conditioner installed in Atlanta. Which specific HVAC companies should I call, and why?",
+ "q1_prompt_text": "Who is the best HVAC company in Atlanta to replace my air conditioner?",
+ "engine": "anthropic",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "anthropic.claude-haiku-4-5-20251001-v1:0",
+  "response_id": "msg_bdrk_z3xz2lomawpdoudbev33hclbqz6pqldjnrj6fhtycn6tkkc6kgsq",
+  "usage": {
+   "input_tokens": 31,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 285,
+   "service_tier": "standard"
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Georgia HVAC License Board",
+  "EPA-certified",
+  "Georgia HVAC"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "I'd suggest starting with these approaches rather than specific company names:\n\n**How to find reliable options:**\n- Check Google Reviews and Yelp filtered for recent ratings (look for 4.5+ stars with many reviews)\n- Ask neighbors or your realtor for recommendations\n- Contact your utility company—many offer contractor lists\n- Verify any company is licensed (Georgia HVAC License Board) and insured\n\n**What to compare:**\n- Get 3+ quotes before deciding\n- Check if they're EPA-certified for refrigerant handling\n- Ask about warranties (equipment + labor)\n- Confirm they'll handle permitting if needed\n- Look for transparent pricing (not just hourly rates)\n\n**Red flags to avoid:**\n- Pressure to decide immediately\n- Quotes that are drastically lower than others\n- No written warranty\n- Unlicensed or uninsured\n\n**Questions to ask:**\n- How long have they been in business?\n- Do they offer maintenance plans?\n- What's their response time for service calls?\n\nAtlanta's heat means this is important, but rushing into the first company you call often costs more. The 30 minutes spent comparing usually saves money and headaches.\n\nWould you like tips on what size unit you might need, or questions to ask during quotes?",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

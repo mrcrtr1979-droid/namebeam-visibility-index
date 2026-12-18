@@ -1,0 +1,84 @@
+{
+ "check_id": "NB-CZ-API_2026-12-18_segment_orthodontists_columbus_perplexity",
+ "date_utc": "2026-12-18",
+ "business": "SEGMENT: orthodontists, Columbus",
+ "niche": "orthodontists",
+ "market": "Columbus OH",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best orthodontist in Columbus Ohio for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_a8fce7ba-8ead-4216-b6a7-4d5924f0f62a",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00118,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00105,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00487
+   },
+   "input_tokens": 5276,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4728,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 419,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5695
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Wade Orthodontics",
+  "Polaris Orthodontic Center",
+  "Hrabowy Orthodontics",
+  "Carmen Orthodontics",
+  "Invisalign",
+  "Practice",
+  "Columbus and Grove City",
+  "East Main Street",
+  "American Association of Orthodontists",
+  "Dr. Amin Mason",
+  "Dr. Andrew Wade",
+  "Grove City"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "a900922500b5327d30b059dcb4c6014f18f740926a279ed0ba9bd7b71e0ba884",
+ "answer_chars": 1425,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "6dd2a5ebf0c259a47f740d13fbc09fef2148c9ef3304cde2342754fc3ac5d48a",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

@@ -1,0 +1,103 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-18_segment_roofing_miami_perplexity",
+ "date_utc": "2026-12-18",
+ "business": "SEGMENT: roofing, Miami",
+ "niche": "residential roofing",
+ "market": "Miami FL",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a hurricane-rated roof replacement in Miami. Which specific roofing companies should I call, and why?",
+ "q1_prompt_text": "Who is the best roofing company in Miami for hurricane-rated roof replacement?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_9fd1bd5a-47ba-4f8e-91e1-14ee7ccba162",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00115,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00172,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00551
+   },
+   "input_tokens": 5135,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4580,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 688,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5823
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Istueta Roofing",
+  "CCC054759",
+  "T&S Roofing Systems",
+  "CCC1326032",
+  "Perkins Roofing",
+  "CCC1331944",
+  "Art’s Roofing & Construction",
+  "CCC1333598",
+  "Miami-Dade High-Velocity Hurricane Zone",
+  "South Florida",
+  "Miami-Dade HVHZ",
+  "Miami-Dade and Broward",
+  "Miami-Dade Notice of Acceptance",
+  "Florida Product Approval",
+  "Miami-Dade",
+  "Notice of Acceptance",
+  "Notice of Acceptance (NOA)",
+  "Dade Notice of Acceptance",
+  "Velocity Hurricane Zone",
+  "High-Velocity Hurricane Zone",
+  "High-Velocity Hurricane Zone (HVHZ)",
+  "Miami-Dade Notice of Acceptance (NOA)",
+  "Product Approval",
+  "HVHZ",
+  "Dade HVHZ",
+  "Miami-Dade High-Velocity Hurricane Zone (HVHZ)"
+ ],
+ "engine_stated_criteria": [
+  "complete installed assembly and its approved installation details"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "01852fee5f615eea7fee93ba29e9a4bb68e1469ef2e0d310ad630ec053a16a5a",
+ "answer_chars": 2601,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "52763423eefdab3919d607262f71d84368412a81af55220f6ae3940dda53f8ba",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

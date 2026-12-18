@@ -1,0 +1,62 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-18_segment_tanning_salons_charlotte_openai",
+ "date_utc": "2026-12-18",
+ "business": "SEGMENT: tanning salons, Charlotte",
+ "niche": "tanning salons",
+ "market": "Charlotte NC",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I want to try a tanning salon in Charlotte. Which specific salons should I call, and why?",
+ "q1_prompt_text": "What is the best tanning salon in Charlotte NC?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EwWiCvdTvvGrQWeUyFeQiKOyDtOdO",
+  "usage": {
+   "prompt_tokens": 26,
+   "completion_tokens": 1040,
+   "total_tokens": 1066,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 512,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "UV-bed tanning",
+  "SUGARED + BRONZED — Charlotte",
+  "Ask specifically",
+  "Sun Tan City — Charlotte-area locations",
+  "UV beds",
+  "UV-bed",
+  "SUGARED",
+  "BRONZED",
+  "Palm Beach Tan",
+  "SouthPark",
+  "Ballantyne",
+  "University-area Charlotte",
+  "Sun Tan City",
+  "South End",
+  "NoDa",
+  "University City"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "If you mean **UV-bed tanning**, I’d strongly steer you toward a **spray tan instead**: UV tanning is not considered safe and increases skin-cancer and premature-aging risk. If you still want to compare salons, call places that offer both options so you can choose a spray/airbrush service rather than being pushed into a bed.\n\nIn Charlotte, I’d start with:\n\n1. **SUGARED + BRONZED — Charlotte**\n   - **Why call:** Their focus is airbrush/spray tanning rather than UV beds, which is the lower-risk way to get the look. Ask whether they offer a custom airbrush tan versus an automated booth, the expected development time, and how long it typically lasts.\n\n2. **Palm Beach Tan — SouthPark / Ballantyne / University-area Charlotte locations**\n   - **Why call:** Multiple local locations and generally a broad menu—spray booths, custom spray options, and UV equipment. That makes them useful for comparing pricing and getting a spray tan conveniently near your neighborhood.\n   - **Ask specifically:** whether the location has **custom airbrush tanning**, what spray solution they use, and whether memberships have cancellation fees or minimum terms.\n\n3. **Sun Tan City — Charlotte-area locations**\n   - **Why call:** Another larger chain where you can compare booth spray tans, appointment availability, package pricing, and sanitation practices against Palm Beach Tan.\n   - **Ask specifically:** whether they offer a “rapid” spray solution, whether the booth is cleaned between clients, and the total cost including upgrades/add-ons.\n\nWhen you call, use this quick script:\n\n> “I’m looking for a natural-looking spray tan, preferably custom airbrush or a clear rapid-developing option. Do you offer that at this location? What is the all-in price, how long does it take to develop, and what prep and aftercare do you recommend?”\n\nA few signs of a good salon:\n- They clearly explain prep, aftercare, and possible uneven fading.\n- They have a straightforward sanitation process.\n- They do not make misleading “safe tanning” claims about UV beds.\n- They can tell you the difference between regular, rapid, clear, and custom-airbrush solutions.\n- They are transparent about membership cancellation and automatic billing.\n\nIf you tell me what part of Charlotte you’re in—South End, NoDa, SouthPark, Ballantyne, University City, etc.—and whether you want **spray only** or are specifically looking for **UV beds**, I can narrow this to the closest few options.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}
