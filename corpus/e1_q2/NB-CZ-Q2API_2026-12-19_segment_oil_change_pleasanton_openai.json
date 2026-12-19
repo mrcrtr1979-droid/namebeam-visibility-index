@@ -1,0 +1,65 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-19_segment_oil_change_pleasanton_openai",
+ "date_utc": "2026-12-19",
+ "business": "SEGMENT: oil change, Pleasanton",
+ "niche": "oil change shops",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My car needs an oil change in Pleasanton. Which specific oil change shops should I call, and why?",
+ "q1_prompt_text": "Where is the best place to get an oil change in Pleasanton CA?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EwsUP491CSIX896ChbZ41cjJ0J9yg",
+  "usage": {
+   "prompt_tokens": 28,
+   "completion_tokens": 1357,
+   "total_tokens": 1385,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 512,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Oil Changers — Pleasanton",
+  "Valvoline Instant Oil Change — Dublin/Pleasanton area",
+  "Midas — Pleasanton",
+  "Firestone Complete Auto Care — Pleasanton",
+  "Downside",
+  "Normal Toyota/Honda/Mazda/Ford/Hyundai/Kia/Nissan",
+  "Oil Changers",
+  "Valvoline",
+  "Midas",
+  "Firestone",
+  "Valvoline Instant Oil Change",
+  "Dublin",
+  "Whether",
+  "European",
+  "Firestone Complete Auto Care",
+  "Normal Toyota"
+ ],
+ "engine_stated_criteria": [
+  "Your brand’s dealership service department — Pleasanton/Dublin area",
+  "Older or higher-mileage car, or you have any concern beyond oil"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For a straightforward oil change in/near Pleasanton, I’d call these in this order:\n\n1. **Oil Changers — Pleasanton**\n   - **Why call:** Usually the best fit for a fast, routine oil-and-filter change. They generally specialize in quick service, offer conventional/blend/full-synthetic options, and can often take walk-ins.\n   - **Best for:** Mainstream cars needing routine maintenance and drivers who value speed.\n   - **Ask:** “What is the out-the-door price for my year/make/model using the factory-required oil specification and filter?”\n\n2. **Valvoline Instant Oil Change — Dublin/Pleasanton area**\n   - **Why call:** A good quick-lube alternative, especially if you want to stay in the car and avoid an appointment. Their process is standardized, which can make pricing and service more predictable.\n   - **Best for:** Busy schedules, newer vehicles, and standard synthetic-oil services.\n   - **Ask:** Whether they have your required oil viscosity/specification in stock—important for turbocharged, European, hybrid, and newer vehicles.\n\n3. **Midas — Pleasanton**\n   - **Why call:** Better choice than a pure quick-lube shop if you also want someone to look for leaks, worn brakes, tire issues, or overdue maintenance while the car is in.\n   - **Best for:** Cars with higher mileage, an oil warning light, drips on the driveway, noises, or a need for a more complete inspection.\n   - **Ask:** Whether the quoted oil-change price includes the filter, labor, shop supplies, disposal, and a multipoint inspection.\n\n4. **Firestone Complete Auto Care — Pleasanton**\n   - **Why call:** Useful if you want an appointment, service records, tire/brake checks, or possible follow-up repair work in the same visit.\n   - **Best for:** Combining the oil change with a tire rotation, alignment check, battery test, or brake inspection.\n   - **Ask:** Whether they use the manufacturer-required oil spec—not merely the right viscosity.\n\n5. **Your brand’s dealership service department — Pleasanton/Dublin area**\n   - **Why call:** Often worth it for a newer car under warranty, a leased vehicle, or anything requiring a specific manufacturer approval—such as many BMW, Mercedes-Benz, Audi/VW, Subaru turbo, diesel, or hybrid vehicles.\n   - **Best for:** Warranty/lease compliance, factory software reminders, OEM filters, and vehicles with special oil requirements.\n   - **Downside:** Usually more expensive and slower than Oil Changers or Valvoline.\n\n### My practical recommendation\n- **Normal Toyota/Honda/Mazda/Ford/Hyundai/Kia/Nissan:** Call **Oil Changers** and **Valvoline** first; choose the one that confirms the correct oil and gives the best all-in price/time.\n- **Older or higher-mileage car, or you have any concern beyond oil:** Call **Midas** or **Firestone**.\n- **European luxury, turbo, diesel, hybrid, leased, or under warranty:** Call the **dealer** first, or a well-reviewed independent shop that explicitly handles your brand.\n\n### What to say when you call\nGive them:\n- Year, make, model, engine size/trim\n- Current mileage\n- Whether you want conventional, synthetic blend, or full synthetic—though the owner’s manual may require full synthetic\n- Whether you need a tire rotation too\n\nThen ask these five questions:\n\n1. “What is the **out-the-door total**, including filter, tax, disposal, and shop fees?”\n2. “Will you use oil meeting my car’s **factory specification**, not just the viscosity?”\n3. “What filter brand do you use?”\n4. “Do I need an appointment, and how long will it take?”\n5. “Will you reset the maintenance reminder and check for leaks afterward?”\n\nAvoid authorizing flushes, additives, air filters, or other upsells unless they can show they are due by your owner’s manual or you already know you need them.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

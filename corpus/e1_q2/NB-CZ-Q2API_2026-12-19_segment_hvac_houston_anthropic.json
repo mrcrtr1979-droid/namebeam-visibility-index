@@ -1,0 +1,44 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-19_segment_hvac_houston_anthropic",
+ "date_utc": "2026-12-19",
+ "business": "SEGMENT: HVAC, Houston",
+ "niche": "hvac repair and replacement",
+ "market": "Houston TX",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My AC needs repair in Houston. Which specific HVAC companies should I call, and why?",
+ "q1_prompt_text": "Who is the best HVAC company in Houston for AC repair?",
+ "engine": "anthropic",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "anthropic.claude-haiku-4-5-20251001-v1:0",
+  "response_id": "msg_bdrk_ayqawgt5wggn3rhpm6twlvtvouscpt4ewiwe2yjcrfzmjid5yjua",
+  "usage": {
+   "input_tokens": 27,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 274,
+   "service_tier": "standard"
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Quick wins",
+  "Texas HVAC",
+  "AC repair"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "I'd recommend getting quotes from several companies rather than relying on my suggestions, since I can't verify current quality or pricing. Here's a better approach:\n\n**How to find reliable options:**\n- Check Google Reviews and BBB ratings (look for 4.5+ stars, recent reviews)\n- Ask neighbors/friends for referrals\n- Verify licensing through Texas HVAC licensing board\n- Confirm they're insured and bonded\n\n**What to compare:**\n- Same-day/emergency availability (important in Houston heat)\n- Upfront pricing before work begins\n- Warranty on parts and labor\n- Whether they diagnose before quoting repairs\n\n**Red flags to avoid:**\n- Pressure to replace rather than repair\n- Vague pricing\n- No written estimate\n- Unlicensed technicians\n\n**Quick wins:**\n- Call 3-4 companies for estimates\n- Ask if they offer maintenance plans (can prevent future issues)\n- Check if they're familiar with Houston's humidity challenges\n\nSince AC repair needs vary widely, getting multiple quotes will give you better insight into what's actually wrong and fair pricing in your area right now.\n\nIs your AC completely out, or having specific issues? That might help you prioritize urgency.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

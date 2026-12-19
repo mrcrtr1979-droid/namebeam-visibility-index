@@ -1,0 +1,49 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-19_segment_short_term_rental_nashville_anthropic",
+ "date_utc": "2026-12-19",
+ "business": "SEGMENT: short-term rental, Nashville",
+ "niche": "short-term rental / Airbnb",
+ "market": "Nashville TN",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a vacation rental in Nashville for a family of four. Which specific rental companies should I call, and why?",
+ "q1_prompt_text": "What is the best Airbnb or short term rental to book in Nashville for a family of four?",
+ "engine": "anthropic",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "anthropic.claude-haiku-4-5-20251001-v1:0",
+  "response_id": "msg_bdrk_5yujzntkaaqc5oidrg23w25oryvm2ps7gsmkizyi25l5455fmt6q",
+  "usage": {
+   "input_tokens": 31,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 265,
+   "service_tier": "standard"
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Major listing sites",
+  "Airbnb",
+  "VRBO",
+  "Booking.com",
+  "A practical tip",
+  "Gulch",
+  "The Gulch",
+  "Filter by"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "I'd suggest starting with these platforms rather than individual companies:\n\n**Major listing sites:**\n- **Airbnb** - largest selection, good filters for family needs (kitchens, multiple bedrooms, kid-friendly)\n- **VRBO** - strong in Nashville, often longer-term friendly\n- **Booking.com** - competitive pricing, reliable reviews\n\n**Why these over calling individual companies:**\n- You can compare multiple properties at once\n- Filter by your specific needs (bedrooms, pet-friendly, proximity to attractions)\n- Read verified guest reviews\n- See exact pricing upfront\n- Book instantly\n\n**When searching, prioritize:**\n- Properties with full kitchens (saves money on meals)\n- Multiple bathrooms for a family of four\n- Locations near Broadway/The Gulch if you want walkability, or quieter neighborhoods if you prefer peace\n- Host response time and ratings\n\n**A practical tip:** Call the property owner *after* narrowing choices—you might negotiate better rates for week-long stays or ask questions about family-friendly amenities that aren't listed.\n\nWhat's your budget range and travel dates? That would help me suggest which neighborhoods might work best for your family.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

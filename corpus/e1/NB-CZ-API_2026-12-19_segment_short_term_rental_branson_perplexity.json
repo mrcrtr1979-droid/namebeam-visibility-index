@@ -1,0 +1,104 @@
+{
+ "check_id": "NB-CZ-API_2026-12-19_segment_short_term_rental_branson_perplexity",
+ "date_utc": "2026-12-19",
+ "business": "SEGMENT: short-term rental, Branson",
+ "niche": "short-term rental / Airbnb",
+ "market": "Branson MO",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Where should I stay in Branson Missouri, an Airbnb or a hotel, and which specific places are best?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_b59ab1ad-0bc0-4649-ab04-407befdf586b",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00114,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00144,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00522
+   },
+   "input_tokens": 5099,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4543,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 576,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5675
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Short answer",
+  "The 76 Strip / Theater District",
+  "Branson Landing / downtown",
+  "Table Rock Lake / Indian Point",
+  "Big Cedar Lodge area",
+  "Hotels and resorts",
+  "Hilton Promenade at Branson Landing",
+  "Big Cedar Lodge",
+  "Grand Country Waterpark Resort",
+  "Still Waters Resort",
+  "Vacation rentals",
+  "Hilton Promenade",
+  "Chateau on the Lake",
+  "Theater District",
+  "Indian Point",
+  "Lake Resort",
+  "Convention Center",
+  "Table Rock",
+  "Landing",
+  "The Strip",
+  "Big Cedar",
+  "Near Table Rock Lake",
+  "Grand Country",
+  "Near the Strip",
+  "Still Waters",
+  "Chateau on the Lake Resort",
+  "Convenient",
+  "Near Branson Landing",
+  "Main Strip",
+  "My practical recommendation"
+ ],
+ "engine_stated_criteria": [
+  "hotel for a short trip or if you want convenience"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "6d13aa0c98d51f49c8a2b33367a268c37806b4a5fff698414548adf0869a7393",
+ "answer_chars": 2152,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "713c888ca891197c2daab4e93b057c6ec0deac102e57cb7cf10262f87bf9d46e",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}
