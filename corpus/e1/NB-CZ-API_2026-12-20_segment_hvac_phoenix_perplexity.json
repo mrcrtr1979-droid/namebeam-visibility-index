@@ -1,0 +1,80 @@
+{
+ "check_id": "NB-CZ-API_2026-12-20_segment_hvac_phoenix_perplexity",
+ "date_utc": "2026-12-20",
+ "business": "SEGMENT: HVAC, Phoenix",
+ "niche": "hvac repair and replacement",
+ "market": "Phoenix AZ",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best HVAC company in Phoenix to fix my air conditioning?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_54cec3d1-49b7-42a9-a457-43f4c99fdf2e",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.0012,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00072,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00456
+   },
+   "input_tokens": 5368,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4820,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 287,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5655
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Hobaica Services",
+  "Day & Night",
+  "Arizona HVAC",
+  "Day",
+  "Night",
+  "AZRoc",
+  "Registrar of Contractors",
+  "Arizona Registrar of Contractors"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "3c855e529850b7d6662b14ac47910d17b7879bb8894e5a49d65b93ccff516a0b",
+ "answer_chars": 886,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "5a0f1f5c99b864947af98da4d1db84767ff306f50a5fb996bf70b687f91b6be4",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

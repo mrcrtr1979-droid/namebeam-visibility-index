@@ -1,0 +1,81 @@
+{
+ "check_id": "NB-CZ-API_2026-12-20_segment_mortgage_lenders_st_louis_perplexity",
+ "date_utc": "2026-12-20",
+ "business": "SEGMENT: mortgage lenders, St. Louis",
+ "niche": "mortgage lenders",
+ "market": "St. Louis MO",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best mortgage lender in St. Louis MO for a home purchase loan?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_3ce18041-698d-4226-8338-1dea81012544",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00239,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00085,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00588
+   },
+   "input_tokens": 10103,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 9552,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 340,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 10443
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "FCB Banks",
+  "Midwest BankCentre",
+  "Gershman Mortgage",
+  "Flat Branch Home Loans",
+  "Loan Estimates",
+  "Gershman Mortgage and Midwest BankCentre",
+  "Safe Rate",
+  "Missouri Housing Development Commission",
+  "Flat Branch"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "d9a4b73811ff4b0028f09f6789b25be711c37cbcdb9d624525410f394c13baf8",
+ "answer_chars": 1217,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "efb0d92abeb63f60232323f8530e1dbe054116481e200c1903fdb5c06bacc450",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

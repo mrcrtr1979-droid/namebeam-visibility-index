@@ -1,0 +1,64 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-20_segment_hvac_atlanta_openai",
+ "date_utc": "2026-12-20",
+ "business": "SEGMENT: HVAC, Atlanta",
+ "niche": "hvac repair and replacement",
+ "market": "Atlanta GA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a new air conditioner installed in Atlanta. Which specific HVAC companies should I call, and why?",
+ "q1_prompt_text": "Who is the best HVAC company in Atlanta to replace my air conditioner?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-ExF2bIIRs5uAVRAcqYQBnnLxQFmCm",
+  "usage": {
+   "prompt_tokens": 27,
+   "completion_tokens": 1087,
+   "total_tokens": 1114,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 372,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "PV Heating & Air",
+  "Manual J load calculation",
+  "Conditioned Air Systems",
+  "Moncrief Heating & Air Conditioning",
+  "R. S. Andrews",
+  "Coolray",
+  "Moncrief",
+  "Conditioned Air Contractor",
+  "PV Heating",
+  "Air",
+  "Atlanta-area HVAC",
+  "Moncrief Heating",
+  "Air Conditioning",
+  "Moncrief Heating & Air",
+  "Conditioned Air",
+  "Long-established Atlanta",
+  "HVAC Contractor",
+  "Total installed price"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For an Atlanta replacement, I’d call **at least 3 of these 5** and compare *like-for-like* proposals—not just the bottom-line price:\n\n1. **PV Heating & Air**  \n   **Why call:** Strong choice if you want a more technical, home-performance-oriented evaluation rather than a quick “same size as the old unit” swap. Ask them for a **Manual J load calculation** and ductwork assessment, especially if your home has hot upstairs rooms, humidity issues, or uneven temperatures.\n\n2. **Conditioned Air Systems**  \n   **Why call:** A long-established Atlanta-area HVAC contractor with broad installation and service capacity. Good company to include as a conventional full-service bid, particularly for a complete AC/furnace or heat-pump system replacement.\n\n3. **Moncrief Heating & Air Conditioning**  \n   **Why call:** Another established Atlanta name worth using for a comparison bid. They are a sensible option if you value a company with a larger service organization and ongoing maintenance availability after installation.\n\n4. **R. S. Andrews**  \n   **Why call:** Large metro-Atlanta provider with substantial scheduling capacity and financing/service-plan options. Include them if speed, broad service coverage, and a recognizable larger contractor matter to you. Their proposal may be useful as a benchmark, though you should still compare scope carefully because larger firms can price differently from smaller specialists.\n\n5. **Coolray**  \n   **Why call:** A major local residential HVAC provider with extensive installation volume and generally broad availability. Useful for a fast quote and for comparing equipment, labor warranty, financing, and maintenance-plan offerings against the others.\n\n### My practical shortlist\nIf I were making the calls, I’d start with:\n\n- **PV Heating & Air** — technical/design-focused comparison  \n- **Conditioned Air Systems** — established full-service comparison  \n- **Moncrief** *or* **R. S. Andrews** — larger-company comparison  \n\nThat mix gives you a better chance of seeing whether everyone agrees on the correct system size and scope.\n\n### What to require from every bidder\nDo not accept a quote that only says “replace 3-ton AC.” Ask each company for:\n\n- A **Manual J load calculation** or a clear written explanation of how they sized the system  \n- Exact **manufacturer, model numbers, SEER2 rating, and refrigerant**  \n- Whether they recommend an **air conditioner plus furnace** or a **heat pump**; in Atlanta, a heat pump can be worth comparing because winters are relatively mild  \n- Whether the existing **ducts, return-air path, thermostat wiring, drain line, pad, electrical disconnect, and breaker** are adequate  \n- Confirmation that they will pull the required **permit** and arrange inspection  \n- Equipment warranty, **labor warranty**, and who handles warranty claims  \n- Total installed price broken out enough to identify extras: duct changes, electrical work, crane/access issues, thermostat, haul-away, permit, etc.\n\n### One important Atlanta-specific point\nAtlanta’s humidity makes correct sizing especially important. An oversized system can cool quickly but run short cycles, leaving the house clammy and reducing comfort. A contractor who takes measurements and discusses airflow/duct returns is usually giving you a more useful proposal than one who simply matches the old unit’s tonnage.\n\nBefore signing, verify the installer’s current Georgia **Conditioned Air Contractor** license and recent local reviews, since ownership, technicians, and service quality can change over time.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

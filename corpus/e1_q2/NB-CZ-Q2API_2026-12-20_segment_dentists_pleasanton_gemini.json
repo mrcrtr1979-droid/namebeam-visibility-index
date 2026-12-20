@@ -1,0 +1,58 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-20_segment_dentists_pleasanton_gemini",
+ "date_utc": "2026-12-20",
+ "business": "SEGMENT: dentists, Pleasanton",
+ "niche": "dentists",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a checkup and cleaning in Pleasanton. Which specific dental practices should I call, and why?",
+ "q1_prompt_text": "Who is the best dentist in Pleasanton CA for a checkup and cleaning?",
+ "engine": "gemini",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gemini-3.5-flash-lite",
+  "response_id": "dRIoa8mjM9eJ0PEPm__GkAk",
+  "usage": {
+   "promptTokenCount": 22,
+   "candidatesTokenCount": 547,
+   "totalTokenCount": 569,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 22
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "requested_model": "gemini-3.5-flash-lite",
+  "rail": "studio_free"
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Pleasanton Dental Studio",
+  "Artistic Smiles Dental (Dr. Reza Baharloo)",
+  "Pleasanton Green Dental",
+  "High-Tech Experience",
+  "Patients",
+  "Dental Anxiety",
+  "Artistic Smiles Dental",
+  "Dr. Reza Baharloo",
+  "Dr. Baharloo",
+  "Preventive Care",
+  "Next Steps When You Call"
+ ],
+ "engine_stated_criteria": [
+  "\"Are you currently accepting my specific dental insurance plan?\"",
+  "\"What is your current wait time for a routine cleaning and exam?\""
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "To give you the most tailored recommendations, it helps to know a few things about your preferences: Do you have dental insurance (and if so, which carrier), do you have any dental anxiety, or are you looking for a specific vibe (like a high-tech modern office or a family-friendly practice)? \n\nThat said, Pleasanton has several highly-rated dental practices known for routine checkups and cleanings. Here are specific practices in Pleasanton you should consider calling, categorized by what they do best:\n\n### 1. For a Modern, High-Tech Experience\n*   **Pleasanton Dental Studio**\n    *   **Why call them:** They are frequently praised for utilizing state-of-the-art technology, which makes checkups faster, more thorough, and more comfortable. Patients routinely highlight the clean, modern facility and the thoroughness of the hygienists during cleanings.\n    *   **Best for:** Patients who appreciate digital x-rays, modern amenities, and a sleek office environment.\n\n### 2. For Gentle Care & Dental Anxiety\n*   **Artistic Smiles Dental (Dr. Reza Baharloo)**\n    *   **Why call them:** Dr. Baharloo and the team are widely recognized for their gentle chairside manner, making it a great option if you tend to feel nervous about dental visits. Reviews frequently mention the staff taking their time to explain procedures and checkup findings without making patients feel rushed.\n    *   **Best for:** Nervous patients, families, and those who want a personalized, reassuring environment.\n\n### 3. For Comprehensive Family & Preventive Care\n*   **Pleasanton Green Dental**\n    *   **Why call them:** Known for an eco-friendly approach and a holistic view of oral health, this practice focuses heavily on preventive care (routine cleanings and exams). They are very organized with scheduling, transparent about pricing and insurance, and great at keeping patients on a regular 6-month recall schedule.\n    *   **Best for:** Families and individuals looking for a reliable, straightforward, and welcoming neighborhood dentist.\n\n---\n\n### Next Steps When You Call:\nBefore booking, I recommend asking these quick questions to ensure they are the right fit:\n1.  **\"Are you currently accepting my specific dental insurance plan?\"** (Even if they \"take\" your insurance, ask if they are in-network to maximize your coverage for preventive care, which is often 100% covered).\n2.  **\"What is your current wait time for a routine cleaning and exam?\"** (Some busy practices might be booked out a few weeks for hygiene appointments).",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

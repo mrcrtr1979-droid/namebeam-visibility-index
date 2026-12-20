@@ -1,0 +1,67 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-20_segment_orthodontists_dallas_openai",
+ "date_utc": "2026-12-20",
+ "business": "SEGMENT: orthodontists, Dallas",
+ "niche": "orthodontists",
+ "market": "Dallas TX",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need braces or Invisalign in Dallas. Which specific orthodontists should I call, and why?",
+ "q1_prompt_text": "Who is the best orthodontist in Dallas for braces or Invisalign?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-ExFAHjbCj8Tlvj8QLS0MG4BY2qXdH",
+  "usage": {
+   "prompt_tokens": 25,
+   "completion_tokens": 2216,
+   "total_tokens": 2241,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1535,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "American Board of Orthodontics (ABO) Diplomates",
+  "American Association of Orthodontists",
+  "American Board of Orthodontics",
+  "One ABO-board-certified",
+  "Invisalign",
+  "One",
+  "X-rays",
+  "Invisalign. Is",
+  "Platinum Provider",
+  "Dallas ZIP",
+  "Diamond",
+  "American Board of Orthodontics (ABO)",
+  "Board Certification",
+  "Platinum",
+  "American Association of Orthodontists (AAO)"
+ ],
+ "engine_stated_criteria": [
+  "One ABO-board-certified orthodontist near your home/work",
+  "Would you recommend braces or Invisalign for my bite—and why?",
+  "How many months is treatment likely to take?",
+  "What is the total fee, including retainers and any Invisalign refinement trays?",
+  "Invisalign “Diamond/Platinum Provider” status is not a quality certification"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "I’d start by calling **3 orthodontic specialists for in-person consultations**—not just an Invisalign-selling general dentist. For Dallas, use the **American Association of Orthodontists (AAO) “Find an Orthodontist”** directory and prioritize doctors who are also **American Board of Orthodontics (ABO) Diplomates**. Those are the most reliable current directories for confirming that the person is an actual orthodontist and remains licensed/active.\n\nI don’t have live access to verify which individual Dallas orthodontists are currently practicing, taking new patients, or in-network with your plan, so I don’t want to give you a stale or misidentified name. But this is the exact shortlist I’d build:\n\n1. **One ABO-board-certified orthodontist near your home/work**\n   - Why: Board certification is an extra voluntary credential beyond orthodontic residency.\n   - Best for: complex crowding, bite problems, jaw asymmetry, relapse after prior braces, or if you want a second opinion before Invisalign.\n\n2. **One independent orthodontic practice that offers both braces and Invisalign**\n   - Why: You want a doctor who can recommend braces if they are clinically better—not a practice financially or operationally committed to one product.\n   - Best for: adults deciding between clear aligners and braces.\n\n3. **One office that is in-network with your dental/orthodontic insurance or offers transparent financing**\n   - Why: The clinical result matters most, but total cost can differ substantially once insurance, retainers, refinements, scans, X-rays, broken-bracket visits, and post-treatment follow-up are included.\n\nWhen you call, ask for a consultation with the **orthodontist personally**, and use this script:\n\n> “I’m considering braces versus Invisalign. Is the treating doctor a licensed orthodontist who completed an orthodontic residency? Will the orthodontist—not just staff—evaluate me and make the treatment plan? Is the quoted fee all-inclusive, including retainers, refinements, scans/X-rays, and emergency visits?”\n\nAt the consultation, ask these five questions:\n\n- **Would you recommend braces or Invisalign for my bite—and why?**\n- **What problem would Invisalign handle less predictably in my case?**\n- **How many months is treatment likely to take?**\n- **How often will I see the orthodontist, not only an assistant?**\n- **What is the total fee, including retainers and any Invisalign refinement trays?**\n\nA few practical rules:\n\n- **Invisalign “Diamond/Platinum Provider” status is not a quality certification.** It mostly reflects volume.\n- **Don’t choose solely on Google reviews or a low teaser price.**\n- For straightforward cosmetic spacing/crowding, Invisalign may be great if you’ll wear aligners **20–22 hours/day**.\n- For more significant bite correction, rotations, vertical movement, or if you know you won’t wear trays consistently, **braces can be more predictable**.\n\nIf you send me your **Dallas ZIP code, age (teen/adult), insurance plan, and whether your priority is lowest cost, fastest treatment, or the most discreet option**, I can help you narrow this to a concrete list of nearby orthodontists to call and compare.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

@@ -1,0 +1,82 @@
+{
+ "check_id": "NB-CZ-API_2026-12-20_segment_real_estate_agents_fort_lauderdale_perplexity",
+ "date_utc": "2026-12-20",
+ "business": "SEGMENT: real estate agents, Fort Lauderdale",
+ "niche": "real estate agents",
+ "market": "Fort Lauderdale FL",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best real estate agent in Fort Lauderdale FL to sell my house?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_1acc397c-4627-4905-8c55-2427e9603593",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00172,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00082,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00518
+   },
+   "input_tokens": 7420,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 6870,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 329,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 7749
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Whitney Dutton of Native Realty",
+  "Timothy Singer of Coldwell Banker Realty",
+  "Heather Parnass of Engel & Völkers",
+  "Heather Parnass of Engel",
+  "RealTrends",
+  "Whitney Dutton",
+  "Heather Parnass",
+  "Timothy Singer"
+ ],
+ "engine_stated_criteria": [
+  "seller-side sales in your neighborhood"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "527daafac93b1d530283d1a01f079735ec6b10661fe0ba77a0084979cdddb657",
+ "answer_chars": 1155,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "6d7ea8824d5ac76a2a0a92f77291126cb29e17e1340218a24a5ca4a56f2ed1e6",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

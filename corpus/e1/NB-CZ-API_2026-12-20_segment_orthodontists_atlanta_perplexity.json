@@ -1,0 +1,92 @@
+{
+ "check_id": "NB-CZ-API_2026-12-20_segment_orthodontists_atlanta_perplexity",
+ "date_utc": "2026-12-20",
+ "business": "SEGMENT: orthodontists, Atlanta",
+ "niche": "orthodontists",
+ "market": "Atlanta GA",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best orthodontist in Atlanta for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_520b5e93-50b9-4131-8576-978c23066bf0",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00119,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00083,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00466
+   },
+   "input_tokens": 5326,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4779,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 331,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5657
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Wright Orthodontics",
+  "West Paces Ferry Orthodontics",
+  "Mojo Ortho",
+  "Quest Orthodontics",
+  "Invisalign",
+  "Diamond Invisalign",
+  "Diamond Plus Invisalign",
+  "Invisalign. Dr. Farah Kar",
+  "Invisalign Diamond Plus",
+  "Diamond",
+  "Buckhead",
+  "Diamond Plus",
+  "West Paces Ferry",
+  "Invisalign Diamond",
+  "Invisalign Status",
+  "Dr. Marc Wright",
+  "Atlanta Area",
+  "Diamond Plus Provider",
+  "Diamond Invisalign Provider",
+  "Invisalign Diamond Plus Provider"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "94727567f03719c10a5e895f7f7144474998c77d286d897e50f13bd3ae748044",
+ "answer_chars": 1249,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "47d5085d1cb0fa66b2107aa440d59a9551ce90fd15dc38ea5774c624e02b9cb7",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

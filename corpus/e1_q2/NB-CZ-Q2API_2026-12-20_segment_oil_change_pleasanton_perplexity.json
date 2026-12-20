@@ -1,0 +1,90 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-20_segment_oil_change_pleasanton_perplexity",
+ "date_utc": "2026-12-20",
+ "business": "SEGMENT: oil change, Pleasanton",
+ "niche": "oil change shops",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My car needs an oil change in Pleasanton. Which specific oil change shops should I call, and why?",
+ "q1_prompt_text": "Where is the best place to get an oil change in Pleasanton CA?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_012b3eb4-cd3d-4d11-8009-6eb467bc7c55",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00118,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00096,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00478
+   },
+   "input_tokens": 5266,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4710,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 385,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5651
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Pleasanton, California",
+  "Big Brand Tire & Service",
+  "Walmart Auto Care Center",
+  "Tire Choice Auto Service Centers",
+  "SpeeDee Oil Change & Auto Service",
+  "Big Brand Tire",
+  "Old Santa Rita Rd. A",
+  "Rosewood Dr. Worth",
+  "Stanley Blvd. Another",
+  "SpeeDee Oil Change",
+  "Auto Service",
+  "Mission Dr. Convenient",
+  "SpeeDee",
+  "Walmart Auto Care",
+  "Tire Choice"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "914258490ee3190e2cf8440330e063e9e122898e7a7135d492548462e9ed75b5",
+ "answer_chars": 1233,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "c1caa8f23a46f9bff9a3c5ddf34d33312fbb5dc24095e620f097e2df1e0dbbae",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

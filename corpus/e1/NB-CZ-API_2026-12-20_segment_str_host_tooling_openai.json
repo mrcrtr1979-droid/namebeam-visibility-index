@@ -1,0 +1,54 @@
+{
+ "check_id": "NB-CZ-API_2026-12-20_segment_str_host_tooling_openai",
+ "date_utc": "2026-12-20",
+ "business": "SEGMENT: STR host tooling",
+ "niche": "short-term rental software",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best tool for an Airbnb host to set nightly pricing and analyze a market before buying?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-ExEocfeGhOqE8p3afqfPBTUn9Jz7k",
+  "usage": {
+   "prompt_tokens": 26,
+   "completion_tokens": 490,
+   "total_tokens": 516,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 83,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "AirDNA",
+  "PriceLabs",
+  "Use AirDNA before buying",
+  "Use PriceLabs after listing goes live",
+  "AirDNA for acquisition research",
+  "Use AirDNA",
+  "Use PriceLabs",
+  "Once You Own",
+  "AirDNA before buying"
+ ],
+ "engine_stated_criteria": [
+  "PriceLabs if you already own the Airbnb and your primary need is nightly pricing"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "If you want **one tool that does both market analysis before buying and pricing guidance after launch**, **AirDNA** is usually the best starting point.\n\n### Best all-in-one: AirDNA\nUse it to evaluate a potential Airbnb investment by looking at:\n\n- Estimated revenue for comparable listings\n- Occupancy and average daily rate (ADR)\n- Seasonality\n- Supply growth and competition\n- Neighborhood- or zip-code-level performance\n- Property-specific revenue estimates through its rentalizer-style tools\n- Market trends over time\n\nIt is especially useful **before buying**, because you can test whether a property’s projected income supports the purchase price, financing, cleaning, utilities, management, and local regulations.\n\n### Best for ongoing nightly pricing: PriceLabs\nOnce you own or manage the property, **PriceLabs** is often the stronger choice for dynamic nightly pricing. It adjusts rates based on:\n\n- Local demand\n- Events and holidays\n- Booking pace\n- Day-of-week patterns\n- Lead time\n- Competitor pricing\n- Your own minimum-stay and occupancy goals\n\nPriceLabs is generally more hands-on and customizable for hosts than AirDNA’s pricing tools.\n\n### Practical recommendation\nFor most hosts/investors:\n\n1. **Use AirDNA before buying** to validate the market and estimate realistic revenue.\n2. **Use PriceLabs after listing goes live** for daily dynamic pricing.\n3. Cross-check both against actual Airbnb listings, local hotel/event calendars, and STR regulations.\n\n### Important caution\nDo not underwrite a purchase using an AirDNA “top performer” projection alone. Build your numbers from the **median or conservative comparable listings**, assume lower occupancy in the first few months, and verify that short-term rentals are legal under local zoning, HOA, licensing, and tax rules.\n\nIf you only want to pay for one tool: choose **AirDNA for acquisition research**; choose **PriceLabs if you already own the Airbnb and your primary need is nightly pricing**.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

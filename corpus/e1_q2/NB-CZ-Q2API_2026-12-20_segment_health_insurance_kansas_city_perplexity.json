@@ -1,0 +1,97 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-20_segment_health_insurance_kansas_city_perplexity",
+ "date_utc": "2026-12-20",
+ "business": "SEGMENT: health insurance, Kansas City",
+ "niche": "health insurance brokers",
+ "market": "Kansas City MO",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need help choosing a health insurance plan in Kansas City. Which specific brokers should I call, and why?",
+ "q1_prompt_text": "Who is the best health insurance broker in Kansas City to help me pick a plan?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_da2ee0bc-59ba-49f2-9526-73962881760a",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00113,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00157,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00534
+   },
+   "input_tokens": 5079,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4523,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5707
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "JenTac Solutions — 816-654-2337",
+  "AIS Health Insurance Advisors — 913-333-8627",
+  "BBS Insurance — 816-205-4664",
+  "Apollo Health Insurance — 816-400-4477",
+  "HealthCare.gov",
+  "HealthCare.gov. A",
+  "JenTac Solutions",
+  "ACA Marketplace",
+  "ACA-compliant",
+  "AIS Health Insurance Advisors",
+  "Kansas and Missouri",
+  "BBS Insurance",
+  "Overland Park. It",
+  "Apollo Health Insurance",
+  "Important Kansas City",
+  "Missouri and Kansas",
+  "In Kansas",
+  "Marketplace Plans",
+  "Missouri Side",
+  "Kansas Residents",
+  "ZIP code",
+  "Marketplace and off-Marketplace"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "83b6c090ab6e41efcd266e7be363284ba6bd9d59bb932d0555bd4f5aa3349146",
+ "answer_chars": 2669,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "fd0a91ba22959ab3cb1fd5683ddccfe7816b7231528ca2e2f2071001e8746740",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

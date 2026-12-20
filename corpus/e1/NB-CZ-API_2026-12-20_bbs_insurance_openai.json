@@ -1,0 +1,59 @@
+{
+ "check_id": "NB-CZ-API_2026-12-20_bbs_insurance_openai",
+ "date_utc": "2026-12-20",
+ "business": "BBS Insurance",
+ "niche": "health insurance brokerage",
+ "market": "Kansas City MO",
+ "row_type": "business",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best health insurance broker in Kansas City MO for someone who is self-employed?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-ExEmJ6RRNWo2T3MKG1NE98vDViAjx",
+  "usage": {
+   "prompt_tokens": 24,
+   "completion_tokens": 801,
+   "total_tokens": 825,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 324,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Missouri-licensed independent ACA/Marketplace broker",
+  "HealthCare.gov → Find Local Help",
+  "Missouri Department of Commerce and Insurance",
+  "Missouri ZIP",
+  "ACA-compliant",
+  "ACA Marketplace",
+  "Missouri Department of Commerce",
+  "In Kansas City",
+  "Kansas City, Missouri",
+  "Find Local Help",
+  "ACA marketplace options",
+  "Ask Any Broker"
+ ],
+ "engine_stated_criteria": [
+  "Which carriers do you represent in my Missouri ZIP code?",
+  "Are you certified to enroll people through HealthCare.gov?",
+  "Can you estimate my ACA subsidy using variable self-employment income?"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "There isn’t one objectively “best” broker for every self-employed person in Kansas City, but the best fit is usually a **Missouri-licensed independent ACA/Marketplace broker**—one who can compare multiple carriers and understands self-employment income, premium tax credits, and provider networks.\n\nFor most self-employed Missouri residents, start with the official Marketplace broker directory:\n\n- **HealthCare.gov → Find Local Help**: https://www.healthcare.gov/find-local-help/  \n  Filter for an **agent/broker** in Kansas City, Missouri.\n- Verify the person or agency’s license through the **Missouri Department of Commerce and Insurance** license lookup.\n\nA good broker should be able to compare the currently available Missouri individual-market plans in your ZIP code—not just sell one company’s plan—and should not charge you separately for standard Marketplace enrollment. Brokers are generally compensated by the insurer, and the premium is normally the same whether you enroll with a broker or directly.\n\nAsk any broker these questions before choosing them:\n\n1. **Which carriers do you represent in my Missouri ZIP code?**\n2. **Are you certified to enroll people through HealthCare.gov?**\n3. **Can you estimate my ACA subsidy using variable self-employment income?**\n4. **Will you check whether my doctors, hospital system, prescriptions, and preferred pharmacies are in-network?**\n5. **Do you offer ACA-compliant major medical plans—not just short-term, indemnity, or health-sharing products?**\n6. **Will you help if my income changes during the year or if I need to update my Marketplace application?**\n\nFor a self-employed person, the broker’s most valuable skill is usually handling your **projected annual household income (MAGI)** correctly. That affects Marketplace premium tax credits, and it is especially important if your income changes from month to month. Also ask about the interaction between the **self-employed health-insurance deduction** and Marketplace subsidies.\n\nAvoid a broker who immediately pushes a “private plan,” short-term plan, fixed-indemnity plan, or health-sharing ministry without first showing you ACA Marketplace options and explaining the coverage limits.\n\nIf you tell me your Missouri ZIP code, approximate household size/income range, and whether keeping specific doctors matters, I can help you narrow down what type of broker and plan network to look for.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

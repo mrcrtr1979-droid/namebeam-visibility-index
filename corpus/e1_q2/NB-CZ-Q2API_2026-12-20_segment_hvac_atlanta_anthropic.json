@@ -1,0 +1,45 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-20_segment_hvac_atlanta_anthropic",
+ "date_utc": "2026-12-20",
+ "business": "SEGMENT: HVAC, Atlanta",
+ "niche": "hvac repair and replacement",
+ "market": "Atlanta GA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a new air conditioner installed in Atlanta. Which specific HVAC companies should I call, and why?",
+ "q1_prompt_text": "Who is the best HVAC company in Atlanta to replace my air conditioner?",
+ "engine": "anthropic",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "anthropic.claude-haiku-4-5-20251001-v1:0",
+  "response_id": "msg_bdrk_zhtoijrojf5y5bh2645rhecmygbs2gslduf6umyjmepu5t2vnpma",
+  "usage": {
+   "input_tokens": 31,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 279,
+   "service_tier": "standard"
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Georgia Secretary of State",
+  "NATE",
+  "Atlanta HVAC",
+  "NATE certification"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "I'd recommend getting quotes from several local companies rather than relying on my suggestions, since I can't verify current quality, licensing, or recent reviews. Here's a better approach:\n\n**How to find reliable options:**\n- Check Google Maps/Yelp for Atlanta HVAC companies with 4.5+ stars and recent reviews\n- Verify they're licensed and insured (Georgia Secretary of State database)\n- Look for NATE certification (industry standard)\n- Get 3-5 quotes to compare pricing and warranties\n\n**What to ask any company:**\n- Are they licensed in Georgia?\n- What's included in the warranty (parts/labor/years)?\n- Do they offer maintenance plans?\n- Can they provide references?\n- Will they do a proper load calculation for your home?\n\n**Red flags to avoid:**\n- Pressure to decide immediately\n- Prices significantly lower than others\n- No written estimate\n- Unwilling to discuss options\n\n**Local resources:**\n- Better Business Bureau (BBB) for Atlanta\n- Ask neighbors/friends for referrals\n- Contact your utility company—some offer contractor lists\n\nThe \"best\" company depends on your specific needs, budget, and home size. Taking time to compare will likely save you money and headaches.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}
