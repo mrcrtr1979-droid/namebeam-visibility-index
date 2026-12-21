@@ -1,0 +1,63 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-21_segment_oil_change_pleasanton_openai",
+ "date_utc": "2026-12-21",
+ "business": "SEGMENT: oil change, Pleasanton",
+ "niche": "oil change shops",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My car needs an oil change in Pleasanton. Which specific oil change shops should I call, and why?",
+ "q1_prompt_text": "Where is the best place to get an oil change in Pleasanton CA?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-ExeUeu7xFdBBT41JaGJTgqdo9gbcX",
+  "usage": {
+   "prompt_tokens": 28,
+   "completion_tokens": 1098,
+   "total_tokens": 1126,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 355,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Pleasanton Valley Automotive",
+  "Stress-Free Auto Care (Pleasanton)",
+  "Big O Tires – Pleasanton",
+  "Jiffy Lube – Pleasanton",
+  "European vehicle",
+  "Fastest",
+  "Stress-Free Auto Care",
+  "European",
+  "Big O Tires",
+  "Jiffy Lube",
+  "Valvoline Instant Oil Change",
+  "Oil Changers",
+  "Dublin",
+  "Big O"
+ ],
+ "engine_stated_criteria": [
+  "Your vehicle brand’s dealer in the Dublin/Pleasanton area",
+  "Best if tires are involved"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For Pleasanton, I’d call these in this order depending on what you want:\n\n1. **Pleasanton Valley Automotive** — best first call for a regular oil change plus a trustworthy general inspection.  \n   **Why:** An independent full-service shop is usually a better choice than a quick-lube chain if your car is older, has leaks, burns oil, has a skid plate, or you want someone to notice other maintenance issues without automatically upselling every service.\n\n2. **Stress-Free Auto Care (Pleasanton)** — good for a more full-service, customer-experience-oriented option.  \n   **Why:** Useful if you want digital inspection notes/photos, appointment scheduling, and someone who can handle follow-up repairs if they find an issue. Usually a better fit than an express lube place for European, hybrid, or higher-mileage cars.\n\n3. **Big O Tires – Pleasanton** — good if you also need tires, a rotation, brake inspection, or alignment checked.  \n   **Why:** Combining a synthetic oil change with a tire rotation can be convenient and may save a separate appointment. Ask whether the rotation is included or separately priced.\n\n4. **Jiffy Lube – Pleasanton** — good if speed and walk-in availability matter most.  \n   **Why:** Best for a straightforward conventional or full-synthetic oil-and-filter change when you know exactly what oil spec your car needs. Before approving work, decline extras you do not need and confirm the final out-the-door price.\n\n5. **Valvoline Instant Oil Change / Oil Changers in nearby Dublin or Livermore** — good backup if Pleasanton shops are booked.  \n   **Why:** These are typically fast, stay-in-your-car or short-wait options. They are convenient for routine service, but I’d use a full-service shop instead if there is any warning light, leak, unusual noise, or prior oil-change problem.\n\n6. **Your vehicle brand’s dealer in the Dublin/Pleasanton area** — especially worth calling if the car is under warranty, leased, newer, hybrid, diesel, or requires a very specific oil.  \n   **Why:** Dealers are most likely to use the exact manufacturer-required oil specification, filter, reset procedures, and service-record documentation. They can be more expensive, so ask whether they have a service special.\n\n### What to ask when you call\nUse this script:\n\n> “I have a [year/make/model/engine]. I need an oil and filter change using the manufacturer-required oil spec. What is the **out-the-door price**, including oil, filter, shop fees, and disposal? Do you use the correct [0W-20 / 5W-30 / manufacturer spec] oil, replace the drain-plug washer if needed, reset the maintenance reminder, and provide the service record?”\n\nAlso ask:\n- Whether they require an appointment.\n- How long the visit will take.\n- Whether they can handle an **undershield/skid plate** or a **European vehicle**.\n- Whether they will check for leaks but **call before doing any additional work**.\n\n### My practical recommendation\n- **Best overall:** Pleasanton Valley Automotive or Stress-Free Auto Care.  \n- **Fastest:** Jiffy Lube or a nearby Valvoline/Oil Changers.  \n- **Best if tires are involved:** Big O Tires.  \n- **Best for warranty/special oil requirements:** dealer.\n\nBefore driving over, verify the current location, hours, and same-day availability on Google Maps or the shop’s own site—oil-change chain locations and hours can change.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

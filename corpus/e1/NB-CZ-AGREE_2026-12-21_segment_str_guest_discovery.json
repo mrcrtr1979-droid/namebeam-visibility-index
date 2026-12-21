@@ -1,0 +1,206 @@
+{
+ "check_id": "NB-CZ-AGREE_2026-12-21_segment_str_guest_discovery",
+ "date_utc": "2026-12-21",
+ "business": "SEGMENT: STR guest discovery",
+ "row_type": "agreement",
+ "prompt_text": "I am planning a trip. Should I book on Airbnb, Vrbo, or Booking.com, and how do I find a good host?",
+ "engines_compared": [
+  "anthropic",
+  "gemini",
+  "openai",
+  "perplexity"
+ ],
+ "engines_usable": 4,
+ "pairs": [
+  {
+   "terser_names": [
+    "Booking.com",
+    "Confirm"
+   ],
+   "verbose_names": [
+    "Airbnb",
+    "Vrbo",
+    "Booking.com",
+    "Vacation Rentals",
+    "Superhost",
+    "Airbnb Superhosts",
+    "Vrbo Premier Hosts",
+    "Book Now",
+    "House Rules",
+    "Cancellation Policy"
+   ],
+   "extraction_suspect": false,
+   "suspect_note": "",
+   "engine_a": "perplexity",
+   "engine_b": "gemini",
+   "named_by_a": false,
+   "named_by_b": false,
+   "naming_disagreement": false,
+   "terser_engine": "perplexity",
+   "terser_entity_count": 2,
+   "verbose_entity_count": 10,
+   "containment_pct": 50.0,
+   "shared_count": 1,
+   "answer_chars_a": 1733,
+   "answer_chars_b": 4271,
+   "zero_shared": false
+  },
+  {
+   "terser_names": [
+    "Booking.com",
+    "Confirm"
+   ],
+   "verbose_names": [
+    "Airbnb",
+    "Vrbo",
+    "Booking.com",
+    "Strong",
+    "Limited",
+    "Varies",
+    "Book",
+    "Host"
+   ],
+   "extraction_suspect": false,
+   "suspect_note": "",
+   "engine_a": "perplexity",
+   "engine_b": "openai",
+   "named_by_a": false,
+   "named_by_b": false,
+   "naming_disagreement": false,
+   "terser_engine": "perplexity",
+   "terser_entity_count": 2,
+   "verbose_entity_count": 8,
+   "containment_pct": 50.0,
+   "shared_count": 1,
+   "answer_chars_a": 1733,
+   "answer_chars_b": 6169,
+   "zero_shared": false
+  },
+  {
+   "terser_names": [
+    "Booking.com"
+   ],
+   "verbose_names": [
+    "Booking.com",
+    "Confirm"
+   ],
+   "extraction_suspect": false,
+   "suspect_note": "",
+   "engine_a": "perplexity",
+   "engine_b": "anthropic",
+   "named_by_a": false,
+   "named_by_b": false,
+   "naming_disagreement": false,
+   "terser_engine": "anthropic",
+   "terser_entity_count": 1,
+   "verbose_entity_count": 2,
+   "containment_pct": 100.0,
+   "shared_count": 1,
+   "answer_chars_a": 1733,
+   "answer_chars_b": 1315,
+   "zero_shared": false
+  },
+  {
+   "terser_names": [
+    "Airbnb",
+    "Vrbo",
+    "Booking.com",
+    "Strong",
+    "Limited",
+    "Varies",
+    "Book",
+    "Host"
+   ],
+   "verbose_names": [
+    "Airbnb",
+    "Vrbo",
+    "Booking.com",
+    "Vacation Rentals",
+    "Superhost",
+    "Airbnb Superhosts",
+    "Vrbo Premier Hosts",
+    "Book Now",
+    "House Rules",
+    "Cancellation Policy"
+   ],
+   "extraction_suspect": false,
+   "suspect_note": "",
+   "engine_a": "gemini",
+   "engine_b": "openai",
+   "named_by_a": false,
+   "named_by_b": false,
+   "naming_disagreement": false,
+   "terser_engine": "openai",
+   "terser_entity_count": 8,
+   "verbose_entity_count": 10,
+   "containment_pct": 37.5,
+   "shared_count": 3,
+   "answer_chars_a": 4271,
+   "answer_chars_b": 6169,
+   "zero_shared": false
+  },
+  {
+   "terser_names": [
+    "Booking.com"
+   ],
+   "verbose_names": [
+    "Airbnb",
+    "Vrbo",
+    "Booking.com",
+    "Vacation Rentals",
+    "Superhost",
+    "Airbnb Superhosts",
+    "Vrbo Premier Hosts",
+    "Book Now",
+    "House Rules",
+    "Cancellation Policy"
+   ],
+   "extraction_suspect": false,
+   "suspect_note": "",
+   "engine_a": "gemini",
+   "engine_b": "anthropic",
+   "named_by_a": false,
+   "named_by_b": false,
+   "naming_disagreement": false,
+   "terser_engine": "anthropic",
+   "terser_entity_count": 1,
+   "verbose_entity_count": 10,
+   "containment_pct": 100.0,
+   "shared_count": 1,
+   "answer_chars_a": 4271,
+   "answer_chars_b": 1315,
+   "zero_shared": false
+  },
+  {
+   "terser_names": [
+    "Booking.com"
+   ],
+   "verbose_names": [
+    "Airbnb",
+    "Vrbo",
+    "Booking.com",
+    "Strong",
+    "Limited",
+    "Varies",
+    "Book",
+    "Host"
+   ],
+   "extraction_suspect": false,
+   "suspect_note": "",
+   "engine_a": "openai",
+   "engine_b": "anthropic",
+   "named_by_a": false,
+   "named_by_b": false,
+   "naming_disagreement": false,
+   "terser_engine": "anthropic",
+   "terser_entity_count": 1,
+   "verbose_entity_count": 8,
+   "containment_pct": 100.0,
+   "shared_count": 1,
+   "answer_chars_a": 6169,
+   "answer_chars_b": 1315,
+   "zero_shared": false
+  }
+ ],
+ "method_note": "Directional containment, NOT set overlap. Set overlap has a ceiling set by verbosity: if one engine names 27 companies and the other names 8, perfect agreement still caps Jaccard near 30 percent. Entities are extracted ORTHOGRAPHICALLY (capitalisation), not from bolding, because engines bold to their own taste. Matching is mechanical and reproducible; errors run toward under-counting agreement, so the true figure is more likely higher than reported than lower."
+}

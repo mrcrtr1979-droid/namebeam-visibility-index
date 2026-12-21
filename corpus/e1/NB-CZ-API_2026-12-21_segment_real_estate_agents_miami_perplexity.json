@@ -1,0 +1,80 @@
+{
+ "check_id": "NB-CZ-API_2026-12-21_segment_real_estate_agents_miami_perplexity",
+ "date_utc": "2026-12-21",
+ "business": "SEGMENT: real estate agents, Miami",
+ "niche": "real estate agents",
+ "market": "Miami FL",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best real estate agent in Miami FL to sell my house?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_7aa771b0-0ea5-4f65-8c95-fdda422504f4",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00196,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00072,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00532
+   },
+   "input_tokens": 8374,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 7825,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 289,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 8663
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Wesley Ulloa of LUXE Properties",
+  "Dina Goldentayer of Douglas Elliman",
+  "Wesley Ulloa",
+  "LUXE Properties",
+  "Dina Goldentayer",
+  "Douglas Elliman"
+ ],
+ "engine_stated_criteria": [
+  "in your specific neighborhood"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "8fea2289e9308d26b3db02507705d9c731c64ac38ea4f50e416393095e4295c6",
+ "answer_chars": 1015,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "8b5a24757828b2bfe83f7da4ebd736fb6083185d5e96a291be0c97b0a3c98536",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

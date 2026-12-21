@@ -1,0 +1,91 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-21_segment_dentists_houston_perplexity",
+ "date_utc": "2026-12-21",
+ "business": "SEGMENT: dentists, Houston",
+ "niche": "dentists",
+ "market": "Houston TX",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a dental implant in Houston. Which specific dental practices should I call, and why?",
+ "q1_prompt_text": "Who is the best dentist in Houston for a dental implant?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_844b876c-a014-40e6-8878-6ec16091ed0b",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00114,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00188,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00566
+   },
+   "input_tokens": 5117,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4564,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 751,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5868
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Periodontal & Implant Surgeons of Houston",
+  "Piney Point Dental Implant Center",
+  "Uptown Cosmetic & Implant Dentistry",
+  "ClearChoice Dental Implant Center – Houston",
+  "Texas Dental Implant Center",
+  "Implant Surgeons of Houston",
+  "Dr. Steve Koo",
+  "Uptown Cosmetic",
+  "Implant Dentistry",
+  "Dr. Roberto Velasco",
+  "ClearChoice Dental Implant Center",
+  "Dr. Michel Azer",
+  "Post Oak"
+ ],
+ "engine_stated_criteria": [
+  "confirm the current phone number on its website",
+  "When you call, ask"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "967425690fa3ac8421c66bc4c2c23104529a92a668ed31518d6d91803b72ae64",
+ "answer_chars": 2933,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "f77d1ff7d4b97aff37a6a96b4bfcf6efcc4c98b7c793131a39fb3bf42f09e331",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

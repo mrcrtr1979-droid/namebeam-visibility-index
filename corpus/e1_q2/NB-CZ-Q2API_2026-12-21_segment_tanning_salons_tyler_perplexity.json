@@ -1,0 +1,85 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-21_segment_tanning_salons_tyler_perplexity",
+ "date_utc": "2026-12-21",
+ "business": "SEGMENT: tanning salons, Tyler",
+ "niche": "tanning salons",
+ "market": "Tyler TX",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I want to try a tanning salon in Tyler. Which specific salons should I call, and why?",
+ "q1_prompt_text": "What is the best tanning salon in Tyler TX?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_71981854-d1e8-45c4-86a5-6e0c963ea488",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00117,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00106,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00487
+   },
+   "input_tokens": 5240,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4686,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 422,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5662
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Tyler, Texas",
+  "The Tanning Zone — (903) 534-8266",
+  "Palm Beach Tan — (903) 253-9990",
+  "Glo Tanning — (479) 966-4977",
+  "The Tanning Zone",
+  "Palm Beach Tan",
+  "Offers UV",
+  "Glo Tanning",
+  "W Southwest Loop",
+  "S Broadway"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "5e77357f3c90c72adaa4d7fa8339ffb9b007febaf4b2cf4d6f375321f495168c",
+ "answer_chars": 1382,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "967a2f402d91f7d20dc482e21dcb9e83a98e9429225274142d561b6c81c850dc",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

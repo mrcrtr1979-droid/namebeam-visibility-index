@@ -1,0 +1,81 @@
+{
+ "check_id": "NB-CZ-API_2026-12-21_segment_tanning_salons_charlotte_perplexity",
+ "date_utc": "2026-12-21",
+ "business": "SEGMENT: tanning salons, Charlotte",
+ "niche": "tanning salons",
+ "market": "Charlotte NC",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best tanning salon in Charlotte NC?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_8d9879a9-32f4-40b5-a320-3aaf25168f26",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00125,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00052,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00441
+   },
+   "input_tokens": 5524,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4980,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 207,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5731
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "No Shade Spray Tanning",
+  "MUSE Tan Atelier",
+  "UV tanning beds",
+  "Palm Beach Tan at The Arboretum",
+  "SouthPark",
+  "South End",
+  "Palm Beach Tan",
+  "The Arboretum",
+  "Muse Tan"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "ce8693b855f9b08aecc2a6f07dc072bb58f8ff81b42e0b64750d923fce076ae5",
+ "answer_chars": 576,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "d0bd3abb09aeea7472ad887fb6fac05d31cdee918157aa6eb688e45a575042ec",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

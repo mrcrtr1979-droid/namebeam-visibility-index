@@ -1,0 +1,78 @@
+{
+ "check_id": "NB-CZ-API_2026-12-21_segment_dentists_phoenix_perplexity",
+ "date_utc": "2026-12-21",
+ "business": "SEGMENT: dentists, Phoenix",
+ "niche": "dentists",
+ "market": "Phoenix AZ",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best dentist in Phoenix for a dental implant?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_86d8d081-491f-4f27-bf48-90278de255be",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00202,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00073,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00539
+   },
+   "input_tokens": 8645,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 8099,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 293,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 8938
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "AZPerio",
+  "Camelback Periodontics",
+  "Central Phoenix",
+  "Dr. Holly McKnight",
+  "Arizona Dental Board",
+  "Periodontics"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "e607ccd9df1b5281431207e2f63e813b14fbdb886f22b2f7964e6a2c5f3458ab",
+ "answer_chars": 1070,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "9b8ef547e1b44750c691d6fadcde9d68ef2a8b793b1a32531b54a075c214584f",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

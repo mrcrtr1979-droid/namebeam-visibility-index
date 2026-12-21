@@ -1,0 +1,82 @@
+{
+ "check_id": "NB-CZ-API_2026-12-21_segment_orthodontists_kansas_city_perplexity",
+ "date_utc": "2026-12-21",
+ "business": "SEGMENT: orthodontists, Kansas City",
+ "niche": "orthodontists",
+ "market": "Kansas City MO",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best orthodontist in Kansas City Missouri for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_85e44c5f-3a59-4fa7-8d2d-b9e25440c222",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00205,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00089,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00558
+   },
+   "input_tokens": 8737,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 8188,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 354,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 9091
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Smile Doctors Orthodontics in Kansas City",
+  "Weber Orthodontics",
+  "Heidi Harman Orthodontics",
+  "Smile Doctors Orthodontics",
+  "Invisalign",
+  "Dr. Dustin Burleson",
+  "American Board of Orthodontics. The",
+  "American Association of Orthodontists",
+  "American Board of Orthodontics",
+  "Smile Doctors"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "364d6fc0f1179385ee50dabb2519a6369098bb5dc76142de7d9e14ecd3f211c8",
+ "answer_chars": 1260,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "836a6e88c42339021e9ea994dda10a7006939f74547a56e7108835608fd57c12",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

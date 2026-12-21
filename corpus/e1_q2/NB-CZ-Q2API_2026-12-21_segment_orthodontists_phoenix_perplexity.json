@@ -1,0 +1,98 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-21_segment_orthodontists_phoenix_perplexity",
+ "date_utc": "2026-12-21",
+ "business": "SEGMENT: orthodontists, Phoenix",
+ "niche": "orthodontists",
+ "market": "Phoenix AZ",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need braces or Invisalign in Phoenix. Which specific orthodontists should I call, and why?",
+ "q1_prompt_text": "Who is the best orthodontist in Phoenix for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_92d547e1-cdcf-4cb7-9e4f-eb834379d62f",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.0012,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00158,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00542
+   },
+   "input_tokens": 5353,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4800,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 632,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5985
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Serrano Orthodontics",
+  "American Board of Orthodontics–certified",
+  "Dunn Orthodontics",
+  "Woolaver Orthodontics",
+  "Rusty Jones Orthodontics",
+  "Murphy Orthodontics",
+  "Drs. Paul and Andrew Serrano",
+  "American Board of Orthodontics",
+  "Invisalign",
+  "Drs. Matthew and Courtney Dunn",
+  "Invisalign. The",
+  "Arcadia",
+  "Phoenix. The",
+  "Dr. Jones",
+  "Gold Plus Invisalign",
+  "West Phoenix",
+  "South Phoenix",
+  "Dr. Murphy",
+  "Central Phoenix",
+  "Ahwatukee",
+  "Invisalign Provider"
+ ],
+ "engine_stated_criteria": [
+  "When you call, ask"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "df228570c6c4f2d9a3af9d574bc358461651218ff1ac7c1d79a27ac9df17e632",
+ "answer_chars": 2373,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "d0f608cdf672bfe89414ff465ad79aa01090a10613f016b29ad2676c9727f481",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

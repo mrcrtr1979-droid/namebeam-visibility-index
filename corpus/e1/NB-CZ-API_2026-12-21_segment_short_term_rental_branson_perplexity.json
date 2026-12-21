@@ -1,0 +1,97 @@
+{
+ "check_id": "NB-CZ-API_2026-12-21_segment_short_term_rental_branson_perplexity",
+ "date_utc": "2026-12-21",
+ "business": "SEGMENT: short-term rental, Branson",
+ "niche": "short-term rental / Airbnb",
+ "market": "Branson MO",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Where should I stay in Branson Missouri, an Airbnb or a hotel, and which specific places are best?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_94d14b2a-a0de-4d0e-b9b8-329eba99c65d",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00119,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00152,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00535
+   },
+   "input_tokens": 5312,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4756,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 607,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5919
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Short answer",
+  "Airbnb/condo",
+  "First visit, mostly shows and attractions",
+  "Highway 76",
+  "Indian Point / Table Rock Lake",
+  "Timber Ridge",
+  "On Highway",
+  "Central Highway",
+  "Willow Ridge Lodge",
+  "Indian Point",
+  "Chateau on the Lake",
+  "Table Rock",
+  "The Strip",
+  "Highway",
+  "Lodge of the Ozarks",
+  "Near Table Rock Lake",
+  "Still Waters Resort",
+  "Still Waters",
+  "Hotel Grand Victorian",
+  "Marriott’s Willow Ridge Lodge",
+  "Marriott",
+  "Willow Ridge",
+  "Hyatt Vacation Club",
+  "Vacation Club",
+  "Lake Views"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "e52a3e8df46cbe8b28a541d7b4243104fa960ccee55ef32ca28b03fb8d24e1ce",
+ "answer_chars": 2427,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "cbdd51c78534815172876b7b8a619fc7454b7b7c9d78cd8fd07884ea84d487ca",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

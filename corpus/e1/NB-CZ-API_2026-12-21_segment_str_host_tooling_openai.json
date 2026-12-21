@@ -1,0 +1,55 @@
+{
+ "check_id": "NB-CZ-API_2026-12-21_segment_str_host_tooling_openai",
+ "date_utc": "2026-12-21",
+ "business": "SEGMENT: STR host tooling",
+ "niche": "short-term rental software",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best tool for an Airbnb host to set nightly pricing and analyze a market before buying?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-ExdjHOjFQ4cy0z7CS22IFCIToUaCZ",
+  "usage": {
+   "prompt_tokens": 26,
+   "completion_tokens": 481,
+   "total_tokens": 507,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 108,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "PriceLabs",
+  "Nightly pricing",
+  "Pre-purchase market analysis",
+  "Market Dashboards",
+  "Works with",
+  "Use AirDNA",
+  "Rentalizer",
+  "Use PriceLabs",
+  "Beyond Pricing",
+  "AirDNA",
+  "Beyond",
+  "AirDNA before buying"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For most Airbnb hosts, the best **single tool** that does both is **PriceLabs**.\n\n- **Nightly pricing:** Strong dynamic-pricing engine that adjusts for seasonality, local demand, events, lead time, occupancy, and competitor behavior.\n- **Pre-purchase market analysis:** Its **Market Dashboards** let you review occupancy, ADR (average daily rate), RevPAR, supply growth, booking pace, seasonality, and comparable listings.\n- **Best for:** Hosts who want to buy a property and then continue using the same platform to price it once live.\n- **Works with:** Airbnb directly or through many PMS/channel-manager integrations.\n\nThat said, the strongest workflow is usually:\n\n1. **Use AirDNA** for acquisition research  \n   - Excellent for evaluating neighborhoods/markets, historical revenue estimates, demand trends, active listings, regulation/supply signals, and comparable properties.\n   - Its **Rentalizer** tool is useful for quickly estimating a specific property’s potential.\n\n2. **Use PriceLabs** after purchase for ongoing pricing  \n   - Generally preferred by hands-on hosts for setting pricing rules, minimum stays, far-future pricing, event premiums, and daily rate automation.\n\n### Simple recommendation\n- Want **one subscription/tool only**: **PriceLabs**.\n- Want the **best research + operations stack**: **AirDNA before buying, PriceLabs after listing goes live**.\n- Managing a more hotel-like or professionally operated portfolio: also consider **Beyond Pricing**, which is very strong for revenue management but less commonly used as the primary investment-research platform.\n\nRegardless of tool, do not rely only on its projected revenue. Validate projections against 10–20 truly comparable listings: same bedroom count, guest capacity, amenities, location quality, review level, and legal operating status.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}
