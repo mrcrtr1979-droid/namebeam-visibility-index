@@ -1,0 +1,83 @@
+{
+ "check_id": "NB-CZ-API_2026-12-22_segment_orthodontists_miami_perplexity",
+ "date_utc": "2026-12-22",
+ "business": "SEGMENT: orthodontists, Miami",
+ "niche": "orthodontists",
+ "market": "Miami FL",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best orthodontist in Miami for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_ecdcb213-0890-4a4d-93a1-604706b416b8",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00115,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.0008,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00459
+   },
+   "input_tokens": 5134,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4587,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 318,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5452
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Miami Orthodontic Specialists — Dr. Carmen Garcia-Paul",
+  "Smarter Orthodontics — Dr. Maria Yazji",
+  "Miami Orthodontic Specialists",
+  "Dr. Carmen Garcia-Paul",
+  "Invisalign",
+  "Orthodontics Only",
+  "Dr. Francesca Pietri",
+  "Dr. Pietri",
+  "American Association of Orthodontists",
+  "Smarter Orthodontics",
+  "Dr. Maria Yazji"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "02cf942c5d2b40928d281a1e13f5c9bac1913f64932a217b6814f46c27f24860",
+ "answer_chars": 1163,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "3fdfc38c7951a55ebd0396058eea881496d31739b60c124fe517e861c06bcd23",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

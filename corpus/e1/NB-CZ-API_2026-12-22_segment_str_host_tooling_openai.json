@@ -1,0 +1,55 @@
+{
+ "check_id": "NB-CZ-API_2026-12-22_segment_str_host_tooling_openai",
+ "date_utc": "2026-12-22",
+ "business": "SEGMENT: STR host tooling",
+ "niche": "short-term rental software",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best tool for an Airbnb host to set nightly pricing and analyze a market before buying?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Ey0E6GBpKjsZyxCmgWr4Veyt3RGji",
+  "usage": {
+   "prompt_tokens": 26,
+   "completion_tokens": 550,
+   "total_tokens": 576,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 88,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "PriceLabs",
+  "AirDNA",
+  "Buying/analyzing an investment",
+  "Already operating a listing and optimizing revenue",
+  "Beyond Pricing",
+  "Wheelhouse",
+  "Rabbu / Mashvisor",
+  "AirDNA before purchase, then PriceLabs after launch",
+  "Mashvisor",
+  "Rentalizer",
+  "Beyond",
+  "Rabbu"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For most Airbnb hosts, the best setup is:\n\n- **PriceLabs** for setting and automating nightly pricing\n- **AirDNA** for analyzing a market before buying\n\n### Why\n\n**PriceLabs**\n- Excellent dynamic pricing based on seasonality, day of week, local demand, events, lead time, and occupancy.\n- Lets you set minimums, maximums, last-minute discounts, orphan-gap rules, and custom pricing strategies.\n- Integrates with Airbnb directly or through most PMS/channel managers.\n- Generally the strongest choice for an individual host or small portfolio that wants control without constantly changing rates manually.\n\n**AirDNA**\n- Best known for pre-purchase short-term-rental market research.\n- Useful for estimating occupancy, ADR (average daily rate), revenue, seasonality, supply growth, and comparable-property performance.\n- Its Rentalizer-style analysis can help model a specific prospective property, though you should always validate projections with real comparable listings and local regulations.\n\n### If you want one tool only\nChoose based on your immediate priority:\n\n- **Buying/analyzing an investment:** **AirDNA**\n- **Already operating a listing and optimizing revenue:** **PriceLabs**\n\n### Strong alternatives\n\n- **Beyond Pricing:** Good dynamic-pricing platform, particularly for larger professional managers who want more automation and revenue-management support.\n- **Wheelhouse:** Good for hosts who want a polished interface, custom strategies, and pricing recommendations; often worth comparing directly with PriceLabs.\n- **Rabbu / Mashvisor:** Can be helpful for investment-property discovery and underwriting, but I would still validate their revenue assumptions against AirDNA, live Airbnb comps, and local rules.\n\n### Important caveat\nNo pricing or market-analysis tool can tell you whether a property is a good investment by itself. Before buying, verify:\n\n1. Local short-term-rental licensing and zoning rules  \n2. HOA/condo restrictions  \n3. Comparable listings’ calendars, reviews, amenities, and rates  \n4. Cleaning, utilities, insurance, furnishing, management, and maintenance costs  \n5. Conservative occupancy and nightly-rate assumptions—not the tool’s optimistic projection  \n\nIf I had to pick a default stack for a new Airbnb investor: **AirDNA before purchase, then PriceLabs after launch.**",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

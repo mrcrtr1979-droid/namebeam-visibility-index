@@ -1,0 +1,99 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-22_segment_tanning_salons_charlotte_perplexity",
+ "date_utc": "2026-12-22",
+ "business": "SEGMENT: tanning salons, Charlotte",
+ "niche": "tanning salons",
+ "market": "Charlotte NC",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I want to try a tanning salon in Charlotte. Which specific salons should I call, and why?",
+ "q1_prompt_text": "What is the best tanning salon in Charlotte NC?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_2dc94509-f8bd-4f0b-871f-3530be9492c0",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.0012,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00139,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00523
+   },
+   "input_tokens": 5349,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4795,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 555,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5904
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Dilworth Tan",
+  "MUSE Tan Atelier, South End",
+  "Organic Bronze Bar, Ballantyne",
+  "Palm Beach Tan, The Arboretum",
+  "Palm Beach Tan, Northlake Village",
+  "UV tanning carries skin-cancer and premature-aging risks",
+  "East Boulevard. A",
+  "Light Experts",
+  "MUSE Tan Atelier",
+  "South End",
+  "Hawkins Street",
+  "SouthPark",
+  "Organic Bronze Bar",
+  "Ballantyne",
+  "Lancaster Hwy",
+  "Palm Beach Tan",
+  "Providence Road. A",
+  "Northlake Village",
+  "D Statesville Road. Another",
+  "Bronze Bar",
+  "The Arboretum",
+  "UV Beds",
+  "Muse Tan",
+  "East Boulevard"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "88094c0e1ab62be5eb232042921387e8c26c3335dcfeacf63b81ac48d16f8a7c",
+ "answer_chars": 1888,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "c96acc83d95b6cfcc8d98ce34168394f25374c13b52c2e68cb6d51b2c113bfd5",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

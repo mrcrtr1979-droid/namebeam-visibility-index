@@ -1,0 +1,70 @@
+{
+ "check_id": "NB-CZ-API_2026-12-22_segment_health_insurance_kansas_city_openai",
+ "date_utc": "2026-12-22",
+ "business": "SEGMENT: health insurance, Kansas City",
+ "niche": "health insurance brokers",
+ "market": "Kansas City MO",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best health insurance broker in Kansas City to help me pick a plan?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Exyp2IZEQsbgOyrl82EAdfGyHFeuV",
+  "usage": {
+   "prompt_tokens": 23,
+   "completion_tokens": 764,
+   "total_tokens": 787,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 296,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "HealthCare.gov’s Find Local Help",
+  "For Medicare",
+  "Missouri",
+  "Kansas",
+  "Missouri Department of Commerce & Insurance",
+  "Kansas Insurance Department",
+  "Kansas and Missouri",
+  "Medicare",
+  "Marketplace Navigator",
+  "CLAIM",
+  "SHICK",
+  "Senior Health Insurance Counseling for Kansas",
+  "Medicare Advantage",
+  "Part D",
+  "Department of Insurance",
+  "Missouri Department of Commerce",
+  "Marketplace Plans",
+  "Missouri Side",
+  "SHIP",
+  "ACA/Marketplace",
+  "Find Local Help",
+  "SHICK (Senior Health Insurance Counseling for Kansas)",
+  "ZIP code",
+  "Marketplace and off-Marketplace",
+  "ACA Plans"
+ ],
+ "engine_stated_criteria": [
+  "If you prefer a broker"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "There isn’t one objectively “best” broker—especially because Kansas City spans both Kansas and Missouri, and the best choice depends on whether you need an ACA/Marketplace plan, Medicare, family coverage, or self-employed coverage.\n\nFor most people buying their own health insurance, my strongest recommendation is:\n\n1. **Start with a free Marketplace Navigator or certified assister** through **HealthCare.gov’s “Find Local Help”** tool. They are impartial and can compare ACA plans and subsidies:\n   - https://www.healthcare.gov/find-local-help/\n   - Enter your ZIP code and select an **assister/navigator** or a **broker**.\n\n2. **If you prefer a broker**, choose an *independent*, state-licensed broker who:\n   - Is licensed in **Missouri, Kansas, or both**, based on where you live—not just where they have an office.\n   - Represents multiple carriers, not just one company.\n   - Can show you both **on-Marketplace and off-Marketplace** options.\n   - Will explain deductible, out-of-pocket maximum, prescriptions, and your doctors’ network—not just the monthly premium.\n   - Does not charge an unnecessary fee for an ACA individual/family plan; brokers are commonly paid by insurers.\n\n3. **For Medicare**, use the free, unbiased counseling programs before choosing an agent:\n   - **Missouri:** CLAIM (Missouri’s SHIP program)\n   - **Kansas:** SHICK (Senior Health Insurance Counseling for Kansas)  \n   These programs can help you compare Medicare Advantage, Part D, and Medigap plans without sales pressure.\n\nBefore working with any broker, verify their license through the relevant Department of Insurance:\n- **Missouri Department of Commerce & Insurance**\n- **Kansas Insurance Department**\n\nA good screening question is:  \n> “Which carriers do you represent, are you appointed with all major carriers available in my county, and can you compare Marketplace plans—including subsidy eligibility—rather than only off-exchange plans?”\n\nIf you tell me whether you live on the **Kansas or Missouri side**, your age range, and whether this is for **individual/family coverage, self-employment, or Medicare**, I can point you toward the most appropriate type of local help and what plans/features to compare.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

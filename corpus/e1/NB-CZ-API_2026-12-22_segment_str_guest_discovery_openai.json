@@ -1,0 +1,58 @@
+{
+ "check_id": "NB-CZ-API_2026-12-22_segment_str_guest_discovery_openai",
+ "date_utc": "2026-12-22",
+ "business": "SEGMENT: STR guest discovery",
+ "niche": "short-term rental",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "I am planning a trip. Should I book on Airbnb, Vrbo, or Booking.com, and how do I find a good host?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Ey0IFjrPCqcrpYjJX5AsRxw3G5Vxc",
+  "usage": {
+   "prompt_tokens": 34,
+   "completion_tokens": 1194,
+   "total_tokens": 1228,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 46,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Airbnb",
+  "Vrbo",
+  "Booking.com",
+  "For any expensive trip",
+  "Superhost",
+  "Premier Host",
+  "Want",
+  "Start",
+  "Wi-Fi",
+  "Unique Stays",
+  "Entire homes",
+  "Keep",
+  "Consistent comments",
+  "Watch for",
+  "Keep everything on-platform"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "It depends on the kind of trip and property you want:\n\n| Platform | Best for | Strengths | Watch for |\n|---|---|---|---|\n| **Airbnb** | Unique stays, city apartments, longer stays, solo/couple trips | Huge selection, strong filters, lots of reviews, monthly-stay options | Cleaning/service fees can raise the final price; quality varies widely |\n| **Vrbo** | Entire homes, families, groups, beach/mountain vacations | Primarily whole-property rentals; often good for larger houses and vacation destinations | Usually fewer urban/small-property choices; cancellation terms can vary |\n| **Booking.com** | Hotels plus apartments, flexible or last-minute trips | Excellent hotel inventory, frequent flexible cancellation options, easy comparison | “Apartment” listings vary in management quality; read property-specific reviews carefully |\n\n## A practical recommendation\n\n- **Want a hotel-like stay, flexibility, or a short city trip?** Start with **Booking.com**.\n- **Want a distinctive apartment, room, cabin, or longer stay?** Check **Airbnb**.\n- **Traveling with family or a group and want the entire place?** Start with **Vrbo**, then compare Airbnb.\n- **For any expensive trip:** compare the *same dates and property type* across at least two sites, and compare the **all-in total**—nightly rate, cleaning fees, service fees, taxes, parking, resort fees, and pet fees.\n\nOften the best strategy is:\n1. Search Google Maps / general travel search to understand the area and prices.\n2. Compare Airbnb, Vrbo, and Booking.com.\n3. Book where the total price, cancellation policy, reviews, and support protections are best—not simply the cheapest nightly rate.\n\n## How to find a good host\n\n### 1. Prioritize recent reviews\nLook for:\n- A substantial number of reviews, ideally **10–20+**\n- Reviews from the **last 6–12 months**\n- Consistent comments about cleanliness, accuracy, communication, location, and check-in\n- Specific details rather than generic “Great stay!”\n\nA host with 4.8/5 from 100 recent reviews is usually a safer bet than a 5.0/5 with only two reviews.\n\n### 2. Read the lowest-rated reviews first\nDon’t expect perfection; look for patterns:\n- “Not as described”\n- Hidden fees\n- Dirty linens, pests, mold, broken AC/heat\n- Host cancels frequently\n- Slow or hostile communication\n- Unsafe neighborhood or misleading location\n- Construction noise not disclosed\n\nThen see whether the host replies constructively. One unreasonable guest is normal; repeated complaints are not.\n\n### 3. Check whether the listing is accurately described\nReview:\n- Number of beds and actual sleeping arrangements\n- Whether it is a private unit, shared home, guest suite, or hotel-style unit\n- Exact neighborhood or map pin\n- Stairs, parking, elevator access, accessibility, AC/heating, Wi-Fi, washer/dryer\n- Rules about visitors, quiet hours, children, pets, and check-in\n\nBe especially cautious with vague listings, heavily edited photos, or photos that do not clearly show the bathroom, bedroom, exterior/access, and kitchen.\n\n### 4. Evaluate the host’s communication before booking\nSend a short message with one or two genuine questions, such as:\n\n> Hi, we’re arriving around 8 p.m. Is self-check-in available? Also, is the Wi-Fi reliable for video calls?\n\nA good host replies clearly, promptly, and directly. Evasive answers, pressure to book immediately, or requests to communicate/pay outside the platform are red flags.\n\n### 5. Check cancellation and house rules before paying\nMake sure you understand:\n- Refund deadlines\n- Whether cleaning/service fees are refunded\n- Damage deposit or security-hold terms\n- Check-in/out requirements\n- Penalties for noise, smoking, extra guests, late checkout, etc.\n\nFlexible cancellation may be worth paying more for if your plans could change.\n\n### 6. Favor established, well-managed listings—but not blindly\nBadges such as Airbnb’s **Superhost**, Vrbo’s **Premier Host**, or highly rated Booking.com properties can be useful signals. Still, read the recent reviews. A badge is not a substitute for checking the actual listing.\n\n### 7. Keep everything on-platform\nNever pay by wire transfer, gift card, crypto, or a separate payment link sent by a host. Keep messages and payments inside Airbnb, Vrbo, or Booking.com so you have documentation and platform support if something goes wrong.\n\n## Quick red flags\n\nAvoid or investigate carefully if you see:\n- Price far below comparable listings\n- Few/no reviews on a high-priced stay\n- Many recent cancellations or complaints about cancellation\n- Repeated “bait-and-switch” or “different unit” complaints\n- Host asks you to cancel and rebook privately\n- Listing says one thing while reviews say another\n- An unusually strict or complicated rules list\n- No clear explanation of where you will sleep or how many bathrooms are private\n\n## Best overall rule\n\nChoose the listing—not just the platform—with the best combination of:\n1. Recent, detailed reviews  \n2. Clear and responsive host communication  \n3. Accurate photos and amenity details  \n4. Fair cancellation policy  \n5. Reasonable all-in price  \n6. A location you have independently checked on a map  \n\nFor a major trip, book a place with enough review history and a cancellation policy that gives you time to change course if plans shift.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}
