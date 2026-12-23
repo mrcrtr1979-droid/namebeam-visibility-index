@@ -1,0 +1,45 @@
+{
+ "check_id": "NB-CZ-API_2026-12-23_segment_dentists_pleasanton_openai",
+ "date_utc": "2026-12-23",
+ "business": "SEGMENT: dentists, Pleasanton",
+ "niche": "dentists",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best dentist in Pleasanton CA for a checkup and cleaning?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EyLVTHreGzUO1zzZcl3wcAq8yeTw9",
+  "usage": {
+   "prompt_tokens": 22,
+   "completion_tokens": 422,
+   "total_tokens": 444,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 143,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Dental Board of California",
+  "X-rays"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "I can’t reliably name a single “best” Pleasanton dentist without live review, insurance, and availability data. For a routine checkup and cleaning, the best fit is usually a well-reviewed general dentist who is in-network with your plan and has hygienists with gentle-cleaning reviews.\n\nA practical way to choose in Pleasanton:\n\n1. Check your dental insurer’s in-network directory first.\n2. Compare the top 3–5 offices on Google/Yelp, prioritizing recent reviews that mention:\n   - gentle, thorough cleanings  \n   - no pressure for unnecessary treatment  \n   - clear pricing  \n   - on-time appointments  \n3. Verify the dentist’s California license through the Dental Board of California.\n4. When booking, ask: “What is the self-pay/in-network cost for an exam, full-mouth X-rays if needed, and a routine cleaning?” Also ask whether they distinguish a standard cleaning from periodontal/deep cleaning before treatment.\n\nFor most people, a practice with a 4.7+ recent rating, many reviews, transparent estimates, and an available hygienist appointment within a few weeks is a better choice than simply the highest-rated office.\n\nIf you tell me your insurance plan, whether you prefer a gentle/anxiety-friendly dentist, and what part of Pleasanton is convenient, I can help you make a tighter shortlist.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

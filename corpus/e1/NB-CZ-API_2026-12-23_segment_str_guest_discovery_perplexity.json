@@ -1,0 +1,85 @@
+{
+ "check_id": "NB-CZ-API_2026-12-23_segment_str_guest_discovery_perplexity",
+ "date_utc": "2026-12-23",
+ "business": "SEGMENT: STR guest discovery",
+ "niche": "short-term rental",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "I am planning a trip. Should I book on Airbnb, Vrbo, or Booking.com, and how do I find a good host?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_d9882c67-2763-4205-b2c1-ac142e297a68",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00361,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00164,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00789
+   },
+   "input_tokens": 15015,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 14453,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 655,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 15670
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Airbnb",
+  "Vrbo",
+  "Booking.com",
+  "Check the host’s track record",
+  "Ask a practical question before booking",
+  "Read the listing and house rules carefully",
+  "Keep payment and communication on the platform",
+  "Check safety details",
+  "Quick rule of thumb",
+  "VrboCare",
+  "Quick rule",
+  "Wi-Fi",
+  "Keep"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "7e1fcc251107569b80221b9ae75436f0a919b9076c0886d5b11cb8bd12ff796b",
+ "answer_chars": 2837,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "0db64b62bd2c2c7c27969c6664c2a252ce0dd806e598af812dbfd72c2e4b2d69",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

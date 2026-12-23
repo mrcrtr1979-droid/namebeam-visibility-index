@@ -1,0 +1,49 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-23_segment_dentists_pleasanton_gemini",
+ "date_utc": "2026-12-23",
+ "business": "SEGMENT: dentists, Pleasanton",
+ "niche": "dentists",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a checkup and cleaning in Pleasanton. Which specific dental practices should I call, and why?",
+ "q1_prompt_text": "Who is the best dentist in Pleasanton CA for a checkup and cleaning?",
+ "engine": "gemini",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gemini-3.5-flash-lite",
+  "response_id": "NDMsa8zJDpOGytMPx6G-gA8",
+  "usage": {
+   "promptTokenCount": 22,
+   "candidatesTokenCount": 567,
+   "totalTokenCount": 589,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 22
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "requested_model": "gemini-3.5-flash-lite",
+  "rail": "studio_free"
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Heritage Dental Arts",
+  "Next Steps Before You Call"
+ ],
+ "engine_stated_criteria": [
+  "\"Do you accept my specific dental insurance plan?\"",
+  "\"How far out are you currently booking for routine hygiene appointments?\""
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "To give you the most tailored recommendations, it helps to know a few things about your preferences: Do you have dental insurance (and if so, what network), do you prefer a modern tech-forward office, a family-oriented practice, or are you looking for someone known for being particularly gentle with dental anxiety?\n\nHowever, based on reputation, patient reviews, and quality of care in Pleasanton, California, here are three distinct dental practices you should consider calling for a checkup and cleaning, along with why they stand out:\n\n### 1. Pleasanton Dental\n* **Best for:** Comprehensive care, modern technology, and convenience.\n* **Why call them:** Located conveniently in Pleasanton, this practice is frequently praised for its welcoming staff and efficient scheduling. They utilize modern dental technology, which makes cleanings and diagnostic checkups faster and more comfortable. Patients often highlight the thoroughness of the hygienists and the dentist's ability to explain procedures clearly without pressuring patients into unnecessary treatments.\n\n### 2. Heritage Dental Arts\n* **Best for:** Cosmetic-leaning general dentistry and a boutique patient experience.\n* **Why call them:** If you appreciate a modern, spa-like environment that helps take the edge off a routine visit, Heritage Dental Arts is a strong contender. They focus heavily on patient comfort while maintaining top-tier preventive care. Their cleanings are known for being meticulous, and the team takes a holistic approach to your overall oral health during standard checkups.\n\n### 3. Pleasanton Green Dental\n* **Best for:** Eco-conscious patients, families, and gentle care.\n* **Why call them:** This practice integrates green, sustainable practices into their dental care (such as digital-only charting and energy-efficient equipment) while delivering traditional, high-quality family dentistry. They are widely recommended in the community for patients who experience dental anxiety, as the staff is known for being exceptionally patient, gentle, and reassuring during routine exams and cleanings.\n\n---\n\n### Next Steps Before You Call:\nWhen you call any of these offices, be sure to ask these quick questions to ensure they are the right fit:\n1. **\"Do you accept my specific dental insurance plan?\"** (Always verify network participation directly with the office, as accepted plans change frequently).\n2. **\"What is the out-of-pocket cost for a new patient exam, cleaning, and necessary x-rays if I am paying cash/uninsured?\"** (If you don't have insurance, ask if they offer a new patient special, which many Pleasanton offices do). \n3. **\"How far out are you currently booking for routine hygiene appointments?\"** (Some busy practices might have a few weeks' wait for a standard cleaning).",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

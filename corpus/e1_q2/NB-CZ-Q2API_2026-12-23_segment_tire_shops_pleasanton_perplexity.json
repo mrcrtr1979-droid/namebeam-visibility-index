@@ -1,0 +1,92 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-23_segment_tire_shops_pleasanton_perplexity",
+ "date_utc": "2026-12-23",
+ "business": "SEGMENT: tire shops, Pleasanton",
+ "niche": "tire shops",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need new tires installed in Pleasanton. Which specific tire shops should I call, and why?",
+ "q1_prompt_text": "Where should I buy tires in Pleasanton CA and who does the best installation?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_0acdf4ff-9bc5-420f-9b29-7008d09672f8",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00104,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00108,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00476
+   },
+   "input_tokens": 4707,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4153,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 430,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5137
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Pleasanton, California",
+  "Big O Tires",
+  "Costco Tire Center",
+  "Walmart Auto Care Center",
+  "Valley Tire Service",
+  "Washington St. A",
+  "Johnson Dr. Worth",
+  "Big Brand Tire",
+  "Old Santa Rita Rd. A",
+  "Rosewood Dr. Offers",
+  "Busch Rd. Sells",
+  "Costco",
+  "Big Brand Tire & Service",
+  "Big Brand",
+  "Big O",
+  "Old Santa Rita",
+  "Seever & Son’s Tire"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "f9f2eceddea2fede6a01e31d07f05749ced317d7bbcf8cb72b522d566b3da7e1",
+ "answer_chars": 1412,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "93c2265cc84d9e46398c7f44be4960b9d7521d0345a998480239f12ab8083a4e",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}
