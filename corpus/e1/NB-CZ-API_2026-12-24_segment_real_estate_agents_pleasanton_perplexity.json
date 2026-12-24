@@ -1,0 +1,83 @@
+{
+ "check_id": "NB-CZ-API_2026-12-24_segment_real_estate_agents_pleasanton_perplexity",
+ "date_utc": "2026-12-24",
+ "business": "SEGMENT: real estate agents, Pleasanton",
+ "niche": "real estate agents",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best real estate agent in Pleasanton CA to sell my house?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_0e3ed2ee-2ad0-4e3b-988e-22522e479a16",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00115,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.0009,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00469
+   },
+   "input_tokens": 5145,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4595,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 358,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5503
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Tim McGuire, Doug Buenz, and Liz Venema",
+  "Tim McGuire",
+  "Doug Buenz",
+  "Liz Venema",
+  "McGuire",
+  "Buenz and Venema",
+  "FastExpert",
+  "Zillow Pleasanton",
+  "Agent Inc",
+  "Recent Pleasanton",
+  "References from recent sellers"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "f5c9dcba7076bdaa89139c873f1949100e10bab132312ba53b0594f9e362fc6a",
+ "answer_chars": 1158,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "9820705e6c744530028785718f1bdb26cdc1d4f2e19ecde6a641a096b900a537",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

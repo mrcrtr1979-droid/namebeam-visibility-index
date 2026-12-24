@@ -1,0 +1,61 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-24_segment_oil_change_pleasanton_openai",
+ "date_utc": "2026-12-24",
+ "business": "SEGMENT: oil change, Pleasanton",
+ "niche": "oil change shops",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My car needs an oil change in Pleasanton. Which specific oil change shops should I call, and why?",
+ "q1_prompt_text": "Where is the best place to get an oil change in Pleasanton CA?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EyjdqUgWdduvWKafkdZ389uHV2mA8",
+  "usage": {
+   "prompt_tokens": 28,
+   "completion_tokens": 1101,
+   "total_tokens": 1129,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 512,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Jiffy Lube in Pleasanton",
+  "Firestone Complete Auto Care in Pleasanton",
+  "Midas in/near Pleasanton",
+  "Valvoline Instant Oil Change in nearby Dublin",
+  "Jiffy Lube for speed",
+  "Firestone/Midas for a more thorough check",
+  "Jiffy Lube",
+  "Firestone Complete Auto Care",
+  "Midas",
+  "Valvoline Instant Oil Change",
+  "Dublin",
+  "European"
+ ],
+ "engine_stated_criteria": [
+  "Your vehicle brand’s Pleasanton-area dealership",
+  "year, make, model, engine size, and whether it’s turbo/hybrid"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "I’d call these first, in this order, depending on what you value:\n\n1. **Jiffy Lube in Pleasanton** — best if you want a quick, straightforward oil change without leaving town.  \n   **Why call:** Usually the easiest same-day option, often has online coupons, and can handle conventional, blend, and full-synthetic service. Ask them to quote the *out-the-door price* including the correct filter, oil quantity, disposal fee, and any shop fees.\n\n2. **Firestone Complete Auto Care in Pleasanton** — best if you also want a basic vehicle check while it is there.  \n   **Why call:** More suitable than a pure quick-lube shop if you have warning lights, tire wear, brake concerns, or want a technician to look over fluids, belts, and the battery. Ask whether they can perform the oil change by appointment and whether the inspection is included.\n\n3. **Midas in/near Pleasanton** — good middle ground for an oil change plus routine maintenance.  \n   **Why call:** Useful if you may also need brakes, tires, filters, wipers, or a maintenance inspection. They commonly run service-package promotions, but get the final price before authorizing extras.\n\n4. **Valvoline Instant Oil Change in nearby Dublin** — best nearby alternative if Pleasanton locations are booked.  \n   **Why call:** Usually fast, drive-through style service, particularly convenient for a conventional or full-synthetic change when you do not need repairs diagnosed. Confirm wait time and whether they carry your required oil specification.\n\n5. **Your vehicle brand’s Pleasanton-area dealership** — best for newer, luxury, hybrid, or European vehicles.  \n   **Why call:** For vehicles that require a particular oil standard—such as BMW, Mercedes-Benz, Audi/VW, Subaru, Toyota hybrid, etc.—a dealer is less likely to use the wrong oil spec or filter. It may cost more, but service records and factory-spec parts can be worthwhile.\n\nWhen you call, give them your **year, make, model, engine size, and whether it’s turbo/hybrid**, then ask:\n\n- “What is the **out-the-door price** for the manufacturer-required oil and filter?”\n- “How many quarts does that price include?”\n- “What oil brand, viscosity, and specification will you use?”\n- “Do I need an appointment, and what is the current wait?”\n- “Will you reset the oil-life monitor and note the service in the maintenance record?”\n\nFor most cars, I’d start with **Jiffy Lube for speed**, **Firestone/Midas for a more thorough check**, or the **dealer for a newer or premium vehicle**. Avoid approving flushes, additives, or extra services unless they can point to the recommendation in your owner’s manual or show a real issue.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

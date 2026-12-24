@@ -1,0 +1,78 @@
+{
+ "check_id": "NB-CZ-API_2026-12-24_segment_hvac_houston_perplexity",
+ "date_utc": "2026-12-24",
+ "business": "SEGMENT: HVAC, Houston",
+ "niche": "hvac repair and replacement",
+ "market": "Houston TX",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best HVAC company in Houston for AC repair?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_df3e46dd-1829-4e83-8936-3cbc2ecc2336",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00246,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00051,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00561
+   },
+   "input_tokens": 10385,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 9839,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 204,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 10589
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Bodensteiner Service Inc",
+  "Air Star Now",
+  "Texas HVAC",
+  "AC repair",
+  "Bodensteiner Service",
+  "Texas HVAC license"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "d5048704b0c0d28c850ffd014e47b6ae51c57047266edc9947e23e50ef236dd0",
+ "answer_chars": 532,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "cda3e15f2100002e08881d4af35395b7eb84a851bcb71fa3a9acdd022b05031b",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

@@ -1,0 +1,72 @@
+{
+ "check_id": "NB-CZ-API_2026-12-24_segment_health_insurance_kansas_city_openai",
+ "date_utc": "2026-12-24",
+ "business": "SEGMENT: health insurance, Kansas City",
+ "niche": "health insurance brokers",
+ "market": "Kansas City MO",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best health insurance broker in Kansas City to help me pick a plan?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Eyhd7d11QIohAeuqtF46bUv0fFHWc",
+  "usage": {
+   "prompt_tokens": 23,
+   "completion_tokens": 882,
+   "total_tokens": 905,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 357,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Missouri residents",
+  "HealthCare.gov → Find Local Help",
+  "Kansas residents",
+  "Kansas Navigator Program",
+  "Medicare",
+  "Missouri CLAIM",
+  "Kansas SHICK",
+  "Missouri Department of Commerce & Insurance",
+  "Kansas Insurance Department",
+  "HealthCare.gov",
+  "Missouri and Kansas",
+  "Individual ACA",
+  "Missouri Department of Commerce",
+  "Kansas City-side ZIP",
+  "SHICK",
+  "CLAIM",
+  "In Missouri",
+  "ACA/Marketplace",
+  "Find Local Help",
+  "KC Broker",
+  "ZIP code",
+  "Marketplace and off-Marketplace",
+  "Marketplace Navigator"
+ ],
+ "engine_stated_criteria": [
+  "independent, health-insurance-focused broker licensed in your state",
+  "Are you licensed in Missouri, Kansas, or both?",
+  "Which insurance companies do you represent?",
+  "Can you help with HealthCare.gov enrollment and subsidy estimates?",
+  "Do you charge me a fee?"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "There isn’t one objectively “best” broker for all Kansas City residents—especially because Missouri and Kansas have different individual-market options, and the right choice depends on whether you need ACA/Marketplace coverage, Medicare, a family plan, or small-business benefits.\n\nFor most individuals/families, my strongest recommendation is to start with a **free, unbiased Marketplace navigator** rather than a broker:\n\n- **Missouri residents:** use **HealthCare.gov → “Find Local Help”** and look for a certified navigator/assister in the Kansas City area.  \n- **Kansas residents:** use **HealthCare.gov → “Find Local Help”** or the **Kansas Navigator Program**.\n- **Medicare:** use **Missouri CLAIM** (Missouri) or **Kansas SHICK** (Kansas). These counseling programs are not sales agencies and can compare Medicare choices without steering you to a carrier.\n\nIf you prefer a broker, choose an **independent, health-insurance-focused broker licensed in your state**—not a captive agent who represents only one insurer. A good KC broker should be willing to compare Marketplace and off-Marketplace options, explain subsidy eligibility, and verify whether your doctors and hospitals are in-network.\n\nBefore hiring one, ask:\n\n1. **Are you licensed in Missouri, Kansas, or both?**  \n2. **Which insurance companies do you represent?** Ask for the full carrier list.  \n3. **Can you help with HealthCare.gov enrollment and subsidy estimates?**  \n4. **Do you charge me a fee?** Individual ACA brokers are commonly paid by insurers, so there often is no direct charge—but get that confirmed.  \n5. **Will you verify my doctors, prescriptions, and preferred hospitals in the plan network?**  \n6. **Will you provide plan comparisons in writing, including deductible, out-of-pocket maximum, and network type?**\n\nYou can verify a broker’s license through the **Missouri Department of Commerce & Insurance** or the **Kansas Insurance Department** producer/agent lookup before sharing personal information.\n\nOne important point: a broker generally does **not** make an ACA plan cost more than buying it yourself, but they may not represent every insurer or plan. If you qualify for subsidies, make sure the application is completed through **HealthCare.gov**, not just an insurer’s website.\n\nFor a personalized shortlist, the key details are your Kansas City-side ZIP code, age(s), household income range, whether you need Marketplace/Medicare/employer coverage, and which doctors or hospitals you want to keep.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}
