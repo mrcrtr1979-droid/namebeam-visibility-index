@@ -1,0 +1,60 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-25_segment_roofing_denver_openai",
+ "date_utc": "2026-12-25",
+ "business": "SEGMENT: roofing, Denver",
+ "niche": "residential roofing",
+ "market": "Denver CO",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My roof has hail damage in Denver. Which specific roofing companies should I call, and why?",
+ "q1_prompt_text": "Who is the best roofer in Denver for hail damage repair?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Ez6CJ02hVLjS1kAwd0pmRgzYmnoOi",
+  "usage": {
+   "prompt_tokens": 25,
+   "completion_tokens": 1154,
+   "total_tokens": 1179,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 491,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Roper Roofing & Solar",
+  "Formula Roofing & Remodeling",
+  "Interstate Roofing",
+  "Colorado Roofing Association member directory",
+  "GAF/OWENS CORNING contractor locator",
+  "Roper, Formula, and Interstate",
+  "Roper Roofing",
+  "Longstanding Colorado",
+  "Formula Roofing",
+  "Colorado Roofing Association",
+  "OWENS CORNING",
+  "Denver-area",
+  "Colorado Roofing",
+  "Roofing Association"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For a Denver hail-damage claim, I’d call **three established local companies for inspections and written scopes**, then compare them against your insurer’s estimate:\n\n1. **Roper Roofing & Solar**\n   - **Why call:** Longstanding Colorado company with substantial Denver-metro hail and insurance-claim experience. They handle residential roofing and related exterior work, which matters if hail damaged gutters, siding, skylights, or solar equipment too.\n   - **Best for:** A larger, established contractor with experience coordinating storm-restoration work.\n\n2. **Formula Roofing & Remodeling**\n   - **Why call:** Denver-area company with a long local history and a focus on roof replacement/repair and insurance restoration. They are worth including as a comparison bid because they routinely work with Colorado hail claims.\n   - **Best for:** Getting a detailed roof-and-exterior scope, not just a quick “you need a new roof” opinion.\n\n3. **Interstate Roofing**\n   - **Why call:** Another long-running Colorado roofing contractor with experience in Denver’s hail-prone market and in residential insurance claims.\n   - **Best for:** A third, independent assessment and pricing/scope comparison.\n\nIf you want a fourth bid, use the **Colorado Roofing Association member directory** or the **GAF/OWENS CORNING contractor locator** to find a nearby company with a currently active manufacturer credential. Credentials and ownership can change, so verify them directly rather than relying on a logo on a truck or website.\n\n### What to ask each company\nAsk every roofer the same questions:\n\n- “Will you provide a **written inspection report** with photos and a line-item scope?”\n- “Can you show me your **current Denver/Colorado contractor licensing**, general-liability insurance, and workers’ compensation coverage?”\n- “What shingle manufacturer certifications do you currently hold?”\n- “Will you install to manufacturer requirements and register the warranty?”\n- “Will you meet my adjuster if needed—but without acting as a public adjuster or promising coverage?”\n- “What are the deductible, supplements, ventilation, decking, flashing, and permit assumptions in your estimate?”\n- “Who performs the work: your own crews or subcontractors?”\n- “What is your workmanship warranty, in writing?”\n\n### Denver/Colorado-specific cautions\n- **Do not sign an assignment of benefits, broad contingency contract, or “authorization to proceed” before you understand it.**\n- Be wary of anyone offering to “cover,” “waive,” or rebate your insurance deductible. Colorado law restricts that practice, and it can create claim problems.\n- Don’t choose solely on “we can get you a free roof.” Your insurer—not the roofer—decides covered damage.\n- A legitimate contractor should be comfortable giving you time to compare bids and should not pressure you because “the hail crews are leaving town tomorrow.”\n\n### Practical next step\nCall **Roper, Formula, and Interstate** and schedule inspections. If at least two agree there is functional hail damage, submit the best photo documentation and scope to your insurer. If their scopes differ, ask each contractor to explain specifically: number of hail hits per test square, damaged components, repairability, and whether code/ordinance coverage may apply.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

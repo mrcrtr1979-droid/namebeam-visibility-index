@@ -1,0 +1,81 @@
+{
+ "check_id": "NB-CZ-API_2026-12-25_segment_roofing_miami_perplexity",
+ "date_utc": "2026-12-25",
+ "business": "SEGMENT: roofing, Miami",
+ "niche": "residential roofing",
+ "market": "Miami FL",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best roofing company in Miami for hurricane-rated roof replacement?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_141e2b7c-cadf-4b85-9c0e-04d20804c562",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00126,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00063,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00453
+   },
+   "input_tokens": 5568,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 5020,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 253,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5821
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "T&S Roofing Systems",
+  "CCC1326032",
+  "Miami-Dade Notice of Acceptance",
+  "Miami-Dade",
+  "Notice of Acceptance",
+  "Notice of Acceptance (NOA)",
+  "Dade Notice of Acceptance",
+  "Miami-Dade Notice of Acceptance (NOA)",
+  "Florida roofing license"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "7b136e379280ec18e1c33aaffaeb3b9cf101f2cdf6b99f942a4dd68ed2ca0473",
+ "answer_chars": 817,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "f6a58c818aaad5128c658edf6823ee8330241cd1097556fe1a1ddf0d83119836",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

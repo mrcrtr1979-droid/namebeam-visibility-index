@@ -1,0 +1,80 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-25_segment_hvac_houston_openai",
+ "date_utc": "2026-12-25",
+ "business": "SEGMENT: HVAC, Houston",
+ "niche": "hvac repair and replacement",
+ "market": "Houston TX",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My AC needs repair in Houston. Which specific HVAC companies should I call, and why?",
+ "q1_prompt_text": "Who is the best HVAC company in Houston for AC repair?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Ez6AQq8uucY0Xogf3SvAXMhPU3fG2",
+  "usage": {
+   "prompt_tokens": 24,
+   "completion_tokens": 1231,
+   "total_tokens": 1255,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 392,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "The Lee Thompson Co",
+  "Richmond’s Air",
+  "Air Tech of Houston",
+  "John Moore Services",
+  "Abacus Plumbing, Air Conditioning & Electrical",
+  "Village Plumbing & Air",
+  "John Moore",
+  "Abacus",
+  "Lee Thompson",
+  "Texas Department of Licensing and Regulation (TDLR)",
+  "Off",
+  "Good Houston-area",
+  "Long-established Houston HVAC-focused",
+  "Richmond",
+  "Air",
+  "HVAC-centered",
+  "Houston-area HVAC",
+  "Large Houston",
+  "Abacus Plumbing",
+  "Air Conditioning",
+  "Village Plumbing",
+  "Established Houston",
+  "Inner Loop Houston",
+  "Texas HVAC",
+  "Houston ZIP",
+  "AC repair",
+  "Houston HVAC",
+  "In Texas",
+  "Inner Loop",
+  "HVAC-focused",
+  "Texas HVAC contractor license"
+ ],
+ "engine_stated_criteria": [
+  "If the AC is completely out and it’s very hot",
+  "If someone says you need a full replacement"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For a Houston AC repair, I’d call **three companies for diagnosis/pricing**, not just one—Houston’s heat and humidity make a rushed replacement recommendation expensive.\n\n### Good Houston-area companies to put on your call list\n\n1. **The Lee Thompson Co.**\n   - **Why call:** Long-established Houston HVAC-focused company with a strong local reputation for residential repair and replacement.\n   - **Best for:** A thorough diagnosis, older systems, and a second opinion before authorizing a major repair or replacement.\n\n2. **Richmond’s Air**\n   - **Why call:** Local, HVAC-centered contractor rather than a broad national franchise. Often a good choice if you prefer an independent company and want repair-first advice.\n   - **Best for:** Routine failures—capacitors, contactors, drain-line issues, blower problems, refrigerant diagnostics—and replacement quotes.\n\n3. **Air Tech of Houston**\n   - **Why call:** Houston-area HVAC specialist that handles service, maintenance, and system replacement.\n   - **Best for:** Comparing a locally focused contractor’s diagnosis against a larger service company’s recommendation.\n\n4. **John Moore Services**\n   - **Why call:** Large Houston service company with broad dispatch capacity and HVAC, electrical, and plumbing capabilities.\n   - **Best for:** Urgent or after-hours situations, or when the AC issue might involve electrical power, a thermostat, breaker, or condensate-drain problem.\n\n5. **Abacus Plumbing, Air Conditioning & Electrical**\n   - **Why call:** Another larger Houston-area option with HVAC plus plumbing/electrical support.\n   - **Best for:** Fast scheduling, emergency needs, and homes where an AC leak/drain issue may also have caused water damage or plumbing concerns.\n\n6. **Village Plumbing & Air**\n   - **Why call:** Established Houston home-services company with HVAC service alongside plumbing.\n   - **Best for:** Central/Inner Loop Houston homeowners who value a company that can address both AC and condensate-drain/plumbing-related issues.\n\n### My practical recommendation\n\n- **If the AC is completely out and it’s very hot:** Call **John Moore** or **Abacus** first for fastest availability, while also booking **Lee Thompson** or **Richmond’s Air** for a comparison diagnosis.\n- **If it’s cooling weakly, freezing up, leaking, or running constantly:** Start with **Lee Thompson, Richmond’s Air, and Air Tech of Houston**. These are the kinds of problems where a careful diagnosis matters most.\n- **If someone says you need a full replacement:** Get at least **two more opinions**, especially if the proposed repair is under roughly 30–40% of the cost of a new system.\n\n### What to ask when you call\n\nAsk these exact questions:\n\n1. “Do you service my ZIP code, and what is the diagnostic/service-call fee?”\n2. “Will that fee be applied toward the repair?”\n3. “Can you provide the technician’s diagnosis and repair options in writing?”\n4. “What is the Texas HVAC contractor license number?”\n5. “If refrigerant is recommended, will you identify and document the leak or explain why replacement is necessary?”\n6. “Is the quoted repair covered by parts and labor warranty?”\n\nIn Texas, verify the contractor’s license through the **Texas Department of Licensing and Regulation (TDLR)** before approving a major repair or replacement.\n\n### Before the technician arrives\n\n- Set the thermostat to **Off** if the system is frozen/iced over.\n- Replace a visibly clogged return-air filter.\n- Check that the breaker is not tripped—but don’t repeatedly reset it.\n- Note whether the outdoor unit runs, whether air is warm/cool, and whether there is water near the indoor unit.\n- Avoid adding refrigerant without a diagnosis; low refrigerant usually indicates a leak, not normal “usage.”\n\nIf you share your Houston ZIP code and the symptom—no cooling, frozen coil, water leak, strange noise, breaker trips, or high humidity—I can narrow this to the best two or three companies and tell you what repair is most likely.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

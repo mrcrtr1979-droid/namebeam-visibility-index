@@ -1,0 +1,90 @@
+{
+ "check_id": "NB-CZ-API_2026-12-25_segment_short_term_rental_branson_perplexity",
+ "date_utc": "2026-12-25",
+ "business": "SEGMENT: short-term rental, Branson",
+ "niche": "short-term rental / Airbnb",
+ "market": "Branson MO",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Where should I stay in Branson Missouri, an Airbnb or a hotel, and which specific places are best?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_b515268c-bb75-477b-ad8b-08f59a24d60e",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00113,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00123,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.005
+   },
+   "input_tokens": 5060,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4504,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 493,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5553
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Short answer",
+  "Lodge of the Ozarks",
+  "Still Waters Resort",
+  "Hilton Promenade at Branson Landing",
+  "Chateau on the Lake",
+  "Indian Point",
+  "Hilton Promenade",
+  "Table Rock",
+  "Landing",
+  "The Strip",
+  "Highway",
+  "The Landing",
+  "Still Waters",
+  "Branson Landing / downtown",
+  "Table Rock Lake / Indian Point",
+  "My practical recommendation"
+ ],
+ "engine_stated_criteria": [
+  "A resort splurge — best if the property is part of the vacation"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "0ca51e166d8854a4e9d9b32490f4008bb1ca0b64f9387d74192aa0204e06a7b5",
+ "answer_chars": 1826,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "28495602459a4a907c29feeb49a2946f8df59353f88425a33f9ac51a76d55864",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

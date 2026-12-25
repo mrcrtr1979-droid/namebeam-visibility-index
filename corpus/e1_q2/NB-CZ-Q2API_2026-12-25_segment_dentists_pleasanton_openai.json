@@ -1,0 +1,56 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-25_segment_dentists_pleasanton_openai",
+ "date_utc": "2026-12-25",
+ "business": "SEGMENT: dentists, Pleasanton",
+ "niche": "dentists",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a checkup and cleaning in Pleasanton. Which specific dental practices should I call, and why?",
+ "q1_prompt_text": "Who is the best dentist in Pleasanton CA for a checkup and cleaning?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Ez5nE94aX22Ko5F8mRSuEUtl5QYRg",
+  "usage": {
+   "prompt_tokens": 28,
+   "completion_tokens": 1078,
+   "total_tokens": 1106,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 512,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Pleasanton Smile Dental",
+  "Pleasanton Ridge Dental",
+  "Harvest Park Dental Care",
+  "Amador Dental & Orthodontics",
+  "Bright Now! Dental in/near Pleasanton",
+  "Bright Now!",
+  "X-rays",
+  "Harvest Park. General",
+  "Amador Dental",
+  "Bright Now"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For a routine checkup and cleaning in Pleasanton, I’d start by calling these general/family dental offices. They should all be appropriate for a new-patient exam, X-rays if needed, and a standard cleaning:\n\n1. **Pleasanton Smile Dental**  \n   **Why call:** A general-dentistry-focused office, so routine preventive care—exams, cleanings, fillings, crowns, etc.—is core to what they do. A good first choice if you want an ongoing local dentist rather than a one-off cleaning.\n\n2. **Pleasanton Ridge Dental**  \n   **Why call:** Another general/family-practice option for preventive and restorative care. Worth calling if you prefer a smaller local-practice feel and want to establish regular six-month visits.\n\n3. **Harvest Park Dental Care**  \n   **Why call:** Convenient option if you are near Hopyard Road/Harvest Park. General dental offices like this are typically well suited to straightforward checkups and hygiene appointments.\n\n4. **Amador Dental & Orthodontics**  \n   **Why call:** A broader multi-service practice can be useful if you want flexibility in appointment availability or think you may eventually need orthodontic, cosmetic, or restorative work in addition to routine care.\n\n5. **Bright Now! Dental in/near Pleasanton**  \n   **Why call:** A practical choice if your priority is scheduling convenience, extended availability, online booking, or broad insurance-plan participation. Chain offices can sometimes have more appointment capacity than smaller practices.\n\n### How I’d choose among them\nCall **Pleasanton Smile Dental** and **Pleasanton Ridge Dental** first if you want a long-term neighborhood dentist. Call **Bright Now!** first if you need the earliest available appointment or are especially focused on insurance/network access.\n\nWhen you call, ask these exact questions:\n\n- “Are you accepting new adult patients for a **routine exam and cleaning**?”\n- “What is your **earliest hygiene appointment**?”\n- “Do you take my insurance plan, and are you **in network**?”\n- “What will my estimated out-of-pocket cost be for a new-patient exam, needed X-rays, and a standard cleaning?”\n- “If the hygienist finds gum disease, will you tell me the price before doing periodontal scaling/deep cleaning?”\n- “Can the exam and cleaning be done in the **same visit**?”\n\nThat last pricing question matters: a normal cleaning is often covered differently from a “deep cleaning”/scaling and root planing, which may be recommended if there is significant gum inflammation or periodontal disease.\n\nBefore booking, verify the practice’s current location, new-patient status, insurance participation, and recent patient reviews, since those details can change.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

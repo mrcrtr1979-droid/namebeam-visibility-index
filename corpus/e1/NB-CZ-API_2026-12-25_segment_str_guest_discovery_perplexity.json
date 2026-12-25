@@ -1,0 +1,78 @@
+{
+ "check_id": "NB-CZ-API_2026-12-25_segment_str_guest_discovery_perplexity",
+ "date_utc": "2026-12-25",
+ "business": "SEGMENT: STR guest discovery",
+ "niche": "short-term rental",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "I am planning a trip. Should I book on Airbnb, Vrbo, or Booking.com, and how do I find a good host?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_3f776aaa-28c9-49ef-9fc1-37697fea1223",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.004,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00112,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00776
+   },
+   "input_tokens": 16561,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 15999,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 449,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 17010
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Airbnb",
+  "Vrbo",
+  "Booking.com",
+  "To find a good host and listing",
+  "Keep",
+  "To find a good host"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "f6039312307d82b530789fe64274a68444675074920034fefc1f64a0f1f438fb",
+ "answer_chars": 1707,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "96b4db9925278a0f4a53638f6a88f0a772c4749fc36b063d1a02ffcd0869bb36",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

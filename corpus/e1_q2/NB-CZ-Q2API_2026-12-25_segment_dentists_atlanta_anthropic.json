@@ -1,0 +1,46 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-25_segment_dentists_atlanta_anthropic",
+ "date_utc": "2026-12-25",
+ "business": "SEGMENT: dentists, Atlanta",
+ "niche": "dentists",
+ "market": "Atlanta GA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a dental implant in Atlanta. Which specific dental practices should I call, and why?",
+ "q1_prompt_text": "Who is the best dentist in Atlanta for a dental implant?",
+ "engine": "anthropic",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "anthropic.claude-haiku-4-5-20251001-v1:0",
+  "response_id": "msg_bdrk_3frgwb5vb6ydxxnwrwv6w46akch7v5mlwl6qs4v64dypgb7k55sq",
+  "usage": {
+   "input_tokens": 27,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 279,
+   "service_tier": "standard"
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Verify experience",
+  "Insurance/payment",
+  "Consultation",
+  "American Academy of Implant Dentistry",
+  "Implant Dentistry"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "I'd suggest a practical approach rather than specific recommendations I can't verify:\n\n**How to find qualified implant dentists:**\n\n- **Check credentials**: Look for dentists with prosthodontics or implant-specific training/certification (American Academy of Implant Dentistry is a good marker)\n- **Verify experience**: Ask how many implants they've placed and request before/after cases similar to yours\n- **Insurance/payment**: Call ahead about your coverage and financing options\n- **Reviews**: Check Google, Healthgrades, and Zocdoc for patient feedback on outcomes and experience\n- **Consultation**: Most offer free or low-cost initial consultations—use this to assess communication style and comfort level\n\n**Questions to ask:**\n- What's their implant success rate?\n- Do they handle complications if they arise?\n- What's included in aftercare?\n- Timeline and total cost breakdown?\n\n**Red flags:**\n- Pressure to decide immediately\n- Unusually cheap pricing\n- Vague experience claims\n\nSince implants are significant (cost, time, outcomes), it's worth calling 2-3 practices to compare rather than picking one sight unseen.\n\nWould it help to know what specific factors matter most to you (cost, speed, location)?",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

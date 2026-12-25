@@ -1,0 +1,66 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-25_segment_oil_change_pleasanton_openai",
+ "date_utc": "2026-12-25",
+ "business": "SEGMENT: oil change, Pleasanton",
+ "niche": "oil change shops",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My car needs an oil change in Pleasanton. Which specific oil change shops should I call, and why?",
+ "q1_prompt_text": "Where is the best place to get an oil change in Pleasanton CA?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Ez5oGFvbfgAz42oiVXEtuxlcBX14Y",
+  "usage": {
+   "prompt_tokens": 28,
+   "completion_tokens": 1248,
+   "total_tokens": 1276,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 487,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Valvoline Instant Oil Change — Pleasanton/Dublin area",
+  "Jiffy Lube — Pleasanton",
+  "Watch for",
+  "Firestone Complete Auto Care — Pleasanton",
+  "Midas — Pleasanton/Dublin area",
+  "Usually worth the extra cost for",
+  "Normal commuter car, just need oil soon",
+  "Valvoline",
+  "Jiffy Lube",
+  "Firestone",
+  "Midas",
+  "Valvoline Instant Oil Change",
+  "Dublin",
+  "Watch",
+  "Firestone Complete Auto Care",
+  "Audi",
+  "European",
+  "Land Rover"
+ ],
+ "engine_stated_criteria": [
+  "You also want a real inspection"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "Assuming you mean Pleasanton, California, I’d call these in this order:\n\n1. **Valvoline Instant Oil Change — Pleasanton/Dublin area**  \n   **Why:** Usually the best choice if you want a quick, no-appointment oil change and want to stay in the car. They tend to be good at handling conventional, synthetic-blend, and full-synthetic services without trying to turn it into a large repair visit.  \n   **Ask:** “Do you have the exact oil specification my car requires, and what is the out-the-door price including filter and fees?”\n\n2. **Jiffy Lube — Pleasanton**  \n   **Why:** Convenient, generally easy to book or walk in, and often has online coupons. A good comparison quote to Valvoline, especially for mainstream Japanese, Korean, and domestic vehicles.  \n   **Watch for:** Confirm the quoted price includes the correct amount of synthetic oil; some cars take 6–8+ quarts and the advertised price may cover less.\n\n3. **Firestone Complete Auto Care — Pleasanton**  \n   **Why:** Better choice if you also want a quick vehicle inspection, tire-pressure check, brake/tire assessment, or if you suspect you may need more than just oil. They can schedule an appointment and document service history.  \n   **Best for:** Cars that are overdue for maintenance or have a warning light, leak, uneven tire wear, etc.\n\n4. **Midas — Pleasanton/Dublin area**  \n   **Why:** Worth calling for a competing quote, particularly if you want an oil change plus a basic multipoint inspection. They may be more useful than a quick-lube shop if they find something that genuinely needs attention.  \n   **Watch for:** Get any recommended repairs in writing and compare before authorizing non-urgent work.\n\n5. **Your car’s dealership service department — e.g., Toyota, Honda, BMW, Mercedes-Benz, Audi, etc.**  \n   **Why:** This is the safest call if your car is still under warranty, has a maintenance plan, is European/luxury, is hybrid/plug-in hybrid, or requires a particular manufacturer oil approval. The dealer will be most likely to use the exact factory-spec oil and filter and update the service record.  \n   **Usually worth the extra cost for:** BMW/MINI, Mercedes, Audi/VW, Porsche, Volvo, Land Rover, newer hybrids, and vehicles with electronic service-record requirements.\n\n### My practical recommendation\n- **Normal commuter car, just need oil soon:** Call **Valvoline** and **Jiffy Lube** first; choose the one that confirms the correct oil spec and gives the lower all-in quote.  \n- **You also want a real inspection:** Call **Firestone** or **Midas**.  \n- **European, luxury, hybrid, under warranty, or unusually specific oil requirement:** Call the **dealer** first, then compare with an independent shop only if it can document use of the exact required oil specification.\n\n### What to say when you call\nGive them your **year, make, model, engine, and mileage** and ask:\n\n> “What is the total out-the-door price for a full-synthetic oil and filter change using the manufacturer-required oil specification? Does that include the filter, oil-disposal fee, shop supplies, and any extra quarts? Do I need an appointment?”\n\nDo not choose solely on the advertised oil-change price—correct oil specification and total price matter more. If you tell me your car’s year, make, model, engine, and approximate mileage, I can narrow this to the best two shops and tell you what oil/specification to request.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

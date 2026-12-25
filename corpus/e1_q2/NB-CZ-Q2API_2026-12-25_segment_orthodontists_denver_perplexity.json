@@ -1,0 +1,97 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-25_segment_orthodontists_denver_perplexity",
+ "date_utc": "2026-12-25",
+ "business": "SEGMENT: orthodontists, Denver",
+ "niche": "orthodontists",
+ "market": "Denver CO",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need braces or Invisalign in Denver. Which specific orthodontists should I call, and why?",
+ "q1_prompt_text": "Who is the best orthodontist in Denver for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_5c499366-71f4-4a29-8b47-0504d83b7fdf",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00122,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00147,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00533
+   },
+   "input_tokens": 5440,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4887,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 588,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 6028
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Central Park Orthodontics — Dr. Spencer Schneider",
+  "Speaks Orthodontics — Dr. Clif Speaks",
+  "Benson Orthodontics — Dr. Ross Schwartz",
+  "Owens Orthodontics",
+  "Central Park Orthodontics",
+  "Dr. Spencer Schneider",
+  "Invisalign. A",
+  "Central Park",
+  "Lowry Orthodontics",
+  "Drs. Joanna Levin and Kristen Lowe",
+  "Offers",
+  "Invisalign",
+  "Rampart Way",
+  "Speaks Orthodontics",
+  "Dr. Clif Speaks",
+  "Benson Orthodontics",
+  "Dr. Ross Schwartz",
+  "Offers Invisalign",
+  "Dr. Ginny Baker",
+  "Cherry Creek",
+  "Board-Certified Orthodontist",
+  "AAO member"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "7b84b0c566d271843843d731c22502feb846478c80ef3853819babe53132f7cc",
+ "answer_chars": 2103,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "c5df490bed870b66c0777762d8c55a5cf21ab6ae6052d1cace9352c6f2a300ca",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

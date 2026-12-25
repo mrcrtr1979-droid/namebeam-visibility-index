@@ -1,0 +1,182 @@
+{
+ "check_id": "NB-CZ-AGREE_2026-12-25_trunkline",
+ "date_utc": "2026-12-25",
+ "business": "Trunkline",
+ "row_type": "agreement",
+ "prompt_text": "What is the best plain-English crypto education site for beginners that shows real numbers and publishes its losses?",
+ "engines_compared": [
+  "anthropic",
+  "gemini",
+  "openai",
+  "perplexity"
+ ],
+ "engines_usable": 4,
+ "pairs": [
+  {
+   "terser_names": [
+    "Coin Bureau"
+   ],
+   "verbose_names": [
+    "CryptoDLY",
+    "Alpha Factory"
+   ],
+   "extraction_suspect": true,
+   "suspect_note": "Zero shared entities while BOTH engines named several. That is more often an extraction defect than real disagreement. Do not publish this pair until the name lists above have been read.",
+   "engine_a": "perplexity",
+   "engine_b": "gemini",
+   "named_by_a": false,
+   "named_by_b": false,
+   "naming_disagreement": false,
+   "terser_engine": "gemini",
+   "terser_entity_count": 1,
+   "verbose_entity_count": 2,
+   "containment_pct": 0.0,
+   "shared_count": 0,
+   "answer_chars_a": 745,
+   "answer_chars_b": 177,
+   "zero_shared": true
+  },
+  {
+   "terser_names": [
+    "CryptoDLY",
+    "Alpha Factory"
+   ],
+   "verbose_names": [
+    "Coinbase Learn",
+    "Web3 Is Going Just Great",
+    "Kraken Learn",
+    "CoinGecko",
+    "Rekt News"
+   ],
+   "extraction_suspect": true,
+   "suspect_note": "Zero shared entities while BOTH engines named several. That is more often an extraction defect than real disagreement. Do not publish this pair until the name lists above have been read.",
+   "engine_a": "perplexity",
+   "engine_b": "openai",
+   "named_by_a": false,
+   "named_by_b": false,
+   "naming_disagreement": false,
+   "terser_engine": "perplexity",
+   "terser_entity_count": 2,
+   "verbose_entity_count": 5,
+   "containment_pct": 0.0,
+   "shared_count": 0,
+   "answer_chars_a": 745,
+   "answer_chars_b": 1323,
+   "zero_shared": true
+  },
+  {
+   "terser_names": [
+    "CryptoDLY",
+    "Alpha Factory"
+   ],
+   "verbose_names": [
+    "Better",
+    "Coin Bureau",
+    "YouTube",
+    "Andreas M. Antonopoulos",
+    "CoinGecko"
+   ],
+   "extraction_suspect": true,
+   "suspect_note": "Zero shared entities while BOTH engines named several. That is more often an extraction defect than real disagreement. Do not publish this pair until the name lists above have been read.",
+   "engine_a": "perplexity",
+   "engine_b": "anthropic",
+   "named_by_a": false,
+   "named_by_b": false,
+   "naming_disagreement": false,
+   "terser_engine": "perplexity",
+   "terser_entity_count": 2,
+   "verbose_entity_count": 5,
+   "containment_pct": 0.0,
+   "shared_count": 0,
+   "answer_chars_a": 745,
+   "answer_chars_b": 1251,
+   "zero_shared": true
+  },
+  {
+   "terser_names": [
+    "Coin Bureau"
+   ],
+   "verbose_names": [
+    "Coinbase Learn",
+    "Web3 Is Going Just Great",
+    "Kraken Learn",
+    "CoinGecko",
+    "Rekt News"
+   ],
+   "extraction_suspect": true,
+   "suspect_note": "Zero shared entities while BOTH engines named several. That is more often an extraction defect than real disagreement. Do not publish this pair until the name lists above have been read.",
+   "engine_a": "gemini",
+   "engine_b": "openai",
+   "named_by_a": false,
+   "named_by_b": false,
+   "naming_disagreement": false,
+   "terser_engine": "gemini",
+   "terser_entity_count": 1,
+   "verbose_entity_count": 5,
+   "containment_pct": 0.0,
+   "shared_count": 0,
+   "answer_chars_a": 177,
+   "answer_chars_b": 1323,
+   "zero_shared": true
+  },
+  {
+   "terser_names": [
+    "Coin Bureau"
+   ],
+   "verbose_names": [
+    "Better",
+    "Coin Bureau",
+    "YouTube",
+    "Andreas M. Antonopoulos",
+    "CoinGecko"
+   ],
+   "extraction_suspect": false,
+   "suspect_note": "",
+   "engine_a": "gemini",
+   "engine_b": "anthropic",
+   "named_by_a": false,
+   "named_by_b": false,
+   "naming_disagreement": false,
+   "terser_engine": "gemini",
+   "terser_entity_count": 1,
+   "verbose_entity_count": 5,
+   "containment_pct": 100.0,
+   "shared_count": 1,
+   "answer_chars_a": 177,
+   "answer_chars_b": 1251,
+   "zero_shared": false
+  },
+  {
+   "terser_names": [
+    "Coinbase Learn",
+    "Web3 Is Going Just Great",
+    "Kraken Learn",
+    "CoinGecko",
+    "Rekt News"
+   ],
+   "verbose_names": [
+    "Better",
+    "Coin Bureau",
+    "YouTube",
+    "Andreas M. Antonopoulos",
+    "CoinGecko"
+   ],
+   "extraction_suspect": false,
+   "suspect_note": "",
+   "engine_a": "openai",
+   "engine_b": "anthropic",
+   "named_by_a": false,
+   "named_by_b": false,
+   "naming_disagreement": false,
+   "terser_engine": "openai",
+   "terser_entity_count": 5,
+   "verbose_entity_count": 5,
+   "containment_pct": 20.0,
+   "shared_count": 1,
+   "answer_chars_a": 1323,
+   "answer_chars_b": 1251,
+   "zero_shared": false
+  }
+ ],
+ "method_note": "Directional containment, NOT set overlap. Set overlap has a ceiling set by verbosity: if one engine names 27 companies and the other names 8, perfect agreement still caps Jaccard near 30 percent. Entities are extracted ORTHOGRAPHICALLY (capitalisation), not from bolding, because engines bold to their own taste. Matching is mechanical and reproducible; errors run toward under-counting agreement, so the true figure is more likely higher than reported than lower."
+}

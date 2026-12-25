@@ -1,0 +1,84 @@
+{
+ "check_id": "NB-CZ-API_2026-12-25_segment_orthodontists_charlotte_perplexity",
+ "date_utc": "2026-12-25",
+ "business": "SEGMENT: orthodontists, Charlotte",
+ "niche": "orthodontists",
+ "market": "Charlotte NC",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best orthodontist in Charlotte for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_57456d5a-4d92-47fe-b84f-fbd4f956409e",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00124,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00075,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00463
+   },
+   "input_tokens": 5493,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4946,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 300,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5793
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Webb & Goldsmith Orthodontics",
+  "Bond Orthodontics",
+  "Lineberger Orthodontics",
+  "Connolly Orthodontics",
+  "Invisalign. Based",
+  "Goldsmith Orthodontics",
+  "SouthPark",
+  "Invisalign",
+  "Dr. Victor Bond",
+  "Ballantyne and Matthews",
+  "Ballantyne",
+  "Orthodontics"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "d675a11158f589de95a5e82b39af1105708552c228bb13fea69f4bf3b2b7ceae",
+ "answer_chars": 1114,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "9cdedff356a328948755a53aac5cc427b2a6cc890ee2e2ffe46e4c1ed7be6dce",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

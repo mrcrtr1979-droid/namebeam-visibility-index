@@ -1,0 +1,58 @@
+{
+ "check_id": "NB-CZ-API_2026-12-25_segment_str_host_tooling_openai",
+ "date_utc": "2026-12-25",
+ "business": "SEGMENT: STR host tooling",
+ "niche": "short-term rental software",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best tool for an Airbnb host to set nightly pricing and analyze a market before buying?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Ez59oLZhYHdTrzmNFLCz6BGhjVOCg",
+  "usage": {
+   "prompt_tokens": 26,
+   "completion_tokens": 899,
+   "total_tokens": 925,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 326,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "AirDNA",
+  "For day-to-day nightly pricing after launch",
+  "PriceLabs",
+  "Use AirDNA",
+  "Beyond",
+  "Wheelhouse",
+  "Rabbu / BNBCalc / Mashvisor",
+  "BNBCalc",
+  "Mashvisor",
+  "Rentalizer",
+  "Rabbu",
+  "Revenue Estimates",
+  "Alternatives"
+ ],
+ "engine_stated_criteria": [
+  "Best single tool if you can only buy one before purchasing"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For an Airbnb host evaluating a purchase **and** setting prices afterward, the best practical answer is:\n\n- **Before buying:** **AirDNA**  \n- **For day-to-day nightly pricing after launch:** **PriceLabs**\n\nIf you must choose only one tool before buying, choose **AirDNA**.\n\n### Why AirDNA is best for acquisition research\nAirDNA is strongest for determining whether a market and property are worth buying. Its useful features include:\n\n- Estimated occupancy, ADR, and RevPAR by market\n- Seasonal demand patterns\n- Comparable active listings and their performance\n- Revenue estimates for a specific address/property (“Rentalizer”)\n- Supply growth, booking trends, and market saturation signals\n- Filters for bedrooms, property type, amenities, and sometimes licensing/regulatory context\n\nUse it to answer: *“What could a 3-bedroom house in this neighborhood realistically earn, and how risky is that forecast?”*\n\n### Why PriceLabs is usually best for nightly pricing\nPriceLabs is generally the favorite for smaller and mid-size hosts who want strong pricing control without a large enterprise software cost. It connects to Airbnb, Vrbo, and most PMS platforms and adjusts rates based on demand, seasonality, lead time, local events, occupancy gaps, and comparable listings.\n\nIt is especially good for:\n\n- Automated dynamic pricing\n- Minimum-stay rules and orphan-gap pricing\n- Far-future pricing and last-minute discounts\n- Custom seasonal/event adjustments\n- Transparent controls rather than a fully “black box” algorithm\n\n### Best setup\nA common high-quality workflow is:\n\n1. **Use AirDNA** to research markets and underwrite the property.\n2. Base your purchase decision on conservative assumptions—not AirDNA’s highest revenue estimate.\n3. After purchase/listing setup, use **PriceLabs** to manage daily pricing.\n4. Review performance monthly against actual competitors and adjust your base price, minimum stays, and amenity positioning.\n\n### Alternatives\n- **Beyond**: Strong dynamic-pricing option for larger or more hands-off portfolios.\n- **Wheelhouse**: Good for hosts who want pricing automation plus portfolio/revenue-management tools.\n- **Rabbu / BNBCalc / Mashvisor**: Can be helpful for quick investment calculators, but I would not rely on them alone for underwriting.\n\n### Bottom line\n- **Best market-analysis tool before buying:** AirDNA  \n- **Best nightly-pricing tool for most independent hosts:** PriceLabs  \n- **Best single tool if you can only buy one before purchasing:** AirDNA  \n\nThe key is to treat any platform’s projected revenue as a starting point. Underwrite using a conservative revenue case, realistic cleaning/turnover costs, platform fees, furnishing replacement, insurance, taxes, and the possibility of stricter local short-term-rental rules.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}
