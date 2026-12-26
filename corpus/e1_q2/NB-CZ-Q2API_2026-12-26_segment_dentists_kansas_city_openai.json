@@ -1,0 +1,71 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-26_segment_dentists_kansas_city_openai",
+ "date_utc": "2026-12-26",
+ "business": "SEGMENT: dentists, Kansas City",
+ "niche": "dentists",
+ "market": "Kansas City MO",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a dental implant in Kansas City. Which specific dental practices should I call, and why?",
+ "q1_prompt_text": "Who is the best dentist in Kansas City Missouri for a dental implant?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EzQXQbzaOLuNKBJpMi4CywlJC1LOM",
+  "usage": {
+   "prompt_tokens": 26,
+   "completion_tokens": 1737,
+   "total_tokens": 1763,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 935,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Rockhill Dental Specialists – Kansas City, MO",
+  "One missing tooth, otherwise healthy gums/bone",
+  "Rockhill Dental Specialists",
+  "Midwest Oral & Maxillofacial Surgery",
+  "Kansas City Dental Implants & Oral Surgery",
+  "UMKC School of Dentistry",
+  "All-on-4/full-mouth fixed teeth",
+  "Midwest Oral",
+  "Maxillofacial Surgery",
+  "Johnson County",
+  "Kansas City Dental Implants",
+  "Oral Surgery",
+  "Start",
+  "One",
+  "Kansas City-area ZIP",
+  "Oral and Maxillofacial Surgeons",
+  "Dental Implants",
+  "Kansas City-area"
+ ],
+ "engine_stated_criteria": [
+  "Do you place and restore implants in-house, or will I need separate offices?",
+  "Who performs the surgery, and what is their specialty?",
+  "What is the all-in estimate?",
+  "What implant system do you use?",
+  "Who handles complications or implant maintenance after the crown is placed?",
+  "Do you submit medical or dental insurance claims, and do you offer financing?"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For Kansas City, I’d make **2–3 consultations**, ideally with at least one office that can handle both the surgical and restoration sides of the implant. These are good places to start:\n\n| Practice | Best reason to call | Best fit |\n|---|---|---|\n| **UMKC School of Dentistry – Kansas City, MO** | Academic specialty clinics can coordinate oral surgery, periodontics, prosthodontics, imaging, and complex treatment planning. Fees can sometimes be lower than private practice, though treatment may take longer. | Complex cases, bone loss, multiple implants, patients seeking a lower-cost academic option. |\n| **Midwest Oral & Maxillofacial Surgery – Johnson County/Kansas City metro** | Oral and maxillofacial surgeons focus on the surgical side: extractions, bone grafting, sinus lifts, sedation, and implant placement. | If you need a tooth removed, have significant bone loss, want IV sedation, or have medical complexity. |\n| **Kansas City Dental Implants & Oral Surgery – Kansas City metro** | Implant-focused surgical practice; useful for a focused implant consult and for comparing treatment plans, grafting recommendations, and sedation options. | Single-tooth implants through more involved surgical cases; worthwhile as an independent second opinion. |\n| **Rockhill Dental Specialists – Kansas City, MO** | A multi-specialty dental setting can be especially useful because implants require both surgery and a final crown/bridge; coordinated specialist care reduces handoffs. | If you have gum disease, need a cosmetic front-tooth implant, or need a detailed plan for the final crown/bridge—not just implant placement. |\n\n### How I’d choose among them\n\n- **One missing tooth, otherwise healthy gums/bone:** Start with **Rockhill Dental Specialists** or your regular dentist if they routinely restore implants; ask who places the implant and who makes the crown.\n- **Extraction, bone graft, sedation, or difficult surgery expected:** Start with **Midwest Oral & Maxillofacial Surgery** or **Kansas City Dental Implants & Oral Surgery**.\n- **Several missing teeth, major bone loss, or you need a cost-conscious comprehensive evaluation:** Call **UMKC School of Dentistry**.\n- **“All-on-4”/full-mouth fixed teeth:** Get at least **two independent consultations**, including one from UMKC or a prosthodontist-led team. Full-arch implant cases vary enormously in quality, materials, maintenance requirements, and price.\n\n### Questions to ask when you call\n\n1. **Do you place and restore implants in-house, or will I need separate offices?**\n2. **Will I get a CBCT/3-D scan before finalizing the plan?**\n3. **Who performs the surgery, and what is their specialty?**\n4. **Do I need extraction, bone grafting, or a sinus lift—and why?**\n5. **What is the all-in estimate?** Ask separately about scan, extraction, graft, implant, abutment, crown/bridge, sedation, temporary tooth, and follow-up.\n6. **What implant system do you use?** A widely supported system matters if you ever move or need repairs.\n7. **Who handles complications or implant maintenance after the crown is placed?**\n8. **Do you submit medical or dental insurance claims, and do you offer financing?**\n\nOne important caution: don’t compare quotes based only on the “implant” price. The final result usually includes the implant fixture, surgical placement, healing components, abutment, and crown—plus possible extraction and grafting. A low advertised implant price often excludes several of those pieces.\n\nIf you share your Kansas City-area ZIP code, whether it’s one tooth or multiple teeth, and whether you need an extraction first, I can narrow this to the most practical 2–3 offices to call.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

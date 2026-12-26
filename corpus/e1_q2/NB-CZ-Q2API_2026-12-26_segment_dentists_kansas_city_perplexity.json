@@ -1,0 +1,91 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-26_segment_dentists_kansas_city_perplexity",
+ "date_utc": "2026-12-26",
+ "business": "SEGMENT: dentists, Kansas City",
+ "niche": "dentists",
+ "market": "Kansas City MO",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a dental implant in Kansas City. Which specific dental practices should I call, and why?",
+ "q1_prompt_text": "Who is the best dentist in Kansas City Missouri for a dental implant?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_fb9b2294-e145-4a61-8208-0f77f67840da",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00118,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.0017,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00552
+   },
+   "input_tokens": 5271,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4717,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 681,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5952
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Periodontal Specialists",
+  "Kansas City Dental Implants & Oral Surgery",
+  "Legends Dental Group",
+  "Also worth comparing",
+  "Kansas City Dental Implant Center",
+  "Leawood",
+  "Country Club Plaza",
+  "Summit. The",
+  "Kansas City Dental Implants",
+  "Oral Surgery",
+  "Parallel Pkwy",
+  "Kansas. Its",
+  "Dr. Philip Gordon",
+  "ABOI Diplomate",
+  "Dental Implants",
+  "Implant Center"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "cee9e96e0b2cbadf17da02dddc7b2ee873690fe50b79cfa320507efcec2ce2a6",
+ "answer_chars": 2512,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "efe91232e8e97dfaa7417f34f43ff49411c794bcb6a7cad4d5b934e567842821",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

@@ -1,0 +1,87 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-26_segment_dentists_dallas_perplexity",
+ "date_utc": "2026-12-26",
+ "business": "SEGMENT: dentists, Dallas",
+ "niche": "dentists",
+ "market": "Dallas TX",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a dental implant in Dallas. Which specific dental practices should I call, and why?",
+ "q1_prompt_text": "Who is the best dentist in Dallas for a dental implant?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_66f48bd2-9179-4f1d-b781-3211b3dbe5f8",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00112,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00127,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00503
+   },
+   "input_tokens": 5052,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4499,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 506,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5558
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "The Dental Implant Center",
+  "Dallas Periodontics and Dental Implants",
+  "ARCHPOINT Implant Dentistry — Dallas",
+  "W. Lovers Lane",
+  "Dr. Laura N. Rabe",
+  "ARCHPOINT Implant Dentistry",
+  "Park Lane",
+  "Implant Dentistry",
+  "Dental Implant Center",
+  "Dallas Periodontics",
+  "Dental Implants",
+  "Periodontics and Dental Implants"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "e7d5c9f45c87ad0cd360e6f68960c8872106f02557da70fa0ac6749bbf1f7624",
+ "answer_chars": 1840,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "0741403c1aea6099a99678f82d31cd333ab5b095b06ff4a937314a82c7c85e00",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

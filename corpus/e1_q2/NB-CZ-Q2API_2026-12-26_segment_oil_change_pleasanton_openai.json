@@ -1,0 +1,68 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-26_segment_oil_change_pleasanton_openai",
+ "date_utc": "2026-12-26",
+ "business": "SEGMENT: oil change, Pleasanton",
+ "niche": "oil change shops",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My car needs an oil change in Pleasanton. Which specific oil change shops should I call, and why?",
+ "q1_prompt_text": "Where is the best place to get an oil change in Pleasanton CA?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EzQNkpEx2XKGWBNkrM8h97xSzzVDy",
+  "usage": {
+   "prompt_tokens": 28,
+   "completion_tokens": 1124,
+   "total_tokens": 1152,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 343,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Valvoline Instant Oil Change — Pleasanton area",
+  "Jiffy Lube — Pleasanton",
+  "Firestone Complete Auto Care — Pleasanton",
+  "Midas — Pleasanton",
+  "Valvoline",
+  "Jiffy Lube",
+  "Firestone",
+  "Midas",
+  "Valvoline Instant Oil Change",
+  "Whether",
+  "European",
+  "Firestone Complete Auto Care",
+  "OEM-spec",
+  "API SP",
+  "Audi",
+  "Big O Tires",
+  "Land Rover",
+  "Big O"
+ ],
+ "engine_stated_criteria": [
+  "Your vehicle’s dealership",
+  "Need it fast and have an ordinary Japanese/Korean/American car",
+  "Want a more thorough inspection or also have tire/brake concerns"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For a routine oil change in Pleasanton, I’d call these types of shops in roughly this order:\n\n1. **Valvoline Instant Oil Change — Pleasanton area**  \n   - **Why call:** Usually the best choice if you want a fast, stay-in-your-car service and a clear menu of conventional, blend, full-synthetic, and high-mileage oils.  \n   - **Ask:** Whether they have your exact oil viscosity/specification and whether the quoted price includes the filter, shop fees, and disposal.\n\n2. **Jiffy Lube — Pleasanton**  \n   - **Why call:** Convenient for a standard oil-and-filter change, often with coupons and relatively broad availability. Good option if you need it done today.  \n   - **Ask:** Whether they use the oil brand/spec your owner’s manual requires—especially for turbo, hybrid, European, or newer vehicles—and whether they reset the maintenance reminder.\n\n3. **Firestone Complete Auto Care — Pleasanton**  \n   - **Why call:** A better fit than a quick-lube chain if you also want a tire-pressure check, fluid inspection, battery check, or need someone to look at a minor concern while the car is there.  \n   - **Ask:** Whether they can do an appointment quickly and for an all-in quote for full synthetic.\n\n4. **Midas — Pleasanton**  \n   - **Why call:** Often a good middle ground: oil service plus the ability to address brakes, tires, alignment, warning lights, or leaks if the inspection finds something.  \n   - **Ask:** Whether they will use OEM-spec oil and filter, particularly if your vehicle requires dexos, API SP, ACEA, VW/Audi, BMW, Mercedes-Benz, or similar specifications.\n\n5. **Big O Tires / an established independent repair shop in Pleasanton**  \n   - **Why call:** Worth considering if you prefer a locally accountable shop or need tires/rotation at the same visit. An independent repair shop is often the best choice for an older car, a suspected leak, or a vehicle that needs more than a basic oil change.  \n   - **Ask:** If they can document the oil specification, filter part number, and service mileage on your invoice.\n\n6. **Your vehicle’s dealership**  \n   - **Why call:** Best option if the car is under warranty, has prepaid maintenance, is a luxury/European vehicle, is a hybrid/EV with manufacturer-specific inspection requirements, or requires unusual oil.  \n   - **Why it may be worth it:** They are most likely to use the exact factory-approved oil and filter and update service records correctly.\n\n### My practical recommendation\n- **Need it fast and have an ordinary Japanese/Korean/American car:** Call **Valvoline** and **Jiffy Lube** first for same-day availability and total price.  \n- **Want a more thorough inspection or also have tire/brake concerns:** Call **Firestone** or **Midas**.  \n- **Have a BMW, Mercedes, Audi, VW, Volvo, Land Rover, performance car, diesel, or a car under warranty:** Start with the **dealer** or a respected independent European specialist rather than a generic quick-lube location.\n\n### What to say when you call\n> “I have a [year/make/model/engine]. It needs [oil viscosity, if known]. What is your out-the-door price for a full-synthetic oil and filter change, including filter, disposal, fees, and tax? Do you have the manufacturer-required oil specification, and can you do it today?”\n\nAlso ask them **not to add engine flushes, additives, air filters, or wiper blades without your approval**. Those are common upsells and usually aren’t necessary for a normal oil-change visit.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

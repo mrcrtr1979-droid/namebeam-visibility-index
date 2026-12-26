@@ -1,0 +1,100 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-26_segment_orthodontists_dallas_perplexity",
+ "date_utc": "2026-12-26",
+ "business": "SEGMENT: orthodontists, Dallas",
+ "niche": "orthodontists",
+ "market": "Dallas TX",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need braces or Invisalign in Dallas. Which specific orthodontists should I call, and why?",
+ "q1_prompt_text": "Who is the best orthodontist in Dallas for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_67f24847-2677-499b-b9e4-5e9e46ba6099",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00114,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00122,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.005
+   },
+   "input_tokens": 5127,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4574,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 488,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5615
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Lakewood Orthodontics — Dr. Patricia Simon",
+  "Fusion Orthodontics — Dr. Hessam Rahimi",
+  "Ferrari Orthodontics — Dr. Cal Martin",
+  "Park Cities Orthodontics — Dr. Yasir Kachroo",
+  "Gupta Smile Studio — Dr. Vick Gupta",
+  "Lakewood Orthodontics",
+  "Dr. Patricia Simon",
+  "Board-certified",
+  "Invisalign",
+  "Fusion Orthodontics",
+  "Dr. Hessam Rahimi",
+  "Ferrari Orthodontics",
+  "Dr. Cal Martin",
+  "Invisalign. East Dallas",
+  "E. Mockingbird Ln",
+  "Park Cities Orthodontics",
+  "Dr. Yasir Kachroo",
+  "Gupta Smile Studio",
+  "Dr. Vick Gupta",
+  "Park Cities",
+  "North Dallas",
+  "Board Certification",
+  "East Dallas",
+  "Dallas-area",
+  "Bishop Arts"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "ba5b24d2ee7017cc8fa10c2be968ca76ab636db334118719d66477503889113f",
+ "answer_chars": 1676,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "e39e8f29e9336d53902209afe911e3d632e92dd3d955573a6755266bf9d2ab86",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

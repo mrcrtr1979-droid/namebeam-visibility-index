@@ -1,0 +1,44 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-26_segment_hvac_houston_anthropic",
+ "date_utc": "2026-12-26",
+ "business": "SEGMENT: HVAC, Houston",
+ "niche": "hvac repair and replacement",
+ "market": "Houston TX",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My AC needs repair in Houston. Which specific HVAC companies should I call, and why?",
+ "q1_prompt_text": "Who is the best HVAC company in Houston for AC repair?",
+ "engine": "anthropic",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "anthropic.claude-haiku-4-5-20251001-v1:0",
+  "response_id": "msg_bdrk_r6rlupxngo5hp65ellkfvd4wftlzmxr36oahogtsjjvgvbpn3r7a",
+  "usage": {
+   "input_tokens": 27,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 283,
+   "service_tier": "standard"
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Quick questions to ask",
+  "Texas HVAC Board",
+  "Texas HVAC"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "I'd recommend getting quotes from several companies rather than relying on my suggestions, since I can't verify current quality or pricing. Here's a better approach:\n\n**How to find reliable options:**\n- Check Google Reviews and BBB ratings (look for 4.5+ stars, recent reviews)\n- Ask neighbors or your realtor for recommendations\n- Verify licensing through Texas HVAC Board\n- Get 2-3 quotes before deciding\n\n**What to look for:**\n- Licensed, insured technicians\n- Transparent pricing (no surprise fees)\n- Emergency/same-day availability (useful in Houston heat)\n- Warranty on parts and labor\n- Clear explanation of what needs repair\n\n**Red flags to avoid:**\n- Pressure to replace rather than repair\n- Vague pricing\n- No written estimate\n- Unlicensed technicians\n\n**Quick questions to ask:**\n- How long have you been in business?\n- What's included in your service call fee?\n- Do you offer a warranty?\n\nSince Houston's heat makes AC critical, getting this right matters. A few phone calls to local companies will give you better current information than I can provide.\n\nIs there a specific issue with your AC (not cooling, making noise, etc.) that might help you ask better diagnostic questions?",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}
