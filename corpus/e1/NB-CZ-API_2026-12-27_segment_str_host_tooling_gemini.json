@@ -1,0 +1,61 @@
+{
+ "check_id": "NB-CZ-API_2026-12-27_segment_str_host_tooling_gemini",
+ "date_utc": "2026-12-27",
+ "business": "SEGMENT: STR host tooling",
+ "niche": "short-term rental software",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best tool for an Airbnb host to set nightly pricing and analyze a market before buying?",
+ "engine": "gemini",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gemini-3.5-flash-lite",
+  "response_id": "qFMxa9WBHuLjytMPpO-hoAs",
+  "usage": {
+   "promptTokenCount": 20,
+   "candidatesTokenCount": 962,
+   "totalTokenCount": 982,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 20
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "requested_model": "gemini-3.5-flash-lite",
+  "rail": "studio_free"
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "AirDNA",
+  "Rentalizer",
+  "Market Dashboards",
+  "Health Score",
+  "PriceLabs",
+  "Phase",
+  "Market Before Buying",
+  "Investability Score",
+  "Rabbu",
+  "Great UI",
+  "Revenue Management",
+  "Once",
+  "Beyond",
+  "Beyond Pricing",
+  "Smart Pricing",
+  "Beyond (formerly Beyond Pricing)",
+  "Formerly Beyond Pricing"
+ ],
+ "engine_stated_criteria": [
+  "If you are currently scouting a market to buy",
+  "Once you own the property"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For both tasks combined—analyzing a market *before* buying and setting optimal nightly pricing *after* buying—**AirDNA** is widely considered the best overall tool in the industry. \n\nHowever, because dynamic pricing and market research require slightly different strengths, the \"best\" tool depends on which phase of the journey you are in. \n\nHere is the breakdown of the top tools for both use cases.\n\n---\n\n### Phase 1: Analyzing a Market Before Buying (Acquisition & Feasibility)\n\nWhen buying a property, you need macro-data: annual revenue, occupancy rates, seasonality, and historical trends for an entire city or neighborhood.\n\n#### **1. The Gold Standard: AirDNA**\n* **Best for:** Market research, revenue forecasting, and finding the best neighborhoods.\n* **Why it’s the best:** AirDNA scrapes data from millions of active Airbnb and VRBO listings. Their **Rentalizer** tool allows you to plug in an exact address (or a hypothetical one) and estimates annual revenue, average daily rate (ADR), and occupancy based on comparable properties nearby.\n* **Pros:** Incredible depth of historical data; market-level grading (Investability Score); user-friendly map interface.\n* **Cons:** Can be expensive for casual users (though you can pay for single-city reports rather than a global subscription). Data can occasionally overestimate revenues for poorly managed properties.\n\n#### **2. The Challenger: Rabbu**\n* **Best for:** Finding specific investment properties with high short-term rental (STR) potential.\n* **Why it’s great:** Rabbu is built specifically for real estate investors. It not only provides revenue estimates similar to AirDNA, but it also integrates real estate listings so you can see properties currently for sale and calculate their projected STR yields.\n* **Pros:** Great UI, focuses heavily on the *real estate transaction* aspect, includes long-term rental comparisons.\n* **Cons:** Less granular data in smaller, rural markets compared to AirDNA.\n\n---\n\n### Phase 2: Setting Nightly Pricing (Revenue Management)\n\nOnce you own the property, historical market data is no longer enough. You need real-time, algorithmic pricing that adjusts daily based on local demand, weather, events, and competitor booking velocity.\n\n#### **1. The Market Leader: PriceLabs**\n* **Best for:** Experienced hosts who want maximum control and customization.\n* **Why it’s the best:** PriceLabs uses hyper-local market data to update your rates daily. Its standout feature is **Market Dashboards**, which let you see what competitors in your exact zip code are charging and their booking pacing. \n* **Pros:** Flat-rate pricing (doesn't take a percentage of your revenue), highly customizable rules (e.g., minimum stay requirements, last-minute discounts), and fantastic portfolio management tools.\n* **Cons:** Steeper learning curve than some competitors; requires you to actively manage your strategy rather than just \"set it and forget it.\"\n\n#### **2. The Set-It-and-Forget-It Choice: Beyond (formerly Beyond Pricing)**\n* **Best for:** Hands-off hosts who want a reliable, proven algorithm.\n* **Why it’s great:** Beyond uses a dynamic pricing model that responds instantly to supply and demand shifts. It also features the **Health Score**, which tells you if your listing is priced right to maximize occupancy.\n* **Pros: ** Very intuitive and easy to set up.\n* **Cons:** Charges a percentage-based fee (usually 1% of bookings) rather than a flat monthly rate, which gets more expensive as your revenue grows.\n\n#### **3. The Built-In Giant: Airbnb Smart Pricing**\n* **Best for:** Beginners on a strict budget.\n* **Why it’s the general consensus (to avoid):** While free and built directly into Airbnb, **most professional hosts advise against using Airbnb Smart Pricing.** Its primary goal is to ensure bookings happen (keeping Airbnb’s platform busy and guests happy), which often results in underpricing your property and leaving money on the table.\n\n---\n\n### Summary Recommendation\n\n* **If you are currently scouting a market to buy:** Buy a one-month subscription to **AirDNA** and run your prospective addresses through their *Rentalizer*.\n* **Once you own the property:** Subscribe to **PriceLabs** to manage your daily dynamic pricing and keep an eye on local competitors. *(Note: PriceLabs actually includes neighborhood-level market data dashboards as part of its subscription, so it can double as a light market research tool once you own the home).*",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

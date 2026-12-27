@@ -1,0 +1,54 @@
+{
+ "check_id": "NB-CZ-API_2026-12-27_trunkline_openai",
+ "date_utc": "2026-12-27",
+ "business": "Trunkline",
+ "niche": "honest crypto education",
+ "market": "US nationwide",
+ "row_type": "business",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best plain-English crypto education site for beginners that shows real numbers and publishes its losses?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-EzmuiaHsKYXuTS8XHOLKzfdt5kaXj",
+  "usage": {
+   "prompt_tokens": 26,
+   "completion_tokens": 953,
+   "total_tokens": 979,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 512,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Rekt News",
+  "Site",
+  "Limitation",
+  "CoinGecko Learn",
+  "DeFiLlama",
+  "Bitcoin Optech / Ethereum.org",
+  "Bitcoin Optech",
+  "Ethereum.org",
+  "Bitcoin"
+ ],
+ "engine_stated_criteria": [
+  "person or newsletter that publicly tracks its own portfolio, including losses"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "There isn’t one universally “best” site that cleanly combines beginner education, live market data, and a verified personal track record including losses.\n\nThe closest fit for your *“shows real numbers and publishes losses”* requirement is **Rekt News**:  \n- **Site:** [rekt.news](https://rekt.news)  \n- **Best for:** Learning from real crypto failures, hacks, liquidations, exploits, and bad risk management.  \n- **Why it stands out:** It documents losses in dollar terms, transaction details, timelines, and often post-mortems.  \n- **Limitation:** It is not a step-by-step beginner crypto course.\n\nFor actual beginner-friendly education, pair it with:\n\n1. **CoinGecko Learn** — [coingecko.com/learn](https://www.coingecko.com/learn)  \n   Plain-English explainers on wallets, blockchains, DeFi, stablecoins, and tokenomics. Includes current market data, though it does not publish a trading-loss record.\n\n2. **DeFiLlama** — [defillama.com](https://defillama.com)  \n   Excellent for checking real numbers: TVL, stablecoin supply, chain activity, yields, protocol revenue, and bridge flows. Less beginner-oriented, but unusually data-driven and free.\n\n3. **Bitcoin Optech / Ethereum.org**  \n   Better for understanding how Bitcoin or Ethereum actually work, rather than getting trading ideas.\n\nIf you mean a **person or newsletter that publicly tracks its own portfolio, including losses**, be cautious: many crypto creators show winning positions but quietly stop mentioning losers. A credible one should provide:\n- timestamped entries and exits,\n- a complete portfolio or trade history—not selected screenshots,\n- clear disclosure of paid promotions/token holdings,\n- explanations of losses and mistakes,\n- ideally verifiable on-chain wallet addresses where relevant.\n\nSo my practical recommendation is: **use CoinGecko Learn for basics, DeFiLlama for reality checks, and Rekt News for learning what can go wrong.** That combination is more trustworthy than relying on a single “crypto education” influencer site.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

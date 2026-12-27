@@ -1,0 +1,63 @@
+{
+ "check_id": "NB-CZ-API_2026-12-27_segment_str_host_tooling_openai",
+ "date_utc": "2026-12-27",
+ "business": "SEGMENT: STR host tooling",
+ "niche": "short-term rental software",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best tool for an Airbnb host to set nightly pricing and analyze a market before buying?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-Ezmsh3evbHpNzNmNPxifHSmClObj1",
+  "usage": {
+   "prompt_tokens": 26,
+   "completion_tokens": 730,
+   "total_tokens": 756,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 107,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "AirDNA",
+  "MarketMinder",
+  "PriceLabs",
+  "Beyond (formerly Beyond Pricing)",
+  "Wheelhouse",
+  "Rabbu",
+  "AllTheRooms",
+  "Use AirDNA first",
+  "Use PriceLabs after launch",
+  "One tool only",
+  "Beyond Pricing",
+  "Use AirDNA",
+  "Use PriceLabs",
+  "Beyond",
+  "Smart Pricing",
+  "AirDNA + PriceLabs",
+  "AirDNA first",
+  "Formerly Beyond Pricing"
+ ],
+ "engine_stated_criteria": [
+  "Best pricing tool after you buy"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "If you want **one tool that does both nightly pricing and market analysis before buying**, the best all-around choice is usually **AirDNA**.\n\n### Best single tool: AirDNA\n**Best for:** Evaluating a market/property before purchase, then monitoring performance and setting a pricing strategy.\n\nIt provides:\n- Historical occupancy, ADR (average daily rate), and RevPAR data\n- Comparable short-term rental listings and estimated revenue\n- Seasonality and demand trends\n- Market supply growth and active listing counts\n- Property-level revenue estimates\n- Regulation and market-performance context in many areas\n- Smart pricing/revenue tools for active listings\n\nFor an acquisition decision, AirDNA’s **MarketMinder** is particularly useful because it helps answer:\n- Is this market actually growing or becoming oversupplied?\n- What do comparable 1-, 2-, 3-, and 4-bedroom homes earn?\n- How volatile is the low season?\n- What occupancy and rate assumptions are realistic—not just best-case?\n- Are revenues trending up or down?\n\n### Best tool specifically for dynamic nightly pricing: PriceLabs\nIf you already own or manage a listing, **PriceLabs** is often the best value for automated nightly pricing.\n\nIt is especially good for:\n- Dynamic rate adjustments based on demand, events, lead time, and seasonality\n- Minimum-stay rules and gap-night pricing\n- Custom base-price controls\n- Integration with Airbnb, VRBO, and most PMS platforms\n- Lower cost than many enterprise revenue-management systems\n\nPriceLabs has market dashboards, but its market-research data is generally less comprehensive than AirDNA for deciding whether to buy a property.\n\n### Other strong options\n- **Beyond (formerly Beyond Pricing):** Excellent automated revenue management, especially for professional operators. More “hands off” than PriceLabs.\n- **Wheelhouse:** Strong pricing automation and portfolio management; useful for managers with multiple listings.\n- **Rabbu:** Helpful for quick property revenue estimates and investor-oriented analysis, though I would not rely on it alone for underwriting.\n- **AllTheRooms:** Solid market-level data, often used by analysts and larger operators.\n\n### Practical recommendation\nFor most prospective Airbnb hosts:\n\n1. **Use AirDNA first** to analyze the market and underwrite the deal.\n2. **Use PriceLabs after launch** to manage nightly pricing.\n3. Verify the numbers manually using 10–20 truly comparable Airbnb listings—not just AirDNA’s headline revenue estimate.\n\nWhen underwriting, use conservative assumptions:\n- Revenue estimate at roughly the **40th–60th percentile** of comparable listings, not the top performers\n- Include cleaning, utilities, furnishings, maintenance, platform fees, management, taxes, insurance, and vacancy\n- Confirm local short-term-rental licensing, zoning, HOA, and permit caps before relying on any revenue forecast\n\n**Bottom line:**  \n- **One tool only:** AirDNA  \n- **Best pricing tool after you buy:** PriceLabs  \n- **Best combination for a serious buyer/operator:** AirDNA + PriceLabs",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

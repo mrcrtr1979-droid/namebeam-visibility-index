@@ -1,0 +1,83 @@
+{
+ "check_id": "NB-CZ-API_2026-12-27_pyne_creative_perplexity",
+ "date_utc": "2026-12-27",
+ "business": "PYNE Creative",
+ "niche": "marketing and brand strategy consultancy",
+ "market": "Maryland",
+ "row_type": "business",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best marketing agency in Maryland?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_0b87a31e-cf63-4570-8871-dac696dcf870",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00111,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00069,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00444
+   },
+   "input_tokens": 4963,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4420,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 274,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5237
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Planit (Baltimore)",
+  "Dart Marketing (Silver Spring)",
+  "Dreamscape Marketing",
+  "New North",
+  "Baltimore",
+  "Dart Marketing",
+  "Silver Spring",
+  "Planit",
+  "GKV in Baltimore"
+ ],
+ "engine_stated_criteria": [
+  "For a broad, full-service option, GKV in Baltimore is a strong place to start"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "7b5cbfffca1a08cf40a19ab8124003df87d3ff43849826e35e8ce2f3b81e4e78",
+ "answer_chars": 951,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "f9079c2084c88a879db3db62ad17fbc622e6d8e3eb13adb0b95cb539f584ec4c",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}
