@@ -1,0 +1,79 @@
+{
+ "check_id": "NB-CZ-API_2026-12-28_segment_real_estate_agents_west_palm_beach_perplexity",
+ "date_utc": "2026-12-28",
+ "business": "SEGMENT: real estate agents, West Palm Beach",
+ "niche": "real estate agents",
+ "market": "West Palm Beach FL",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best real estate agent in West Palm Beach FL to sell my house?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_fadba9e6-b6a5-4bbb-981f-8304c4417b40",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00135,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00073,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00472
+   },
+   "input_tokens": 5946,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 5395,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 293,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 6239
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Jeff Tricoli’s team at Keller Williams",
+  "Aaron Rose",
+  "Eric Telchin",
+  "Meike MacGregor",
+  "Jeff Tricoli",
+  "Keller Williams",
+  "Jeff Tricoli’s team"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "ce9b4a97214d0f64bf1d5c6d7be69388d7699c431a45f4b876aa50d7b0abc368",
+ "answer_chars": 985,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "1b410f1cb7bf52aa98fe1205699bd8b3354ab1370e6609420088d38dcd405245",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

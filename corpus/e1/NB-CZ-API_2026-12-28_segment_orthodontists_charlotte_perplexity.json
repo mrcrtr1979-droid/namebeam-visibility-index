@@ -1,0 +1,89 @@
+{
+ "check_id": "NB-CZ-API_2026-12-28_segment_orthodontists_charlotte_perplexity",
+ "date_utc": "2026-12-28",
+ "business": "SEGMENT: orthodontists, Charlotte",
+ "niche": "orthodontists",
+ "market": "Charlotte NC",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best orthodontist in Charlotte for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_6e960ab1-8c51-4b4e-9485-5df379165c47",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00126,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00076,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00466
+   },
+   "input_tokens": 5590,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 5043,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 303,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5893
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Webb & Goldsmith Orthodontics (SouthPark)",
+  "Harris Orthodontics (North Charlotte)",
+  "Mockaitis Orthodontics (near SouthPark)",
+  "Bond Orthodontics (Ballantyne area)",
+  "Goldsmith Orthodontics",
+  "SouthPark",
+  "Invisalign",
+  "Harris Orthodontics",
+  "North Charlotte",
+  "Dr. Christopher Harris",
+  "Mockaitis Orthodontics",
+  "Bond Orthodontics",
+  "Dr. Victor Bond",
+  "Ballantyne",
+  "Webb & Goldsmith Orthodontics",
+  "Orthodontics",
+  "AAO member"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "54a67dddcbdb88da87ccb1ba998a56b36428fe195f93af9ec239501b37e1e42b",
+ "answer_chars": 1043,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "f2df04d57c04faaf269fa2f66f0f3d719ee177e11ac68006d1a17a8c46217682",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

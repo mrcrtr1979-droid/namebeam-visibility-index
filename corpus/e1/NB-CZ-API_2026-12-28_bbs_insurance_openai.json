@@ -1,0 +1,60 @@
+{
+ "check_id": "NB-CZ-API_2026-12-28_bbs_insurance_openai",
+ "date_utc": "2026-12-28",
+ "business": "BBS Insurance",
+ "niche": "health insurance brokerage",
+ "market": "Kansas City MO",
+ "row_type": "business",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best health insurance broker in Kansas City MO for someone who is self-employed?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-F0AreerYB0neLjszCy3p84ED29xqN",
+  "usage": {
+   "prompt_tokens": 24,
+   "completion_tokens": 960,
+   "total_tokens": 984,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 512,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "HealthCare.gov’s Find Local Help directory",
+  "NAHU/NABIP agent directory",
+  "Kansas City, Missouri",
+  "HealthCare.gov",
+  "ACA Marketplace-certified",
+  "Missouri Department of Commerce",
+  "NABIP",
+  "Look for Kansas City-area",
+  "Missouri. Which ACA Marketplace",
+  "ACA Marketplace",
+  "In Kansas City",
+  "NAHU",
+  "Find Local Help",
+  "Missouri Department of Commerce & Insurance",
+  "Kansas City-area"
+ ],
+ "engine_stated_criteria": [
+  "no additional cost to you"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For a self-employed person in Kansas City, MO, the best choice is usually **an independent, ACA Marketplace-certified broker who can quote multiple carriers—not a broker tied to one insurer or a short-term-plan marketer**.\n\nRather than naming one firm without being able to verify current licensing, carrier access, and reviews, I’d start with:\n\n1. **HealthCare.gov’s “Find Local Help” directory**  \n   Choose a **licensed insurance agent/broker** in Missouri, not just a navigator. They can help enroll you in Marketplace coverage and determine whether you qualify for premium tax credits.\n\n2. **Missouri Department of Commerce & Insurance license lookup**  \n   Verify the broker holds an active Missouri health-insurance producer license.\n\n3. **NAHU/NABIP agent directory**  \n   Look for Kansas City-area agents who list individual/Marketplace health insurance as a specialty.\n\nFor your situation, the broker should be able to do all of the following:\n\n- Quote both **on-exchange and off-exchange ACA plans**\n- Explain subsidy eligibility based on your projected **self-employment MAGI**\n- Compare local provider networks and prescription coverage—not just monthly premium\n- Help with income changes during the year and Form **1095-A** at tax time\n- Avoid steering you toward **short-term medical, health-sharing ministries, fixed-indemnity, or “limited benefit” plans** unless you explicitly want those and understand their exclusions\n\nA good screening question when you call:\n\n> “I’m self-employed in Missouri. Which ACA Marketplace carriers do you represent, do you help estimate self-employment income for subsidy purposes, and are you paid the same regardless of which plan I select?”\n\nThe answer should be straightforward and not sales-heavy. Broker help is generally **no additional cost to you** because commissions are usually built into premiums, though you should ask about any separate service fees.\n\nBecause you live in **Kansas City, Missouri**, make sure the broker is quoting Missouri plans through **HealthCare.gov**; Kansas and Missouri have different plan availability and networks. If your income is variable, a Marketplace-certified broker is especially valuable because an incorrect subsidy estimate can create a tax repayment later.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

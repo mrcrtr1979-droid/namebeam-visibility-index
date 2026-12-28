@@ -1,0 +1,68 @@
+{
+ "check_id": "NB-CZ-API_2026-12-28_segment_str_guest_discovery_openai",
+ "date_utc": "2026-12-28",
+ "business": "SEGMENT: STR guest discovery",
+ "niche": "short-term rental",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "I am planning a trip. Should I book on Airbnb, Vrbo, or Booking.com, and how do I find a good host?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-F0BQO9lMQn11kdU5YGY4g5CiUyN2I",
+  "usage": {
+   "prompt_tokens": 34,
+   "completion_tokens": 1392,
+   "total_tokens": 1426,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 30,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Airbnb",
+  "Vrbo",
+  "Booking.com",
+  "Longer stay",
+  "Remote vacation areas, cabins, beach houses",
+  "Excellent",
+  "Potentially fine",
+  "Higher risk",
+  "Start",
+  "Wi-Fi",
+  "New",
+  "Superhost",
+  "Premier Host",
+  "Message the host before booking",
+  "Filter",
+  "Unique Stays",
+  "Keep",
+  "Air conditioning/heating",
+  "Watch",
+  "Watch for",
+  "Check the listing details carefully",
+  "Stairs/elevator/accessibility",
+  "Check-in process"
+ ],
+ "engine_stated_criteria": [
+  "Short stay where reliability is most important"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "The best choice depends on your trip style, location, and how much certainty you want.\n\n| Platform | Usually best for | Strengths | Watch for |\n|---|---|---|---|\n| **Airbnb** | Unique stays, apartments, longer visits, local-feeling neighborhoods | Huge selection, strong filters, lots of reviews, good for homes/rooms | Total price can rise with cleaning/service fees; listing quality varies |\n| **Vrbo** | Families/groups wanting an entire home | Primarily whole-property rentals, often good for houses, beach/cabin trips | Fewer options in some cities; policies and fees vary by property |\n| **Booking.com** | Hotels, aparthotels, and trips where flexibility matters | Broad hotel inventory, frequent free-cancellation options, easy comparison with rentals | Vacation-rental listings can have inconsistent quality; check final price and property policies carefully |\n\n## A practical recommendation\n\n- **Solo trip or couple in a city:** Start with **Booking.com** for hotels/aparthotels and **Airbnb** for apartments. Compare the final all-in price.\n- **Family or group trip:** Start with **Vrbo** and Airbnb, especially if you need a kitchen, multiple bedrooms, laundry, parking, or outdoor space.\n- **Short stay where reliability is most important:** A well-reviewed hotel or aparthotel on **Booking.com** is often the safer, simpler option.\n- **Longer stay:** Airbnb can be particularly useful because some listings offer weekly/monthly discounts—but read utility, cleaning, and cancellation terms.\n- **Remote vacation areas, cabins, beach houses:** Vrbo and Airbnb are usually strongest.\n\nDon’t choose based only on the nightly rate. Compare the **total price after taxes, cleaning fees, resort fees, parking, and service fees**. It is common for a slightly higher nightly hotel rate to end up cheaper than a rental for a one- or two-night stay.\n\n## How to find a good host or property manager\n\n### 1. Read recent reviews, not just the average score\nLook especially at reviews from the last 6–12 months. A high rating based on old reviews is less useful than a consistently strong recent record.\n\nLook for comments about:\n\n- Cleanliness\n- Accuracy of photos and description\n- Check-in process\n- Noise and neighborhood safety\n- Wi-Fi reliability, if you need to work\n- Air conditioning/heating\n- Host responsiveness\n- Whether problems were actually resolved\n\nA few mediocre reviews are normal. Repeated complaints about the same issue are a warning sign.\n\n### 2. Prefer a meaningful review history\nAs a rough guide:\n\n- **Excellent:** Many recent reviews with consistently high ratings\n- **Potentially fine:** New listing with a verified, experienced host and a clear, detailed description\n- **Higher risk:** New listing, new host, sparse details, unusually cheap price, and no strong reason for the discount\n\nA “Superhost,” “Premier Host,” or similar badge can be helpful, but it should not outweigh actual review content.\n\n### 3. Read the low reviews first\nFilter or scan for 1–3-star reviews and ask:\n\n- Is the complaint a one-off?\n- Did the host respond professionally?\n- Is it something you can tolerate, such as a small kitchen or street noise?\n- Is it a dealbreaker, such as pests, misleading location, unsafe access, cancellations, or failure to return deposits?\n\nA good host’s public responses should be calm, specific, and solution-oriented—not defensive or hostile.\n\n### 4. Check the listing details carefully\nBefore booking, verify:\n\n- Exact sleeping arrangement: real beds vs. sofa beds/air mattresses\n- Number of bathrooms\n- Air conditioning or heating, where relevant\n- Kitchen equipment\n- Stairs/elevator/accessibility\n- Parking cost and availability\n- Wi-Fi speed, if important\n- Washer/dryer availability\n- Check-in time and late-arrival process\n- Quiet hours and house rules\n- Distance to transit or attractions—not just the neighborhood name\n\nPhotos should show the entire space, including bathrooms, exterior/entrance, bedrooms, and kitchen. Be cautious if photos are highly stylized but omit practical details.\n\n### 5. Message the host before booking if anything matters\nAsk one or two specific questions, such as:\n\n- “Is the second bedroom fully enclosed with a door?”\n- “What is the typical Wi-Fi speed?”\n- “Will we have exclusive use of the property?”\n- “Is there reliable parking for a standard-size car?”\n- “We arrive at 10:30 p.m.—is self-check-in available?”\n\nA prompt, clear, direct answer is a good sign. Evasive answers or pressure to book immediately are not.\n\n### 6. Choose cancellation terms that match your uncertainty\nIf your dates or flights could change, a flexible cancellation option may be worth a little more. Review:\n\n- Deadline for a full refund\n- Partial refund rules\n- Cleaning/service fee refund rules\n- What happens if the host cancels\n- Travel insurance coverage, if relevant\n\n### 7. Keep all payment and communication on-platform\nNever pay by wire transfer, cryptocurrency, gift cards, or an off-platform payment link. Don’t move the conversation to text/email just to complete payment. Platform protections generally apply only when you book and pay through the platform.\n\n## Red flags\n\nAvoid or investigate further if you see:\n\n- A price dramatically lower than comparable listings\n- No reviews plus vague description/photos\n- Repeated complaints about cancellation, cleanliness, pests, or hidden fees\n- A host asking you to pay outside the platform\n- Pressure to cancel and rebook directly\n- A listing that claims to be central but won’t provide even a general location\n- Conflicting bedroom counts, amenities, or policies\n- Host messages that are rude, vague, or unusually pushy\n\n## Simple booking workflow\n\n1. Search all relevant platforms.\n2. Filter for your must-haves: entire place, bedrooms, cancellation policy, rating, parking, kitchen, AC, etc.\n3. Sort by **total price**, not nightly price.\n4. Open the best 5–10 options.\n5. Read recent and negative reviews.\n6. Compare location, cancellation terms, and amenities.\n7. Message the top one or two hosts if needed.\n8. Book through the platform with a credit card and retain screenshots of the listing and policies.\n\nIf you want the safest default: choose a property with a substantial number of recent strong reviews, a responsive host, a clear cancellation policy, and a total price that still makes sense after every fee.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}
