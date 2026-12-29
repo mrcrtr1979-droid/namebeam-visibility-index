@@ -1,0 +1,87 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-29_segment_tanning_salons_pleasanton_perplexity",
+ "date_utc": "2026-12-29",
+ "business": "SEGMENT: tanning salons, Pleasanton",
+ "niche": "tanning salons",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I want to try a tanning salon in Pleasanton. Which specific salons should I call, and why?",
+ "q1_prompt_text": "What is the best tanning salon in Pleasanton CA?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_6a3d55cb-9e76-4b3b-92ff-71877343702e",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.0012,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00108,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00492
+   },
+   "input_tokens": 5341,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4786,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 431,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5772
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Secretly Sunless",
+  "Spray Soleil Airbrush Tanning",
+  "East Bay Tanning",
+  "Spray Soleil",
+  "UV tanning beds",
+  "Ste. B. A",
+  "Main St. A",
+  "UV-bed",
+  "PleasanTans",
+  "UV Tanning",
+  "East Bay",
+  "Beauty Bar"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "881f23c7cec7ddb225c3f681bd186b85aab64f03f635fdd7d9ae29308577f6fd",
+ "answer_chars": 1497,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "43583169b9ba08ee55bec37e47e1e710f679539d9b1f4b8855245cb0dfe9cd3f",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

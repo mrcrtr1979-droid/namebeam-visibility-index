@@ -1,0 +1,60 @@
+{
+ "check_id": "NB-CZ-API_2026-12-29_segment_str_host_tooling_openai",
+ "date_utc": "2026-12-29",
+ "business": "SEGMENT: STR host tooling",
+ "niche": "short-term rental software",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best tool for an Airbnb host to set nightly pricing and analyze a market before buying?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-F0XU3qxKZzz5JkqaSg7Kh1ZXD8ftr",
+  "usage": {
+   "prompt_tokens": 26,
+   "completion_tokens": 606,
+   "total_tokens": 632,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 86,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "AirDNA",
+  "AirDNA MarketMinder / Rentalizer",
+  "PriceLabs",
+  "Beyond",
+  "Wheelhouse",
+  "Validate the numbers manually",
+  "Already hosting and need better pricing",
+  "Doing both",
+  "AirDNA + PriceLabs",
+  "AirDNA MarketMinder",
+  "Best-known STR",
+  "Rentalizer",
+  "MarketMinder",
+  "Use AirDNA",
+  "Rabbu",
+  "After Buying",
+  "Local regulations"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For most Airbnb hosts, the best answer is **use AirDNA for buying/market analysis and PriceLabs for ongoing nightly pricing**.\n\nIf you want just **one** tool, choose **AirDNA** because it is stronger for evaluating a market and a potential property before you buy.\n\n### Best by use case\n\n| Need | Best tool | Why |\n|---|---|---|\n| Analyze a market before buying | **AirDNA MarketMinder / Rentalizer** | Occupancy, ADR, revenue, seasonality, comparable listings, supply growth, and property-level revenue estimates |\n| Set dynamic nightly prices after launch | **PriceLabs** | Strong pricing automation, seasonality controls, minimum-stay rules, event pricing, and broad PMS/channel-manager support |\n| Simple automated pricing | **Beyond** or **Wheelhouse** | Good alternatives, often easier for hosts who want less manual control |\n| Underwrite a deal / find investment properties | **AirDNA** (and sometimes Rabbu) | Best-known STR data source for revenue assumptions and market trends |\n\n### My practical recommendation\n\n1. **Before buying:** Subscribe to **AirDNA** for the target market.  \n   Look at:\n   - Historical occupancy and average daily rate—not just projected revenue\n   - Monthly seasonality and low-season cash flow\n   - New listing/supply growth\n   - Revenue of truly comparable homes: bedroom count, amenities, location, parking, pool/hot tub, views, pet policy\n   - Local regulations, permits, taxes, HOA restrictions, and minimum-stay rules\n\n2. **After buying or listing:** Connect **PriceLabs** to Airbnb or your PMS.  \n   Set a sensible base price, then use its automation for weekday/weekend changes, holidays, lead-time discounts, gaps, and minimum stays.\n\n3. **Validate the numbers manually:** Do not base a purchase solely on a platform’s revenue estimate. Review 10–20 active comparable listings on Airbnb/Vrbo and model conservative, expected, and downside cases.\n\n### If I had to pick one\n\n- **Buying an STR / deciding where to invest:** **AirDNA**\n- **Already hosting and need better pricing:** **PriceLabs**\n- **Doing both:** **AirDNA + PriceLabs** is probably the most common high-quality combination for an independent host.\n\nA good rule is to underwrite using conservative AirDNA comparable data, then assume your first-year performance will be below the top-performing listings until you have reviews, strong photos, and optimized operations.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

@@ -1,0 +1,82 @@
+{
+ "check_id": "NB-CZ-API_2026-12-29_segment_real_estate_agents_st_louis_perplexity",
+ "date_utc": "2026-12-29",
+ "business": "SEGMENT: real estate agents, St. Louis",
+ "niche": "real estate agents",
+ "market": "St. Louis MO",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best real estate agent in St. Louis MO to sell my house?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_6bd78120-a115-4cde-b833-aae7e310690b",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00191,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00078,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00533
+   },
+   "input_tokens": 8172,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 7621,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 313,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 8485
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Angela Kittner",
+  "Dan Brassil",
+  "Mark Gellman and The Gellman Team",
+  "Keller Williams",
+  "RedKey Realty Leaders",
+  "Mark Gellman",
+  "Gellman Team",
+  "The Gellman Team",
+  "RedKey Realty",
+  "The Gellman Team at eXp Realty"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "6569096b50ca635ffd67ebe9112cef322a7e03ee11ee6824c592fa1376a6f1c9",
+ "answer_chars": 1055,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "b751ca5a40ab8fa9e8b440fe6e0d6617d590e5c6a341b3a1e4498b2a1ee9d563",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

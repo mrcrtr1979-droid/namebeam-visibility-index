@@ -1,0 +1,81 @@
+{
+ "check_id": "NB-CZ-API_2026-12-29_segment_orthodontists_atlanta_perplexity",
+ "date_utc": "2026-12-29",
+ "business": "SEGMENT: orthodontists, Atlanta",
+ "niche": "orthodontists",
+ "market": "Atlanta GA",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best orthodontist in Atlanta for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_9111d3ac-9a64-4e87-8b1e-14eabcc0b292",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00151,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00069,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00484
+   },
+   "input_tokens": 6601,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 6054,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 274,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 6875
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Wright Orthodontics",
+  "Harris Orthodontics",
+  "Buckhead Orthodontics",
+  "Invisalign",
+  "West Midtown",
+  "American Association of Orthodontists",
+  "American Board of Orthodontics",
+  "Buckhead",
+  "Midtown"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "ae2bdd8503ff5510c8bf53784819d8b76adf554d3f534074f187ded54be10986",
+ "answer_chars": 993,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "471e4cb66db181d13777a6d975ea9a485b51f38af9328603bce8c301969ff579",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

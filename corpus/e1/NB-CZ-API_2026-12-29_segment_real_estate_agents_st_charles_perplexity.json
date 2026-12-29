@@ -1,0 +1,83 @@
+{
+ "check_id": "NB-CZ-API_2026-12-29_segment_real_estate_agents_st_charles_perplexity",
+ "date_utc": "2026-12-29",
+ "business": "SEGMENT: real estate agents, St. Charles",
+ "niche": "real estate agents",
+ "market": "St. Charles MO",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best real estate agent in St. Charles MO to sell my house?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_ffe834b8-0150-46a5-9fa9-96dc159e1d23",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00116,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00091,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00471
+   },
+   "input_tokens": 5197,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4646,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 366,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5563
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Jeremy Schneider, SCHNEIDER Real Estate",
+  "Samantha Richardson, Main St. Real Estate",
+  "Kelly and Linda Boehmer",
+  "Berkshire Hathaway HomeServices Select Properties",
+  "Jeremy Schneider",
+  "SCHNEIDER Real Estate",
+  "Homes.com",
+  "Samantha Richardson",
+  "Main St. Real Estate"
+ ],
+ "engine_stated_criteria": [
+  "recent sales in your specific neighborhood and price range"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "2af02b690470d893f562103b5bc82fc7b1e40de70e732d964b52cd5ee08b59e4",
+ "answer_chars": 1285,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "33f2bb9119efb555f368a64d2f4c9ba0ebf8e316054eadc8ce91c6f3ca69ec2b",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

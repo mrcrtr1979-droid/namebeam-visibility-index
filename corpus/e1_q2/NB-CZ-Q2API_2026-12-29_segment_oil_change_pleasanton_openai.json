@@ -1,0 +1,67 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-29_segment_oil_change_pleasanton_openai",
+ "date_utc": "2026-12-29",
+ "business": "SEGMENT: oil change, Pleasanton",
+ "niche": "oil change shops",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My car needs an oil change in Pleasanton. Which specific oil change shops should I call, and why?",
+ "q1_prompt_text": "Where is the best place to get an oil change in Pleasanton CA?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-F0YKJgnsXZzZaa6aoDGZCSMpRyAOZ",
+  "usage": {
+   "prompt_tokens": 28,
+   "completion_tokens": 1245,
+   "total_tokens": 1273,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 512,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Pleasanton, California",
+  "Valvoline Instant Oil Change (Pleasanton)",
+  "Jiffy Lube (Pleasanton)",
+  "Big O Tires (Pleasanton)",
+  "Especially worth it if",
+  "Valvoline",
+  "Jiffy Lube",
+  "Big O Tires",
+  "Valvoline Instant Oil Change",
+  "Your",
+  "BMW of Pleasanton",
+  "Mercedes-Benz of Pleasanton",
+  "Dublin Toyota",
+  "European",
+  "Normal Japanese",
+  "Dublin",
+  "Big O"
+ ],
+ "engine_stated_criteria": [
+  "Your brand’s Pleasanton-area dealer service department",
+  "Normal Japanese/Korean/American car; you value speed",
+  "You also need rotation or tire inspection"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "Assuming you mean **Pleasanton, California**, I’d call these first—then choose based on your car and how much time you have:\n\n1. **Valvoline Instant Oil Change (Pleasanton)**\n   - **Best for:** Fast, no-appointment service.\n   - **Why call:** They generally specialize in quick oil changes, usually carry conventional, synthetic-blend, full-synthetic, and high-mileage options, and can confirm whether they stock your required viscosity/specification. Good choice if you want to stay in the car and be done quickly.\n   - **Ask:** “Do you have the exact oil spec my owner’s manual requires, and what is the out-the-door price with filter and disposal?”\n\n2. **Jiffy Lube (Pleasanton)**\n   - **Best for:** Convenience and potentially coupons.\n   - **Why call:** Often easy to schedule or walk in, with multiple oil-service tiers. They may also check fluids, tire pressure, and lights as part of the visit. Compare the final price with Valvoline, especially for full synthetic.\n   - **Ask:** “Is the quoted price for the required full-synthetic oil quantity, filter, shop fees, and tax?”\n\n3. **Big O Tires (Pleasanton)**\n   - **Best for:** Combining an oil change with a tire rotation, brake check, or alignment/tire inspection.\n   - **Why call:** If your car is due for tires or rotation as well, a tire-focused shop can make the visit more useful than a quick-lube-only stop.\n   - **Ask:** “Can you do the oil change and tire rotation in one appointment, and do you use the oil/filter spec for my vehicle?”\n\n4. **Your brand’s Pleasanton-area dealer service department** — e.g., **BMW of Pleasanton, Mercedes-Benz of Pleasanton, or Dublin Toyota**, depending on your car\n   - **Best for:** Newer cars, European/luxury vehicles, hybrids, cars under warranty, or vehicles requiring a specific manufacturer oil approval.\n   - **Why call:** Dealers are the safest bet for the exact manufacturer-required oil standard, OEM filter, electronic maintenance-reset procedure, and service-record documentation.\n   - **Especially worth it if:** Your manual calls for a specific approval such as **VW 508/509, BMW LL-01/LL-17, Mercedes 229.5/229.52, dexos, ACEA**, etc.\n\n### My practical recommendation\n- **Normal Japanese/Korean/American car; you value speed:** Call **Valvoline** and **Jiffy Lube** and take the lower all-in quote that confirms the exact oil specification.\n- **You also need rotation or tire inspection:** Call **Big O Tires** first.\n- **European, luxury, hybrid, newer warranty car, or unusual oil spec:** Call the **dealer** or a well-reviewed independent specialist for your brand rather than choosing solely on price.\n\n### Before you book, have these ready\nGive them your **year, make, model, engine size, mileage, and VIN if available**. Confirm:\n- required oil **viscosity and manufacturer approval**\n- synthetic vs. blend\n- oil-filter brand/OEM equivalent\n- total **out-the-door** price\n- whether an appointment is needed\n- whether they reset the oil-life/service reminder\n- whether they document the service on the invoice\n\nI’d avoid any shop that cannot clearly tell you what oil specification and filter they will use for your vehicle.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

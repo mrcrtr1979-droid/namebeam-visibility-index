@@ -1,0 +1,100 @@
+{
+ "check_id": "NB-CZ-API_2026-12-29_segment_short_term_rental_branson_perplexity",
+ "date_utc": "2026-12-29",
+ "business": "SEGMENT: short-term rental, Branson",
+ "niche": "short-term rental / Airbnb",
+ "market": "Branson MO",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Where should I stay in Branson Missouri, an Airbnb or a hotel, and which specific places are best?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_3718190f-2fea-45fa-a697-87b24b491f8d",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00182,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00161,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00607
+   },
+   "input_tokens": 7836,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 7280,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 643,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 8479
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Short answer",
+  "Highway 76 / Theater District",
+  "Downtown / Branson Landing",
+  "Table Rock Lake / Indian Point",
+  "Near Silver Dollar City",
+  "Hotels and resorts",
+  "Lodge of the Ozarks",
+  "Hotel Grand Victorian",
+  "Westgate Branson Woods Resort and Cabins",
+  "Chateau on the Lake",
+  "Big Cedar Lodge",
+  "Vacation rentals",
+  "My default recommendation",
+  "Theater District",
+  "Indian Point",
+  "On Highway",
+  "Theater District. For",
+  "Table Rock",
+  "Landing",
+  "Highway",
+  "Big Cedar",
+  "Near Table Rock Lake",
+  "The Landing",
+  "Branson Strip",
+  "Westgate Branson Woods",
+  "Near Branson Landing",
+  "Cabins",
+  "Westgate Branson Woods Resort"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "40b4ba981bc67b17ea48a7858cbfb57c1601ab29fa10b5b62e09527d9e0efdf6",
+ "answer_chars": 2564,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "77b3153e959874d67213d13a2f30c95a3d7b4913500879d3ab708ef14c4f5e45",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}
