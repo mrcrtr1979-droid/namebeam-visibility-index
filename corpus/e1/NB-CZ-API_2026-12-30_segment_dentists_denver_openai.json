@@ -1,0 +1,56 @@
+{
+ "check_id": "NB-CZ-API_2026-12-30_segment_dentists_denver_openai",
+ "date_utc": "2026-12-30",
+ "business": "SEGMENT: dentists, Denver",
+ "niche": "dentists",
+ "market": "Denver CO",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best dentist in Denver for a dental implant?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-F0tATXaCmttg4b7Qmuoc1l1F71DG6",
+  "usage": {
+   "prompt_tokens": 18,
+   "completion_tokens": 769,
+   "total_tokens": 787,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 315,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Periodontist",
+  "Oral & maxillofacial surgeon",
+  "AAOMS.org",
+  "Prosthodontist",
+  "American Academy of Periodontology",
+  "AAOMS",
+  "University of Colorado School of Dental Medicine",
+  "The American Academy of Periodontology"
+ ],
+ "engine_stated_criteria": [
+  "Do you use a CBCT 3-D scan for planning?",
+  "Are they board certified in periodontics, oral surgery, or prosthodontics?",
+  "What is the all-in estimate?",
+  "What implant system do you use, and can another dentist service it later?"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "There isn’t one objectively “best” dentist in Denver for implants—outcomes depend heavily on whether you need bone grafting, a sinus lift, full-arch work, or a straightforward single-tooth implant.\n\nFor the strongest odds of a predictable result, look for a **board-certified specialist** rather than choosing based only on online ratings:\n\n- **Periodontist** — often ideal for single implants, gum disease, and bone grafting. Verify through the American Academy of Periodontology: **perio.org**\n- **Oral & maxillofacial surgeon** — especially good for complex extractions, significant bone loss, sedation, or full-arch cases. Verify through **AAOMS.org**\n- **Prosthodontist** — particularly valuable when the visible crown/bridge, bite, or multiple missing teeth are complicated. Find one through **gotoapro.org**\n- For an academic/second-opinion option, the **University of Colorado School of Dental Medicine at Anschutz in Aurora** can be worth considering, especially for complex treatment planning.\n\nWhen comparing Denver offices, choose one that can clearly answer these questions:\n\n1. **Who places the implant, and who makes the crown?** Ideally they coordinate closely.\n2. **Do you use a CBCT 3-D scan for planning?**\n3. **How many implants does the clinician place per year?**\n4. **Are they board certified in periodontics, oral surgery, or prosthodontics?**\n5. **What is the all-in estimate?** Ask whether it includes the scan, extraction, grafting, implant, abutment, crown, follow-ups, and any sedation.\n6. **What implant system do you use, and can another dentist service it later?**\n7. **What happens if the implant fails or does not integrate?**\n\nA practical approach: get consultations from **one periodontist/oral surgeon and one prosthodontist or implant-focused restorative dentist**, then compare the treatment plan—not just the price. For a routine single implant, the “best” provider is usually the specialist with strong imaging/planning, transparent fees, and a restorative dentist who plans the final crown before surgery.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

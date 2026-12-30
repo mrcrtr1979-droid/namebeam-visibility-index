@@ -1,0 +1,96 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-30_segment_orthodontists_charlotte_perplexity",
+ "date_utc": "2026-12-30",
+ "business": "SEGMENT: orthodontists, Charlotte",
+ "niche": "orthodontists",
+ "market": "Charlotte NC",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need braces or Invisalign in Charlotte. Which specific orthodontists should I call, and why?",
+ "q1_prompt_text": "Who is the best orthodontist in Charlotte for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_1036affa-510f-44ec-aa2a-72fd11b1af03",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00145,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00138,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00547
+   },
+   "input_tokens": 6360,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 5807,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 550,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 6910
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Webb & Goldsmith Orthodontics — SouthPark",
+  "Hull & Coleman Orthodontics — South Charlotte",
+  "Harris Orthodontics — North Charlotte",
+  "Mockaitis Orthodontics — Cotswold area",
+  "Bond Orthodontics — South Charlotte",
+  "Invisalign",
+  "Goldsmith Orthodontics",
+  "SouthPark",
+  "Coleman Orthodontics",
+  "South Charlotte",
+  "American Board of Orthodontics",
+  "Harris Orthodontics",
+  "North Charlotte",
+  "Offers",
+  "Mockaitis Orthodontics",
+  "Cotswold",
+  "Bond Orthodontics",
+  "Dr. Victor Bond",
+  "Webb & Goldsmith Orthodontics",
+  "Dr. Christopher Harris",
+  "Dr. Jeff Goldsmith"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "11f728d784f75a6e8c94db6b6e981f6759fe2a402b3ba0213eece1c921c7d173",
+ "answer_chars": 2059,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "cee3fee896b76a8ee0fb25b4809170ebd489b05412042606f670cada6beefc3e",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

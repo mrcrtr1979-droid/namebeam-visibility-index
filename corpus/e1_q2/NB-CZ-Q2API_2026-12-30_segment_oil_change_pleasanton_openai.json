@@ -1,0 +1,68 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-30_segment_oil_change_pleasanton_openai",
+ "date_utc": "2026-12-30",
+ "business": "SEGMENT: oil change, Pleasanton",
+ "niche": "oil change shops",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My car needs an oil change in Pleasanton. Which specific oil change shops should I call, and why?",
+ "q1_prompt_text": "Where is the best place to get an oil change in Pleasanton CA?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-F0uXLhHHb7dmDxTTqpVhdi2HO0SCn",
+  "usage": {
+   "prompt_tokens": 28,
+   "completion_tokens": 1179,
+   "total_tokens": 1207,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 512,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Pleasanton, California",
+  "Precision Auto Care — Pleasanton",
+  "Jiffy Lube — Pleasanton",
+  "Valvoline Instant Oil Change — Dublin",
+  "Oil Changers — Dublin/Tri-Valley area",
+  "Normal Japanese/Korean/American car, just routine service",
+  "Jiffy Lube, Valvoline, and Oil Changers",
+  "Precision Auto Care",
+  "Jiffy Lube",
+  "Valvoline Instant Oil Change",
+  "Dublin",
+  "Valvoline",
+  "Oil Changers",
+  "Jiffy Lube and Valvoline. Often",
+  "Honda",
+  "Toyota",
+  "European",
+  "Normal Japanese",
+  "ILSAC",
+  "Jiffy Lube and Valvoline"
+ ],
+ "engine_stated_criteria": [
+  "Older vehicle or you want a proper once-over"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "Assuming you mean **Pleasanton, California**, I’d call these in this order, depending on what matters most to you:\n\n1. **Precision Auto Care — Pleasanton**  \n   **Why call:** Good choice if you want more than a fast oil change—someone who can also spot leaks, worn brakes, tire issues, or maintenance items without the dealership price. Best for an older car, a car with a warning light/noise, or if you want a relationship with a local independent shop.\n\n2. **Jiffy Lube — Pleasanton**  \n   **Why call:** Usually the most convenient option for a straightforward, routine oil-and-filter change. Often accommodates walk-ins and is useful if speed matters more than a detailed mechanical inspection.  \n   **Ask:** Whether they have your exact oil viscosity and whether the quoted price includes the filter, shop fees, and disposal.\n\n3. **Valvoline Instant Oil Change — Dublin**  \n   **Why call:** Dublin is close to Pleasanton, and Valvoline is generally a strong backup for a quick, drive-through-style service. Good if local Pleasanton wait times are long or you need service today. They are especially convenient for common cars requiring full synthetic oil.\n\n4. **Oil Changers — Dublin/Tri-Valley area**  \n   **Why call:** Another quick-lube competitor worth pricing against Jiffy Lube and Valvoline. Often has coupons or package pricing, and it is useful for a basic oil change when you do not need diagnostic work.\n\n5. **Your vehicle’s dealer service department — e.g., Honda, Toyota, Subaru, BMW, Mercedes-Benz, etc.**  \n   **Why call:** For a newer car, a lease, a vehicle under warranty, a hybrid, diesel, turbo engine, or a European vehicle. The dealer is more likely to use the exact factory-approved oil specification and correctly reset the maintenance system. It may cost more, but the documentation and correct fluids can be worthwhile.\n\n### My practical recommendation\n- **Normal Japanese/Korean/American car, just routine service:** call **Jiffy Lube, Valvoline, and Oil Changers** and take the best all-in quote and earliest opening.  \n- **Older vehicle or you want a proper once-over:** call **Precision Auto Care** first.  \n- **European, turbo, diesel, hybrid/EV with service requirements, or still under warranty:** call the **dealer** or a marque-specific independent shop.\n\n### What to ask each shop\nGive them your **year, make, model, engine size or VIN**, then ask:\n\n> “What is the out-the-door price for the manufacturer-required oil and filter, including fees and disposal? What oil brand/specification will you use, how many quarts are included, and do you reset the maintenance reminder?”\n\nAlso ask whether they use the required specification—not merely “full synthetic.” For example, many vehicles require a particular API/ILSAC, dexos, ACEA, VW, BMW, Mercedes, or Toyota/Honda spec.\n\nAvoid choosing solely on the advertised coupon price; those specials sometimes cover only a limited amount of conventional oil, while most modern cars need synthetic oil and may take more than the included quantity.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

@@ -1,0 +1,83 @@
+{
+ "check_id": "NB-CZ-API_2026-12-30_segment_orthodontists_phoenix_perplexity",
+ "date_utc": "2026-12-30",
+ "business": "SEGMENT: orthodontists, Phoenix",
+ "niche": "orthodontists",
+ "market": "Phoenix AZ",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best orthodontist in Phoenix for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_59931a29-5b7d-42c6-9095-99c0f344f9ec",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00142,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00089,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00495
+   },
+   "input_tokens": 6216,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 5669,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 356,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 6572
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Butterfly Orthodontics",
+  "Budd Orthodontics",
+  "Woolaver Orthodontics",
+  "E&S Orthodontics",
+  "North Phoenix",
+  "Invisalign",
+  "Dr. Chad Foster",
+  "Central Phoenix",
+  "Multiple Valley",
+  "Ahwatukee",
+  "Dr. John Budd"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "ca88df7ec808e7073836a14c1674db9770d5eae8b84b8da6f41fb3182c52f0bf",
+ "answer_chars": 1253,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "4c5871966267637828e98285a153004db35a8e01a88ac9d066e0aefbb31ac8e7",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

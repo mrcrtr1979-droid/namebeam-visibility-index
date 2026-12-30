@@ -1,0 +1,61 @@
+{
+ "check_id": "NB-CZ-API_2026-12-30_segment_str_guest_discovery_openai",
+ "date_utc": "2026-12-30",
+ "business": "SEGMENT: STR guest discovery",
+ "niche": "short-term rental",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "I am planning a trip. Should I book on Airbnb, Vrbo, or Booking.com, and how do I find a good host?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-F0tuZfbDHl9zN9MCH51ipxoew4SNC",
+  "usage": {
+   "prompt_tokens": 34,
+   "completion_tokens": 1186,
+   "total_tokens": 1220,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 38,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Airbnb",
+  "Vrbo",
+  "Booking.com",
+  "One room / apartment in a city",
+  "International trip",
+  "Start",
+  "Cleaning",
+  "One",
+  "Superhost",
+  "Premier Host",
+  "Unique Stays",
+  "Keep",
+  "Watch",
+  "Book",
+  "Check the host’s track record",
+  "Watch for",
+  "Consistent comments",
+  "Extra fees"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "Use the platform that best matches your trip—not necessarily the one with the lowest nightly rate.\n\n### Quick comparison\n\n| Platform | Usually best for | Strengths | Watch for |\n|---|---|---|---|\n| **Airbnb** | Unique stays, longer stays, city apartments, solo/couple trips | Largest variety, strong map/filter tools, lots of guest reviews, good monthly-stay options | Cleaning/service fees can materially raise total; quality varies widely |\n| **Vrbo** | Families and groups renting an entire home | Focus on whole-place rentals, often good for houses, cabins, beach properties, and group trips | Less useful for private rooms or budget solo travel; inventory can be thinner in cities |\n| **Booking.com** | Hotels plus apartments; flexible or last-minute trips | Often excellent cancellation options, broad international inventory, easy comparison with hotels, sometimes lower upfront friction | Property listings can range from professional to lightly managed; read the payment/cancellation terms carefully |\n\n### My rule of thumb\n\n- **One room / apartment in a city:** Start with **Airbnb**, then compare the same dates on Booking.com.\n- **Entire house for a family or group:** Start with **Vrbo** and Airbnb.\n- **Need flexibility, short notice, or hotel-like reliability:** Start with **Booking.com**.\n- **International trip:** Booking.com is often especially strong, but compare total prices across all platforms.\n- **Long stay (weeks or month):** Airbnb may have meaningful monthly discounts, but verify utilities, internet, workspace, and local tenancy rules.\n\n## Don’t compare nightly prices—compare the final total\n\nFor every option, check:\n\n1. Nightly rate  \n2. Cleaning fee  \n3. Service/platform fee  \n4. Taxes  \n5. Extra guest, pet, resort, parking, or utility charges  \n6. Security deposit/hold  \n7. Cancellation deadline and refund amount  \n\nA “cheaper” rental can become more expensive after fees. Also compare it with a hotel: hotels may include daily cleaning, front desk support, breakfast, luggage storage, and easier problem resolution.\n\n## How to find a good host and property\n\n### 1. Prioritize reviews over photos\nLook for:\n- A substantial number of reviews, ideally **20+**, unless it is a new listing with a compelling reason to trust it.\n- Recent reviews—especially from the last 6–12 months.\n- Consistent comments about **cleanliness, accuracy, communication, check-in, noise, Wi‑Fi, and location**.\n- Detailed reviews rather than generic “Great place!” comments.\n\nRead the **lowest-rated reviews first**. One isolated complaint may not matter; repeated complaints do.\n\n### 2. Check whether the host responds well to criticism\nA good host’s response is calm, specific, and solution-oriented. Red flags include:\n- Arguing with guests\n- Blaming every guest\n- Dismissing cleanliness or safety issues\n- Aggressive or insulting replies\n\n### 3. Verify the listing is realistic\nBe cautious if:\n- Photos look overly staged, inconsistent, or like stock images.\n- The listing is much cheaper than comparable nearby properties.\n- The description is vague about beds, bathrooms, parking, air conditioning, stairs, or neighborhood.\n- The map location is extremely imprecise for a property claiming a prime location.\n- The host has many nearly identical listings with mixed reviews—this can indicate a management company with uneven quality.\n\n### 4. Read the house rules before booking\nPay attention to:\n- Check-in/check-out times\n- Late-arrival procedure\n- Guest limits and visitor rules\n- Quiet hours\n- Cleaning expectations at checkout\n- Pet rules\n- Smoking restrictions\n- Damage/security deposits\n- Whether IDs are required\n- Extra fees for linens, electricity, parking, or cleaning\n\n### 5. Message the host with practical questions\nA useful pre-booking message is short and specific:\n\n> Hi, we’re visiting from [dates] and expect to arrive around [time]. Could you confirm the check-in process, Wi‑Fi reliability for video calls, and whether the unit has [parking / elevator / air conditioning / crib / etc.]? Thanks.\n\nA good host usually responds clearly and promptly. You are evaluating not just the answer, but whether they address your actual questions.\n\n### 6. Check the host’s track record\nPositive signs:\n- High overall rating with many recent reviews\n- “Superhost,” “Premier Host,” or similar status—helpful, though not a guarantee\n- Clear profile and verified identity where shown\n- Multiple reviews mentioning responsiveness and issue resolution\n- Transparent cancellation and check-in information\n\n### 7. Book only through the platform\nNever pay by bank transfer, crypto, gift cards, or an off-platform payment link. Keep all messages and payments inside Airbnb, Vrbo, or Booking.com so you have platform support and a written record.\n\n## Best booking workflow\n\n1. Search all relevant platforms for the same dates and area.  \n2. Save 3–5 options with good reviews.  \n3. Compare **final checkout total**, not nightly price.  \n4. Read recent positive and negative reviews.  \n5. Review cancellation policy and house rules.  \n6. Message the top one or two hosts with any deal-breaker questions.  \n7. Book the option with the best combination of location, review consistency, flexibility, and total cost.\n\nIf you want the safest choice, favor a well-reviewed listing with a responsive host and a moderate price over a suspiciously cheap “perfect” property.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

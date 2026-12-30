@@ -1,0 +1,63 @@
+{
+ "check_id": "NB-CZ-API_2026-12-30_segment_hvac_houston_openai",
+ "date_utc": "2026-12-30",
+ "business": "SEGMENT: HVAC, Houston",
+ "niche": "hvac repair and replacement",
+ "market": "Houston TX",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best HVAC company in Houston for AC repair?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-F0sOGlixIoD7xHWGXW7nChLlvTNNQ",
+  "usage": {
+   "prompt_tokens": 18,
+   "completion_tokens": 570,
+   "total_tokens": 588,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 217,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "John Moore Services",
+  "Abacus Plumbing, Air Conditioning & Electrical",
+  "Mission Air Services",
+  "Air Tech of Houston",
+  "Holds an active Texas ACR contractor license",
+  "Provides a written diagnosis and itemized quote",
+  "Offers a clear parts-and-labor warranty",
+  "Doesn’t immediately push replacement",
+  "Abacus Plumbing",
+  "Air Conditioning",
+  "Texas ACR",
+  "AC repair",
+  "John Moore",
+  "Abacus",
+  "Texas Department of Licensing and Regulation (TDLR)",
+  "Mission Air",
+  "Air Services"
+ ],
+ "engine_stated_criteria": [
+  "Explains the failed part and shows it to you",
+  "Has recent reviews specifically mentioning AC repair"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "There isn’t one objectively “best” HVAC company in Houston—availability, your ZIP code, and whether you need a simple capacitor repair versus a major refrigerant/compressor issue matter a lot.\n\nFor a reputable starting shortlist, Houston homeowners commonly compare companies such as:\n\n- **John Moore Services** — large local provider; broad availability and emergency service.\n- **Abacus Plumbing, Air Conditioning & Electrical** — established Houston-area company with HVAC service plans and financing options.\n- **Mission Air Services** — well-known for residential AC repair and replacement in the Houston area.\n- **Air Tech of Houston** — a local option to include when requesting competing estimates.\n\nBefore booking, I’d choose the company that does all of the following—not merely the one with the lowest service-call fee:\n\n1. **Holds an active Texas ACR contractor license** — verify through the Texas Department of Licensing and Regulation (TDLR).\n2. **Provides a written diagnosis and itemized quote** before repairs.\n3. **Explains the failed part and shows it to you** when practical.\n4. **Offers a clear parts-and-labor warranty.**\n5. **Doesn’t immediately push replacement** without discussing repair options, system age, refrigerant type, and efficiency.\n6. **Has recent reviews specifically mentioning AC repair**, not just installation or plumbing.\n\nFor a typical Houston AC breakdown, get at least **two estimates** if the recommendation is over roughly **$1,000–$1,500** or involves a compressor, evaporator coil, or refrigerant leak. For an urgent no-cooling situation, a reputable licensed company that can diagnose it today is often more valuable than waiting for the lowest bid.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

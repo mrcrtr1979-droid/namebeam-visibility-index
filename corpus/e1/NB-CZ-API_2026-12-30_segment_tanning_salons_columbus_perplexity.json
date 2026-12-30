@@ -1,0 +1,83 @@
+{
+ "check_id": "NB-CZ-API_2026-12-30_segment_tanning_salons_columbus_perplexity",
+ "date_utc": "2026-12-30",
+ "business": "SEGMENT: tanning salons, Columbus",
+ "niche": "tanning salons",
+ "market": "Columbus OH",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best tanning salon in Columbus OH?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_5660555f-0961-4b6d-a1b3-1984c1c75162",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00134,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00071,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00469
+   },
+   "input_tokens": 5921,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 5377,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 285,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 6206
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "For UV beds and multiple services",
+  "Palm Beach Tan — Georgesville",
+  "For a custom spray tan",
+  "Studio 13 Spray Tanning",
+  "Palm Beach Tan",
+  "Georgesville",
+  "Studio",
+  "Spray Tanning",
+  "UV tanning",
+  "Palm Beach",
+  "UV beds"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "80227c182104c535ee4e653f65bd99195701adcb943bd7d0dd93c1c64b6b3e45",
+ "answer_chars": 874,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "0868d641db6463d5e9ea27c1cf549e7f4afb29fdf082b2f630e1dd4c62530018",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

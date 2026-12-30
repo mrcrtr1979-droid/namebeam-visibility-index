@@ -1,0 +1,82 @@
+{
+ "check_id": "NB-CZ-API_2026-12-30_segment_orthodontists_atlanta_perplexity",
+ "date_utc": "2026-12-30",
+ "business": "SEGMENT: orthodontists, Atlanta",
+ "niche": "orthodontists",
+ "market": "Atlanta GA",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best orthodontist in Atlanta for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_55226e32-7eb7-4d55-8f7c-65d15cd6657e",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00141,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00064,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00469
+   },
+   "input_tokens": 6199,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 5652,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 256,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 6455
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Quest Orthodontics (Dr. Arjun Patel)",
+  "Wright Orthodontics (Dr. Marc Wright)",
+  "Harris Orthodontics (Dr. Peyton Harris)",
+  "Invisalign",
+  "Quest Orthodontics",
+  "Dr. Arjun Patel",
+  "Wright Orthodontics",
+  "Dr. Marc Wright",
+  "Harris Orthodontics",
+  "Dr. Peyton Harris"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "84d9d307caf15eb0730fe86d5b43dfaae168f808068fac6e201a0b5b16307254",
+ "answer_chars": 880,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "c8427417495f9186c4ff1709564fda8eeccbd883b3a3b5ea636c3bd231cf9940",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

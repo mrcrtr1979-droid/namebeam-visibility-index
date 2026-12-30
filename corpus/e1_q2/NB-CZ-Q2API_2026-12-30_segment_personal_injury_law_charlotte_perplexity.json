@@ -1,0 +1,89 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-30_segment_personal_injury_law_charlotte_perplexity",
+ "date_utc": "2026-12-30",
+ "business": "SEGMENT: personal injury law, Charlotte",
+ "niche": "personal injury attorneys",
+ "market": "Charlotte NC",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a personal injury lawyer in Charlotte after a car accident. Which specific law firms should I call, and why?",
+ "q1_prompt_text": "Who is the best personal injury lawyer in Charlotte for a car accident case?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_25b677df-e605-4119-bf16-f8908fd6e68f",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00128,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00149,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00541
+   },
+   "input_tokens": 5662,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 5104,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 595,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 6257
+  },
+  "preset": null,
+  "search_results_count": 13,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Auger & Auger Accident and Injury Lawyers",
+  "Mehta & McConnell",
+  "The Devin Law Firm",
+  "Tien Law Firm",
+  "Wilder Pantazis Law Group",
+  "Auger Accident and Injury Lawyers",
+  "McConnell",
+  "William J. Devin III",
+  "Auger",
+  "Auger & Auger",
+  "Auger Accident",
+  "Injury Lawyers"
+ ],
+ "engine_stated_criteria": [
+  "who will personally handle your case"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "23a4ccb56618930372a3dd6476a2ec81dd07fdd29ca2c70ecba9b07ea3024879",
+ "answer_chars": 2210,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 13,
+ "sources_sha256": "76dc540e9906b53a0a68cbd744a06754f6cb64e5476c82d068dc4bce40d21412",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

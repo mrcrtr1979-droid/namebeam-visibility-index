@@ -1,0 +1,102 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-30_segment_tanning_salons_columbus_perplexity",
+ "date_utc": "2026-12-30",
+ "business": "SEGMENT: tanning salons, Columbus",
+ "niche": "tanning salons",
+ "market": "Columbus OH",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I want to try a tanning salon in Columbus. Which specific salons should I call, and why?",
+ "q1_prompt_text": "What is the best tanning salon in Columbus OH?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_8b68ec67-3c27-48ce-98e5-49155270dc0f",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00188,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00133,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00585
+   },
+   "input_tokens": 8091,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 7537,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 532,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 8623
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Columbus, Ohio",
+  "The Bronzing Bar — Grandview",
+  "Tan Wolf — Upper Arlington",
+  "Sweetly Bronzed — near downtown",
+  "Palm Beach Tan — OSU Campus/Grandview",
+  "Palm Beach Tan — Graceland Center",
+  "Palm Beach Tan",
+  "The Bronzing Bar",
+  "Grandview",
+  "Virginia Ave. A",
+  "Tan Wolf",
+  "Upper Arlington",
+  "Tremont Rd. Another",
+  "Sweetly Bronzed",
+  "Ave. Offers",
+  "Vagaro",
+  "OSU Campus",
+  "Olentangy River Rd. Worth",
+  "Graceland Center",
+  "Graceland Blvd. A",
+  "UV-bed",
+  "UV tanning",
+  "Palm Beach",
+  "UV tanning beds",
+  "UV beds"
+ ],
+ "engine_stated_criteria": [
+  "UV tanning beds expose you to harmful ultraviolet radiation"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "fa64edb876df255305f45ca942126597dccfe909bb9d9cf85a0d2a7bb586d94a",
+ "answer_chars": 1795,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "4c74b6cfa7b548d31ee031b072fd175f4233571ba17f048a17cd80833bcd2d09",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}
