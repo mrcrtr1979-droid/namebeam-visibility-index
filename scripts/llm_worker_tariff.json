@@ -1,0 +1,17 @@
+{
+  "_comment": "Pinned tariff for scripts/llm_worker.py [J1201-70]. A reviewer reads the provider's live price page, fills the rates and the two reviewer fields, and commits. The worker never fetches this at runtime. Until reviewed_by and read_date are filled and both rates are numbers, EVERY job refuses (fail closed). Rates in scripts/shadow_prices.json are diagnostic and UNVERIFIED; do not copy them here unread.",
+  "version": "2026-12-01-unreviewed",
+  "models": {
+    "gemini-3.6-flash": {
+      "rail": "gemini-developer-api (repo secret, header auth)",
+      "meter": "usd_per_million_tokens, input and output (output rate also bills thinking tokens)",
+      "read_date": "",
+      "reviewed_by": "",
+      "input_per_million": null,
+      "output_per_million": null,
+      "max_output_tokens": 1024,
+      "thinking_cap_tokens": 0,
+      "thinking_config": {}
+    }
+  }
+}
