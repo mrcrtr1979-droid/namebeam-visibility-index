@@ -1,0 +1,57 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-31_segment_dentists_pleasanton_openai",
+ "date_utc": "2026-12-31",
+ "business": "SEGMENT: dentists, Pleasanton",
+ "niche": "dentists",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need a checkup and cleaning in Pleasanton. Which specific dental practices should I call, and why?",
+ "q1_prompt_text": "Who is the best dentist in Pleasanton CA for a checkup and cleaning?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-F1H5vqNrhF5qwSSsH1tHuaeYNlsn4",
+  "usage": {
+   "prompt_tokens": 28,
+   "completion_tokens": 1511,
+   "total_tokens": 1539,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 946,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Pleasanton, California",
+  "Foothill Dental Care",
+  "Pleasanton Dental Care",
+  "Amador Valley Dentistry",
+  "Axis Community Health Dental Services",
+  "X-rays",
+  "Stoneridge Dental Care",
+  "Hacienda",
+  "Stoneridge",
+  "Downtown Pleasanton",
+  "Stoneridge Dental"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "Assuming you mean **Pleasanton, California**, for a routine exam and cleaning I’d call these **general-dentistry** offices first:\n\n1. **Foothill Dental Care**  \n   - Good first call if you want a conventional family/general-dentistry office rather than a chain.  \n   - Ask whether they can schedule a **new-patient exam, X-rays if needed, and cleaning in the same visit**.\n\n2. **Pleasanton Dental Care**  \n   - A sensible option for standard preventive care and for establishing an ongoing local dentist.  \n   - Especially worth calling if you may eventually need fillings, crowns, night guards, or other general-dentistry work in the same office.\n\n3. **Amador Valley Dentistry**  \n   - Another local general-practice option to compare for appointment timing, insurance participation, and new-patient pricing.  \n   - Good to include because availability often matters more than small differences among competent offices for a basic checkup/cleaning.\n\n4. **Stoneridge Dental Care / a Stoneridge-area general dentist**  \n   - Convenient if you are closer to Hacienda, Stoneridge, or the east/northeast side of Pleasanton.  \n   - These offices may have more weekday scheduling options because of the nearby office/business area.\n\n5. **Axis Community Health Dental Services** — if cost or insurance coverage is the main concern  \n   - Worth checking if you are uninsured, have Medi-Cal, or need sliding-scale/community-health options.  \n   - Confirm adult new-patient availability and whether routine cleanings are currently being scheduled.\n\n### How I’d choose among them\nCall the first 3 and book the one that gives the clearest answers to these questions:\n\n- “Are you **in network with my exact dental plan**?”  \n- “What is my estimated out-of-pocket cost for a **new-patient exam, full-mouth X-rays if necessary, and a routine cleaning**?”  \n- “Can the cleaning be done at the first visit if the dentist finds no gum-disease issue?”  \n- “Do you have a hygienist appointment within the next two to three weeks?”  \n- “Will you provide a written estimate before doing anything beyond preventive care?”\n\nOne important detail: many offices cannot promise a routine cleaning until after the exam. If they find significant gum inflammation/periodontal disease, they may recommend a deeper cleaning instead, which costs more. Ask them to explain that distinction and get your approval before proceeding.\n\nIf you tell me your **insurance plan**, whether you prefer **downtown Pleasanton vs. Stoneridge/Hacienda**, and whether you need an appointment soon, I can narrow this to the best two calls.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

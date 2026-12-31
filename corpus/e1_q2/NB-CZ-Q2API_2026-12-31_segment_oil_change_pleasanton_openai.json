@@ -1,0 +1,69 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-31_segment_oil_change_pleasanton_openai",
+ "date_utc": "2026-12-31",
+ "business": "SEGMENT: oil change, Pleasanton",
+ "niche": "oil change shops",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My car needs an oil change in Pleasanton. Which specific oil change shops should I call, and why?",
+ "q1_prompt_text": "Where is the best place to get an oil change in Pleasanton CA?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-F1H7AAQzE2hlLVrFa9CU0a4NLccee",
+  "usage": {
+   "prompt_tokens": 28,
+   "completion_tokens": 1255,
+   "total_tokens": 1283,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 512,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Pleasanton, California",
+  "Valvoline Instant Oil Change — Pleasanton area",
+  "Call first if",
+  "Jiffy Lube — Pleasanton",
+  "Call if",
+  "Stress-Free Auto Care — Pleasanton",
+  "Dublin Car Tek — nearby in Dublin",
+  "Oil viscosity and required spec",
+  "Oil capacity",
+  "Filter brand",
+  "No unnecessary add-ons",
+  "Valvoline/Jiffy Lube",
+  "Valvoline Instant Oil Change",
+  "Jiffy Lube",
+  "Valvoline",
+  "Stress-Free Auto Care",
+  "Dublin Car Tek",
+  "Dublin",
+  "European",
+  "Oil",
+  "BMW LL"
+ ],
+ "engine_stated_criteria": [
+  "Your brand’s dealer service department — Pleasanton/Dublin/Livermore area"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "Assuming you mean **Pleasanton, California**, I’d call these in this order, depending on what you need:\n\n1. **Valvoline Instant Oil Change — Pleasanton area**  \n   **Call first if:** you want a fast, walk-in oil change.  \n   **Why:** These locations are built for routine maintenance, usually offer same-day service, and are a good fit for a straightforward conventional or full-synthetic oil change. Ask whether they carry the exact viscosity and manufacturer specification your car requires.\n\n2. **Jiffy Lube — Pleasanton**  \n   **Call if:** Valvoline is booked or you want another quick-service quote.  \n   **Why:** Convenient for routine oil/filter service and often able to handle it without a long appointment lead time. Confirm the *out-the-door* price before going; quick-lube pricing can vary substantially by oil capacity, synthetic oil, and filter type.\n\n3. **Stress-Free Auto Care — Pleasanton**  \n   **Call if:** you want the oil change done at a full-service repair shop rather than a quick-lube chain.  \n   **Why:** Better choice if you also have a maintenance light, brake/tire concern, leak, unusual noise, or want a more thorough vehicle inspection. An independent repair shop is often preferable for higher-mileage cars or if you want a relationship with one shop over time.\n\n4. **Dublin Car Tek — nearby in Dublin**  \n   **Call if:** you drive a European, Japanese, or higher-end vehicle and are willing to go a few minutes outside Pleasanton.  \n   **Why:** A well-equipped independent shop can be a better route for cars that need a particular European oil approval, cartridge-style filter, underbody-panel removal, or a reset of the service indicator. Verify that they service your specific make.\n\n5. **Your brand’s dealer service department — Pleasanton/Dublin/Livermore area**  \n   **Call if:** your vehicle is newer, under a maintenance plan/warranty, or requires a specific factory oil standard.  \n   **Why:** Usually the safest choice for vehicles such as BMW, Mercedes-Benz, Audi/VW, Subaru, Toyota hybrids, etc., where the exact oil approval matters. It may cost more, but they should use the correct OEM filter and reset maintenance records properly.\n\nWhen you call, use this script:\n\n> “I have a [year/make/model/engine]. What is your total out-the-door price for a full-synthetic oil and filter change using oil that meets the factory specification? Does that include the filter, disposal fee, shop fees, and resetting the maintenance light? How soon can you take me?”\n\nAlso ask them to confirm:\n- **Oil viscosity and required spec** — e.g., 0W-20 alone may not be enough; some cars require a specific API, Dexos, ACEA, BMW LL, VW, or Mercedes approval.\n- **Oil capacity** — larger engines, turbos, diesels, and some European cars cost more.\n- **Filter brand** — OEM, Wix, Mahle, Mann, Mobil 1, etc.\n- **No unnecessary add-ons** — decline engine flushes, fuel treatments, air filters, or wipers unless you already know you need them.\n\nFor the best balance of speed and low hassle, I’d start with **Valvoline/Jiffy Lube**. For the best long-term care—especially if the car is older, European, turbocharged, hybrid, or has any other issue—I’d call **Stress-Free Auto Care or Dublin Car Tek** first.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

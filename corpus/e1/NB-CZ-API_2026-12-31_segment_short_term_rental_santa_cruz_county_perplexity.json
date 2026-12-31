@@ -1,0 +1,104 @@
+{
+ "check_id": "NB-CZ-API_2026-12-31_segment_short_term_rental_santa_cruz_county_perplexity",
+ "date_utc": "2026-12-31",
+ "business": "SEGMENT: short-term rental, Santa Cruz County",
+ "niche": "short-term rental / Airbnb",
+ "market": "Santa Cruz County CA",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What are the best vacation rentals in Santa Cruz County California and how do I pick one?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_fa89b774-4a25-4097-a60c-eb5cb4ed93e4",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00185,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00201,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.0065
+   },
+   "input_tokens": 7944,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 7392,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 803,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 8747
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Capitola Village",
+  "Aptos / Rio del Mar",
+  "Pajaro Dunes",
+  "Davenport and the North Coast",
+  "A cabin in the redwoods",
+  "Santa Cruz A-Frame.",
+  "Compare the full price",
+  "Read recent reviews closely",
+  "Verify the location and access",
+  "Check the cancellation terms and house rules",
+  "Confirm local compliance",
+  "Capitola",
+  "Aptos/Rio del Mar",
+  "Santa Cruz",
+  "Aptos",
+  "Rio",
+  "Mar",
+  "East Cliff",
+  "Twin Lakes",
+  "North Coast",
+  "Quiet Beach Cottage",
+  "Romantic Beachfront Home",
+  "Beach View Cottage",
+  "Santa Cruz A-Frame",
+  "Davenport",
+  "City of Santa Cruz",
+  "Rio Del Mar",
+  "Hot Tub",
+  "Ocean View"
+ ],
+ "engine_stated_criteria": [
+  "Pick your base first",
+  "Match the home to your group"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "a2fcdb1752c18c8b89a2776e58b96c87715276d7c45030b12181ead287be03fa",
+ "answer_chars": 3358,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "906cd41d189eb967a21398ba3822b5951e58dcdc96fea02200b194289d476b36",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

@@ -1,0 +1,68 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-31_segment_hvac_houston_openai",
+ "date_utc": "2026-12-31",
+ "business": "SEGMENT: HVAC, Houston",
+ "niche": "hvac repair and replacement",
+ "market": "Houston TX",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My AC needs repair in Houston. Which specific HVAC companies should I call, and why?",
+ "q1_prompt_text": "Who is the best HVAC company in Houston for AC repair?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-F1HTvR0kC5KnJNkd8Lw3YYlFWw4mH",
+  "usage": {
+   "prompt_tokens": 24,
+   "completion_tokens": 1210,
+   "total_tokens": 1234,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 353,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Air Tech of Houston",
+  "Custom Comfort Air Conditioning & Heating",
+  "The Lee Thompson Company",
+  "Village Plumbing & Air",
+  "John Moore Services",
+  "Abacus Plumbing, Air Conditioning & Electrical",
+  "Abacus",
+  "Manual J load calculation",
+  "R-22 refrigerant",
+  "Texas Department of Licensing and Regulation (TDLR)",
+  "Good Houston-area",
+  "HVAC-focused",
+  "Custom Comfort Air Conditioning",
+  "Village Plumbing",
+  "Air",
+  "Abacus Plumbing",
+  "Air Conditioning",
+  "AC repair",
+  "John Moore",
+  "Houston HVAC",
+  "Custom Comfort Air",
+  "Large Houston"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For a Houston AC repair, I’d call **three companies for diagnosis/quotes**, not just one. Houston pricing can vary a lot—especially for refrigerant leaks, coils, compressors, and “replacement recommended” calls.\n\n### Good Houston-area companies to put on your call list\n\n1. **Air Tech of Houston**\n   - Good first call if you want an HVAC-focused local company rather than a broad plumbing/electrical chain.\n   - Ask them for a written diagnosis, refrigerant readings, and repair-vs-replace options.\n   - Best fit: standard residential repairs, second opinions, and system maintenance.\n\n2. **Custom Comfort Air Conditioning & Heating**\n   - A strong option for a more consultative assessment, especially if your system has recurring issues, uneven cooling, humidity problems, or high electric bills.\n   - Best fit: older systems, comfort/airflow issues, ductwork concerns, or deciding whether replacement is really justified.\n\n3. **The Lee Thompson Company**\n   - Long-established Houston HVAC company with broad residential service capability.\n   - Best fit: homeowners who want an established company for repair, maintenance, and possible replacement planning.\n\n4. **Village Plumbing & Air**\n   - Convenient if you need HVAC service plus related plumbing work, or want a larger company with broad scheduling coverage.\n   - Best fit: urgent service calls and homeowners who prefer a larger service organization.\n\n5. **John Moore Services**\n   - Another large Houston-area provider with HVAC, plumbing, and electrical services.\n   - Best fit: emergency scheduling, weekend availability, or situations involving multiple home systems.\n   - Because larger companies can have higher overhead, compare their quote with a smaller HVAC specialist before approving a major repair.\n\n6. **Abacus Plumbing, Air Conditioning & Electrical**\n   - Useful as a larger, full-service option, particularly if you need quick dispatch or have electrical/thermostat issues tied to the AC problem.\n   - Best fit: urgent repairs and integrated HVAC/electrical troubleshooting.\n\n### Who I would call first\n\nIf this is a normal repair and you want fair comparison:\n\n1. **Air Tech of Houston**\n2. **Custom Comfort Air Conditioning & Heating**\n3. **The Lee Thompson Company**\n\nIf you need service **today/tonight**, add or substitute:\n\n- **Village Plumbing & Air**\n- **John Moore Services**\n- **Abacus**\n\n### What to ask each company\n\nBefore authorizing work, ask for:\n\n- The **specific failed part** and why they believe it failed.\n- A **written estimate** separating diagnostic fee, parts, labor, refrigerant, and tax.\n- Whether the repair includes a **parts and labor warranty**.\n- If refrigerant is needed: **how much**, what type, and whether they found the leak rather than merely “topping it off.”\n- If they recommend replacement: the system’s **age**, expected repair life, repair cost, SEER2 rating of replacement options, and whether they performed a **Manual J load calculation** before sizing a new unit.\n- Whether they will check: capacitor, contactor, drain line, evaporator coil, condenser coil, blower motor, thermostat, duct leakage, and airflow—not just add refrigerant.\n\n### A practical rule for deciding repair vs. replacement\n\nGet a second opinion before replacing unless:\n\n- The compressor has failed on an older system,\n- The evaporator/condenser coil has a major leak,\n- Your system uses obsolete **R-22 refrigerant**, or\n- The repair is roughly **40–50% or more** of the cost of a properly sized replacement system.\n\n### Important verification step\n\nBefore booking, verify the company’s Texas air-conditioning contractor registration through the **Texas Department of Licensing and Regulation (TDLR)** and confirm they are insured. Also check recent—not just lifetime—reviews for complaints about upselling, missed appointments, or warranty follow-through.\n\nIf your AC is completely out in Houston heat, turn the thermostat up, use fans, keep blinds closed, make sure the outdoor breaker is not tripped, and check whether the condensate drain safety switch has shut the system off. Avoid repeatedly resetting breakers or running a frozen unit.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

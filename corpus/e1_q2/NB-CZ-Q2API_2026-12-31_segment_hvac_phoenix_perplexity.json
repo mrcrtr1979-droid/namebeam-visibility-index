@@ -1,0 +1,90 @@
+{
+ "check_id": "NB-CZ-Q2API_2026-12-31_segment_hvac_phoenix_perplexity",
+ "date_utc": "2026-12-31",
+ "business": "SEGMENT: HVAC, Phoenix",
+ "niche": "hvac repair and replacement",
+ "market": "Phoenix AZ",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My air conditioning needs fixing in Phoenix. Which specific HVAC companies should I call, and why?",
+ "q1_prompt_text": "Who is the best HVAC company in Phoenix to fix my air conditioning?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_f7494d47-0994-4b18-b8fe-2cf02e2298c9",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00178,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00094,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00536
+   },
+   "input_tokens": 7678,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 7125,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 376,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 8054
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Hobaica Services",
+  "John’s Heating, Cooling, and Plumbing",
+  "Arizona HVAC",
+  "Night Air Conditioning",
+  "East Valley",
+  "In Phoenix",
+  "Registrar of Contractors",
+  "Air Conditioning",
+  "Day & Night",
+  "Arizona Registrar of Contractors",
+  "Day & Night Air",
+  "AC repair",
+  "Night Air",
+  "Valley",
+  "Day & Night Air Conditioning"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "66bc7b299bc2aad5c1737daa461d7d6cc012229edf7ff3d77f2032c6565fb454",
+ "answer_chars": 1318,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "abe92b09b5bdad8f53452debec07b3d37fa575286c2c10b089a49d59e7392e71",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

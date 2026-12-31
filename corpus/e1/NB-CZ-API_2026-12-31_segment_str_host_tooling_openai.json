@@ -1,0 +1,56 @@
+{
+ "check_id": "NB-CZ-API_2026-12-31_segment_str_host_tooling_openai",
+ "date_utc": "2026-12-31",
+ "business": "SEGMENT: STR host tooling",
+ "niche": "short-term rental software",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best tool for an Airbnb host to set nightly pricing and analyze a market before buying?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-F1GSLGQYelpImlKHJrC36oqyfYEl6",
+  "usage": {
+   "prompt_tokens": 26,
+   "completion_tokens": 659,
+   "total_tokens": 685,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 130,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "PriceLabs",
+  "AirDNA",
+  "Beyond",
+  "Wheelhouse",
+  "AirDNA Rentalizer",
+  "At least 5–10 truly comparable active listings",
+  "Conservative occupancy and ADR assumptions",
+  "Local STR",
+  "Rentalizer",
+  "Use AirDNA",
+  "Local MLS"
+ ],
+ "engine_stated_criteria": [
+  "Whether the market has a lot of new supply coming online"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For most Airbnb hosts, the best answer is **use two tools rather than force one tool to do both jobs**:\n\n- **Best for nightly pricing:** **PriceLabs**\n- **Best for analyzing a market before buying:** **AirDNA**\n\n### Why\n\n**PriceLabs** is generally the strongest choice for dynamic nightly pricing. It adjusts rates based on seasonality, local demand, events, lead time, occupancy, day-of-week patterns, and your own booking pace. It integrates with many PMSs and Airbnb-connected channel managers.\n\n**AirDNA** is generally stronger for investment research. Before buying, it helps assess:\n\n- Historical occupancy and ADR (average daily rate)\n- Annual revenue estimates\n- Seasonality\n- Comparable listings\n- Supply growth and competition\n- Neighborhood-level performance\n- Rental demand trends\n- Potential revenue for a specific property\n\n### Best setup by situation\n\n| Need | Best tool |\n|---|---|\n| Automate nightly Airbnb pricing | **PriceLabs** |\n| Research a city/neighborhood before buying | **AirDNA** |\n| Find Airbnb-friendly investment markets and properties | **AirDNA**, possibly paired with local MLS data |\n| Simple pricing tool with an easier setup | **Beyond** or **Wheelhouse** |\n| Analyze a specific property’s likely STR revenue | **AirDNA Rentalizer** and manually selected comparable listings |\n| Portfolio-level revenue management | **PriceLabs**, **Beyond**, or a revenue-management specialist |\n\n### If you want only one tool\n\nIf you truly want a single platform, choose **AirDNA** if you are still in the acquisition stage. A bad purchase cannot be fixed by good pricing.\n\nOnce you buy the property, add **PriceLabs** for day-to-day pricing optimization.\n\n### Important caveat\n\nDo not underwrite an Airbnb purchase using a tool’s revenue estimate alone. Use AirDNA or similar data as a starting point, then validate:\n\n1. **Local STR laws, permits, caps, HOA rules, and zoning**\n2. **At least 5–10 truly comparable active listings**\n3. **Cleaning, utilities, management, furnishings, insurance, taxes, and replacement reserves**\n4. **Conservative occupancy and ADR assumptions**\n5. **Whether the market has a lot of new supply coming online**\n\nA practical underwriting approach is to model a base case at roughly **10–20% below the optimistic revenue estimate**, especially in a market with growing Airbnb supply.\n\n**Bottom line:** **AirDNA for deciding whether and where to buy; PriceLabs for maximizing nightly rates after you own it.**",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

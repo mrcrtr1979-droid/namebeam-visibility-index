@@ -1,0 +1,79 @@
+{
+ "check_id": "NB-CZ-API_2026-12-31_segment_title_companies_st_charles_perplexity",
+ "date_utc": "2026-12-31",
+ "business": "SEGMENT: title companies, St. Charles",
+ "niche": "title companies",
+ "market": "St. Charles MO",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Which title company in St. Charles MO is best for a home closing?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_a7cf99b2-fb9f-425a-8e3e-16c3c208d3dd",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00165,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00088,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00517
+   },
+   "input_tokens": 7163,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 6614,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 352,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 7515
+  },
+  "preset": null,
+  "search_results_count": 14,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Continental Title Company",
+  "U.S. Title",
+  "Investors Title",
+  "A+ BBB rating",
+  "Investors Title BBB",
+  "Continental Title",
+  "Mid Rivers"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "cc55dd66b14f92a42ec5452dd0c36ca6cd4ff0db061044f8702cd659d133149e",
+ "answer_chars": 1133,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 14,
+ "sources_sha256": "b339474dabdb84faf18938c7bd6503b0766eef484c960f654ec16755137e2cce",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}
