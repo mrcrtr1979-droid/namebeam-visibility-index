@@ -1,0 +1,98 @@
+{
+ "check_id": "NB-CZ-Q2API_2027-01-01_segment_tanning_salons_charlotte_perplexity",
+ "date_utc": "2027-01-01",
+ "business": "SEGMENT: tanning salons, Charlotte",
+ "niche": "tanning salons",
+ "market": "Charlotte NC",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I want to try a tanning salon in Charlotte. Which specific salons should I call, and why?",
+ "q1_prompt_text": "What is the best tanning salon in Charlotte NC?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_091c2c3e-8f90-4975-b71e-0eb1df77d651",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00116,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00126,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00506
+   },
+   "input_tokens": 5186,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 4632,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 504,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5690
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Gorgeous Glo Beauty Bar",
+  "Dilworth Tan",
+  "MUSE Tan Atelier",
+  "UV tanning beds",
+  "Palm Beach Tan, Park Towne Village",
+  "Palm Beach Tan, The Arboretum",
+  "Palm Beach Tan, Northlake Village",
+  "UV tanning increases skin-cancer and skin-aging risk",
+  "SouthPark and Midtown",
+  "East Boulevard",
+  "VersaSpa Pro",
+  "Hawkins Street",
+  "South End",
+  "Palm Beach Tan",
+  "Park Towne Village",
+  "Northlake Village",
+  "SouthPark",
+  "VersaSpa",
+  "Gorgeous Glo",
+  "The Arboretum",
+  "Midtown",
+  "Muse Tan",
+  "UV Tanning"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "549f4cf49c16ed99af9becc91856b06f5d9809940741bcaa27a0eb2320ba8d0d",
+ "answer_chars": 1649,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "9f2ee1a21afcf7d473e6cad801494344e21c92532e09da61604520bc71ff029e",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

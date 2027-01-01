@@ -1,0 +1,70 @@
+{
+ "check_id": "NB-CZ-Q2API_2027-01-01_segment_hvac_houston_openai",
+ "date_utc": "2027-01-01",
+ "business": "SEGMENT: HVAC, Houston",
+ "niche": "hvac repair and replacement",
+ "market": "Houston TX",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "My AC needs repair in Houston. Which specific HVAC companies should I call, and why?",
+ "q1_prompt_text": "Who is the best HVAC company in Houston for AC repair?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-F1dNfUgsuBqvmBvBMHTaIaIt2AFAW",
+  "usage": {
+   "prompt_tokens": 24,
+   "completion_tokens": 1190,
+   "total_tokens": 1214,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 455,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "John Moore Services",
+  "Air Tech of Houston",
+  "Houston Texas Air Conditioning",
+  "Village Plumbing & Air",
+  "Abacus Plumbing, Air Conditioning & Electrical",
+  "No cooling at all / emergency",
+  "John Moore",
+  "Abacus",
+  "System runs but isn’t cooling well",
+  "Houston-area",
+  "HVAC-focused",
+  "HVAC-specific",
+  "Village Plumbing",
+  "Sugar Land",
+  "Abacus Plumbing",
+  "Air Conditioning",
+  "Texas HVAC",
+  "AC repair",
+  "West Houston",
+  "Texas HVAC license",
+  "Houston-area HVAC",
+  "Large Houston"
+ ],
+ "engine_stated_criteria": [
+  "You were told you need a compressor, evaporator coil, or full replacement"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "For a Houston AC repair, I’d call **three companies for same-day diagnostics and competing written quotes** rather than relying on one diagnosis:\n\n1. **John Moore Services**  \n   - Good first call if this is urgent: they’re a large Houston-area home-services company and are known for broad coverage and emergency availability.  \n   - Best for: no-cooling emergencies, after-hours issues, and homes needing HVAC plus electrical/plumbing work.  \n   - Watch-out: larger service companies can be priced at a premium, so use their diagnosis as one comparison—not the only quote.\n\n2. **Air Tech of Houston**  \n   - A long-established local HVAC-focused option that handles repair, replacement, and maintenance.  \n   - Best for: getting an HVAC-specific second opinion, especially if the first company recommends a major repair or full system replacement.  \n   - Ask them to provide the failed part, refrigerant readings if relevant, and repair-vs-replace options in writing.\n\n3. **Houston Texas Air Conditioning**  \n   - Another Houston-area HVAC contractor worth calling for a repair estimate and second opinion.  \n   - Best for: a standard residential AC issue—capacitor, contactor, blower motor, drain line, thermostat, coil, refrigerant leak diagnosis, etc.  \n   - Ask whether they charge a diagnostic fee and whether it is credited toward the repair.\n\n4. **Village Plumbing & Air**  \n   - Worth considering, particularly if you are in west Houston, Katy, Sugar Land, or nearby areas and want a company that can address related drain/electrical/home-service issues.  \n   - Best for: AC problems combined with clogged condensate drains, attic drain-pan issues, or broader home-system concerns.\n\n5. **Abacus Plumbing, Air Conditioning & Electrical**  \n   - Another large Houston-area option useful when you need quick dispatch or your AC issue may involve electrical work.  \n   - Best for: urgent service and situations where you value scheduling availability.  \n   - Again, compare the quote with a smaller HVAC-focused company before authorizing an expensive repair.\n\n### My practical call order\n- **No cooling at all / emergency:** Call **John Moore** or **Abacus** first for the fastest available appointment, then call **Air Tech of Houston** for a second opinion if the repair is substantial.  \n- **System runs but isn’t cooling well:** Start with **Air Tech of Houston** and **Houston Texas Air Conditioning**.  \n- **You were told you need a compressor, evaporator coil, or full replacement:** Get at least **two additional opinions** before approving it.\n\n### What to ask each company\nUse the same questions so quotes are comparable:\n\n- “What is the exact failed component or diagnosis?”  \n- “Is this a repair, a refrigerant leak issue, or a replacement recommendation?”  \n- “What is the total installed price, including labor, parts, refrigerant, tax, and any service-call fee?”  \n- “What warranty applies to parts and labor?”  \n- “Can you provide model/serial numbers and photos/readings supporting the diagnosis?”  \n- “Are you licensed through the Texas Department of Licensing and Regulation?”\n\nBefore booking, verify the company’s **current Texas HVAC license**, recent reviews, service area for your ZIP code, and whether the diagnostic fee is applied to the repair. Availability and ownership can change, so those are worth confirming directly.\n\nIf you smell burning, see smoke, have repeated breaker trips, or the outdoor unit is making severe grinding noises, turn the system off and request urgent service.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

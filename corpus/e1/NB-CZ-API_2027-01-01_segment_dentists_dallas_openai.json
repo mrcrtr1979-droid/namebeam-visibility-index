@@ -1,0 +1,51 @@
+{
+ "check_id": "NB-CZ-API_2027-01-01_segment_dentists_dallas_openai",
+ "date_utc": "2027-01-01",
+ "business": "SEGMENT: dentists, Dallas",
+ "niche": "dentists",
+ "market": "Dallas TX",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best dentist in Dallas for a dental implant?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-F1c8JBZBLGWS18hZbRJlmSLKQH9Uw",
+  "usage": {
+   "prompt_tokens": 18,
+   "completion_tokens": 799,
+   "total_tokens": 817,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 324,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "ABOMS Find a Surgeon",
+  "American Board of Periodontology",
+  "ABOMS",
+  "Texas A&M College of Dentistry"
+ ],
+ "engine_stated_criteria": [
+  "Are you board certified in oral surgery or periodontics?",
+  "Will you use a CBCT/3-D scan for planning?",
+  "What is the all-in cost?"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "There isn’t one objectively “best” implant dentist in Dallas—the right choice depends on whether you need a straightforward single implant, bone grafting, sinus lift, full-arch/All-on-4 work, or replacement of a failed implant.\n\nFor the safest starting point, I’d look for a **board-certified oral and maxillofacial surgeon (ABOMS)** or **board-certified periodontist (American Board of Periodontology)** who routinely places implants—not just a general dentist who occasionally does them.\n\nA particularly credible Dallas option for a complex case or a second opinion is:\n\n- **Texas A&M College of Dentistry / Dallas dental-school specialty clinics** — faculty-supervised care with periodontics, oral surgery, prosthodontics, and imaging available in one system. This can be an excellent choice for complicated cases, grafting, full-mouth rehabilitation, or if you want an academic second opinion.\n\nWhen comparing private Dallas practices, ask these five questions:\n\n1. **Are you board certified in oral surgery or periodontics?**\n2. **How many implants do you place each year, and how often do you handle cases like mine?**\n3. **Will you use a CBCT/3-D scan for planning?**\n4. **Who is responsible for the crown and long-term maintenance—the surgeon, my dentist, or a prosthodontist?**\n5. **What is the all-in cost?** Ask specifically about extraction, bone graft, implant, abutment, crown, temporary tooth, sedation, and follow-up.\n\nFor a single missing tooth, a highly experienced **periodontist or oral surgeon working closely with a strong restorative dentist/prosthodontist** is usually ideal. For full-arch implants, prioritize a surgeon/prosthodontist team that shows many completed cases and explains the risks, maintenance, and backup plan if an implant does not integrate.\n\nYou can verify credentials through:\n- **ABOMS “Find a Surgeon”** for oral surgeons\n- **American Board of Periodontology** specialist directory for periodontists\n\nAvoid choosing solely by online star ratings, “same-day implants,” or the lowest advertised price; implant success is heavily affected by planning, bone/ gum health, bite design, and the quality of the final crown—not just the implant placement.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

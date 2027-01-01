@@ -1,0 +1,63 @@
+{
+ "check_id": "NB-CZ-API_2027-01-01_segment_str_host_tooling_openai",
+ "date_utc": "2027-01-01",
+ "business": "SEGMENT: STR host tooling",
+ "niche": "short-term rental software",
+ "market": "US nationwide",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best tool for an Airbnb host to set nightly pricing and analyze a market before buying?",
+ "engine": "openai",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gpt-5.6-terra",
+  "response_id": "chatcmpl-F1d0B531ajqatmETwrT8PNzr3dkul",
+  "usage": {
+   "prompt_tokens": 26,
+   "completion_tokens": 591,
+   "total_tokens": 617,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 90,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  }
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Market research before purchase",
+  "Property-level underwriting",
+  "Competitive analysis",
+  "AirDNA",
+  "PriceLabs",
+  "Rabbu",
+  "Mashvisor",
+  "Beyond",
+  "Wheelhouse",
+  "Already hosting and want better nightly rates",
+  "Buying",
+  "Use",
+  "Rentalizer",
+  "Start with",
+  "Market Research",
+  "Alternatives",
+  "AirDNA + PriceLabs",
+  "Before purchasing"
+ ],
+ "engine_stated_criteria": [
+  "Buying your first Airbnb"
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "If you want **one tool that can both evaluate a market before buying and help set nightly pricing afterward, AirDNA is usually the best all-around choice**.\n\n### Best single platform: AirDNA\nIt is strongest for:\n- **Market research before purchase:** occupancy, ADR (average daily rate), RevPAR, seasonality, supply growth, comparable listings, and revenue estimates.\n- **Property-level underwriting:** its Rentalizer tool can estimate a home’s likely short-term-rental performance.\n- **Competitive analysis:** see nearby comparable rentals, amenities, bedroom counts, booking trends, and pricing.\n- **Ongoing pricing guidance:** AirDNA offers pricing tools, although its dynamic-pricing automation is generally not considered as sophisticated as dedicated pricing tools.\n\n### Best setup for serious hosts: AirDNA + PriceLabs\nMany experienced operators use both:\n\n- **AirDNA** for deciding *where and what to buy*.\n- **PriceLabs** for setting and automatically updating nightly rates after the listing is live.\n\nPriceLabs tends to be better for day-to-day dynamic pricing because it adjusts for:\n- Local demand and events\n- Booking pace\n- Lead time\n- Orphan gaps between bookings\n- Seasonality\n- Minimum-stay rules and last-minute discounts\n\n### Alternatives\n- **Rabbu:** Good for quick STR investment underwriting and more conservative revenue projections; useful for investors comparing properties.\n- **Mashvisor:** Helpful for broad real-estate investing and comparing long-term versus short-term rental returns, though STR market data is often less granular than AirDNA.\n- **Beyond:** Strong dynamic pricing alternative to PriceLabs, especially for larger portfolios or revenue-management-heavy operations.\n- **Wheelhouse:** Another capable dynamic pricing tool, often favored by professional managers.\n\n### Practical recommendation\n- **Buying your first Airbnb:** Start with **AirDNA**; verify its estimates using several real comparable listings and local regulations.\n- **Already hosting and want better nightly rates:** Use **PriceLabs**.\n- **Buying multiple properties or operating professionally:** Use **AirDNA for acquisitions + PriceLabs or Beyond for revenue management**.\n\nThe most important caution: no pricing or market tool can overcome a market with restrictive STR rules, oversupply, weak demand, or a property that is poorly differentiated. Before purchasing, also verify local permits, HOA restrictions, taxes, insurance costs, cleaning/management costs, and whether AirDNA’s “comps” truly match your intended property.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

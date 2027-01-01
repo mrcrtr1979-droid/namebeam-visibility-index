@@ -1,0 +1,79 @@
+{
+ "check_id": "NB-CZ-API_2027-01-01_segment_tanning_salons_columbus_perplexity",
+ "date_utc": "2027-01-01",
+ "business": "SEGMENT: tanning salons, Columbus",
+ "niche": "tanning salons",
+ "market": "Columbus OH",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "What is the best tanning salon in Columbus OH?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_f5d387ce-c1f8-414d-a1e9-41aa8416e9ed",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00142,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00068,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00474
+   },
+   "input_tokens": 6214,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 5670,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 272,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 6486
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Studio 13 Spray Tanning",
+  "UV tanning plus spray and wellness services",
+  "Palm Beach Tan’s Georgesville location",
+  "Spray Tanning",
+  "Palm Beach Tan",
+  "UV tanning",
+  "Palm Beach"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "bced6854ab2821f71237a17f413fab4af6b3928420a4520098bf6714d0fed73f",
+ "answer_chars": 835,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "e375d648a4ab413e7ecc4a1ef40a0a3dbed1f8b625907918727bf40704d8b00f",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

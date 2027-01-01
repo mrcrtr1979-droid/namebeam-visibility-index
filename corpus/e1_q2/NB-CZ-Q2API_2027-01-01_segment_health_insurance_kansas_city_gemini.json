@@ -1,0 +1,79 @@
+{
+ "check_id": "NB-CZ-Q2API_2027-01-01_segment_health_insurance_kansas_city_gemini",
+ "date_utc": "2027-01-01",
+ "business": "SEGMENT: health insurance, Kansas City",
+ "niche": "health insurance brokers",
+ "market": "Kansas City MO",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I need help choosing a health insurance plan in Kansas City. Which specific brokers should I call, and why?",
+ "q1_prompt_text": "Who is the best health insurance broker in Kansas City to help me pick a plan?",
+ "engine": "gemini",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "gemini-3.5-flash-lite",
+  "response_id": "hws4a-PuF7WqjdoPveO8-Qk",
+  "usage": {
+   "promptTokenCount": 22,
+   "candidatesTokenCount": 772,
+   "totalTokenCount": 794,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 22
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "requested_model": "gemini-3.5-flash-lite",
+  "rail": "studio_free"
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Hub International",
+  "Lockton Affinity",
+  "Healthcare.gov",
+  "Kansas and Missouri",
+  "Ambetter",
+  "Aetna",
+  "UnitedHealthcare",
+  "General Agencies",
+  "Greater Kansas City",
+  "Medicare",
+  "KC. They",
+  "Local Independent Medicare",
+  "Individual Brokers",
+  "Medicare Advantage and Supplement",
+  "Medicare Supplement",
+  "Part D",
+  "Ask Any Broker When You Call",
+  "Blue KC",
+  "Reputable ACA",
+  "In Kansas",
+  "Medicare Advantage",
+  "For Medicare",
+  "KC Metro",
+  "Kansas City Metro",
+  "Missouri Side",
+  "Find Local Help",
+  "Kansas Side",
+  "Small Business",
+  "In KC",
+  "Questions to ask any broker"
+ ],
+ "engine_stated_criteria": [
+  "\"Are you fully licensed in both Kansas and Missouri?\"",
+  "\"Do you represent *all* the major carriers in Kansas City?\"",
+  "\"Do you charge any direct consulting or broker fees?\"",
+  "\"Can you check if my specific doctors and prescriptions are in-network?\""
+ ],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "Finding the right health insurance plan in the Kansas City metro area (spanning both Kansas and Missouri) can be tricky, as local carrier options (like Blue Cross and Blue Shield of Kansas City vs. Ambetter, Aetna, or UnitedHealthcare) vary significantly by state line and county. \n\nWorking with a local, independent health insurance broker is a great move because their services are completely free to you (they are paid commissions by the insurance carriers, and the plan prices are identical whether you use a broker or enroll directly).\n\nHere are some reputable, highly-rated independent insurance brokerages and agencies in the Kansas City area to consider calling, along with why you might choose them:\n\n### 1. Cornerstone Brokerage Services\n* **Why call them:** Cornerstone is one of the most prominent and well-respected General Agencies and brokerages in the Greater Kansas City area. While they work heavily with employer groups, they also have deep expertise in the individual and family market (ACA/Obamacare plans) as well as Medicare. \n* **Best for:** Comprehensive knowledge of both Kansas and Missouri markets, employer-sponsored plans, and individual/family coverage.\n\n### 2. KC Benefits Group\n* **Why call them:** A dedicated local agency that specializes in navigating the complex web of health insurance for individuals, families, and small businesses in KC. They are known for taking an educational, consultative approach rather than just pushing a specific product.\n* **Best for:** Small business owners and individuals who want a personalized walkthrough of their options on and off the Marketplace (Healthcare.gov).\n\n### 3. Midlands Choice / Local Independent Medicare & Individual Brokers\n* **Why call them:** If you are nearing age 65 or already on Medicare, your needs are very different from someone buying an under-65 individual plan. Local agencies that specialize heavily in senior products (like local independent brokers affiliated with major national brokerages like **Hub International** or **Lockton Affinity** for larger needs, or smaller boutique shops) can compare Medicare Advantage and Supplement plans side-by-side.\n* **Best for:** Seniors looking for Medicare Supplement, Advantage, or Part D prescription drug plans in the KC metro.\n\n---\n\n### Questions to Ask Any Broker When You Call Them:\n\nBefore committing to work with a broker, make sure to ask these specific questions to ensure they fit your needs:\n\n1. **\"Are you fully licensed in both Kansas and Missouri?\"** (Crucial if you live in one state and work or prefer doctors in the other, which is common in KC).\n2. **\"Do you represent *all* the major carriers in Kansas City?\"** (You want someone who can compare Blue KC, Aetna, Ambetter, UnitedHealthcare, etc., rather than a captive agent who only sells one brand).\n3. **\"Do you charge any direct consulting or broker fees?\"** (Reputable ACA and individual health brokers are paid by commission from the insurance companies. Walk away if someone tries to charge you an upfront fee just to look at plans).\n4. **\"Can you check if my specific doctors and prescriptions are in-network?\"** (A good broker will run your current medication list and preferred physician names through the carrier databases to ensure you won't face coverage surprises).\n\n### Alternative: Self-Service First\nIf you want to look at plans before calling someone, use the official federal marketplace at **Healthcare.gov** (for individual/family plans), which will automatically route you based on your zip code (whether you are on the Missouri side like Jackson/Clay/Platte counties or the Kansas side like Johnson/Wyandotte counties). You can also look up certified local brokers directly through the \"Find Local Help\" tool on Healthcare.gov.",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization."
+}

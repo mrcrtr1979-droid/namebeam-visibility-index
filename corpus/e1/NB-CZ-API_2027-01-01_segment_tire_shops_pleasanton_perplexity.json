@@ -1,0 +1,86 @@
+{
+ "check_id": "NB-CZ-API_2027-01-01_segment_tire_shops_pleasanton_perplexity",
+ "date_utc": "2027-01-01",
+ "business": "SEGMENT: tire shops, Pleasanton",
+ "niche": "tire shops",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Where should I buy tires in Pleasanton CA and who does the best installation?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_ed8a3ffa-6d82-4482-8459-e32940e69a56",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.0013,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00067,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00461
+   },
+   "input_tokens": 5744,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 5194,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 266,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 6010
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Big Brand Tire & Service",
+  "Valley Tire Service",
+  "Costco Tire Center at 7200 Johnson Dr",
+  "Sons Tire",
+  "Big Brand Tire",
+  "Costco",
+  "Costco Tire Center",
+  "My pick",
+  "Big Brand",
+  "Seever & Sons Tire",
+  "My pick for installation",
+  "Old Santa Rita",
+  "Seever & Sons",
+  "Valley Tire"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "c9612449af4e1ea7fea38b7d13d31ab6cbe66295580349d6bb9981b9b9d2a4e8",
+ "answer_chars": 888,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "4c683a5f9c5ae84503459fdd1166a483a34814ead0c7c58b64789174f7b24bb1",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

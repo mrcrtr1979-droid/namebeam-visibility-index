@@ -1,0 +1,81 @@
+{
+ "check_id": "NB-CZ-API_2027-01-01_backflow_boss_perplexity",
+ "date_utc": "2027-01-01",
+ "business": "Backflow Boss",
+ "niche": "backflow testing and repair",
+ "market": "Liberty MO",
+ "row_type": "business",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who does backflow testing and repair near Liberty MO?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_e59efa59-36ee-41d1-b8b4-45bc8b72ddea",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00127,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00084,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00475
+   },
+   "input_tokens": 5640,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 5095,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 336,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 5976
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": true,
+ "competitors_mentioned": [
+  "Allen’s Mechanical",
+  "Mr. Plumber",
+  "CertPro Plumbing",
+  "June 1",
+  "Lists Liberty",
+  "Missouri DNR-certified",
+  "Serves Liberty",
+  "Missouri DNR",
+  "Missouri DNR-certified tester"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "f5aa930a81b5a99879c0b0dc35c615778c9c9c279ebe1f9f40344d3b4fa9b679",
+ "answer_chars": 1049,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "7ded08ad088518d78bf7fb5bc4247abf1c146dd955e162fd9e96102eedafffc9",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

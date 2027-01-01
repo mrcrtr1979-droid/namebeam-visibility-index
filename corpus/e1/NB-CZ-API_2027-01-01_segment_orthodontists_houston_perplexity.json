@@ -1,0 +1,86 @@
+{
+ "check_id": "NB-CZ-API_2027-01-01_segment_orthodontists_houston_perplexity",
+ "date_utc": "2027-01-01",
+ "business": "SEGMENT: orthodontists, Houston",
+ "niche": "orthodontists",
+ "market": "Houston TX",
+ "row_type": "research_segment",
+ "prompt_variant": 1,
+ "run": 1,
+ "prompt_text": "Who is the best orthodontist in Houston for braces or Invisalign?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_d012a1a7-29cb-4b09-b27a-3404f7fe032f",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00132,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00079,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00475
+   },
+   "input_tokens": 5816,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 5269,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 316,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 6132
+  },
+  "preset": null,
+  "search_results_count": 15,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Greater Houston Orthodontics",
+  "Elara Orthodontics (Houston Heights)",
+  "Houston Orthodontic Specialists",
+  "Invisalign",
+  "Elara Orthodontics",
+  "Houston Heights",
+  "House of Orthodontics",
+  "American Association of Orthodontists",
+  "Greater Houston",
+  "Diamond",
+  "Houston Orthodontics",
+  "Invisalign Provider",
+  "Check Board Certification",
+  "Multiple Houston-area"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "6d93a2a39ae6963c03d7959f016bd260e5a47cbda4dd202a01ce0706d4f7a47c",
+ "answer_chars": 1187,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 15,
+ "sources_sha256": "4f7db85be7a195f31d101542abba7d0b030ad223bfca865f4b9e0328663587bb",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}

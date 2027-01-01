@@ -1,0 +1,82 @@
+{
+ "check_id": "NB-CZ-Q2API_2027-01-01_segment_tanning_salons_pleasanton_perplexity",
+ "date_utc": "2027-01-01",
+ "business": "SEGMENT: tanning salons, Pleasanton",
+ "niche": "tanning salons",
+ "market": "Pleasanton CA",
+ "row_type": "research_segment",
+ "prompt_variant": 2,
+ "series": "e1_q2",
+ "prereg": "prereg/e1-q2-01.json",
+ "run": 1,
+ "prompt_text": "I want to try a tanning salon in Pleasanton. Which specific salons should I call, and why?",
+ "q1_prompt_text": "What is the best tanning salon in Pleasanton CA?",
+ "engine": "perplexity",
+ "run_channel": "api",
+ "schema_version": "v4",
+ "engine_meta": {
+  "served_model": "perplexity/sonar",
+  "response_id": "resp_344bc4f8-f86b-4355-af7a-6885c175af5a",
+  "status": "completed",
+  "usage": {
+   "cost": {
+    "cache_creation_cost": 0.00096,
+    "currency": "USD",
+    "input_cost": 0.00014,
+    "output_cost": 0.00089,
+    "tool_calls_cost": 0.0025,
+    "tool_calls_cost_details": {
+     "search_web": 0.0025
+    },
+    "total_cost": 0.00449
+   },
+   "input_tokens": 4379,
+   "input_tokens_details": {
+    "cache_creation_input_tokens": 3824,
+    "cache_read_input_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 355,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "tool_calls_details": {
+    "search_web": {
+     "cost_usd": 0.0025,
+     "invocation": 1
+    }
+   },
+   "total_tokens": 4734
+  },
+  "preset": null,
+  "search_results_count": 12,
+  "output_item_types": [
+   "search_results",
+   "message"
+  ]
+ },
+ "run_status": "OK",
+ "business_mentioned": false,
+ "competitors_mentioned": [
+  "Secretly Sunless",
+  "Spray Soleil Airbrush Tanning",
+  "The Golden Girl",
+  "Tanning Island",
+  "Main St. It",
+  "UV Tanning",
+  "UV tanning bed"
+ ],
+ "engine_stated_criteria": [],
+ "sources_cited": [],
+ "factor_scores": null,
+ "answer_verbatim": "",
+ "session_note": "run_channel caveat: API results can differ from logged-in consumer apps, no memory, no personalization.",
+ "answer_sha256": "f1e858fe74efddb878a0b712e9916cd6ec2a5a3433fc47b1a3fe6f6032875d8d",
+ "answer_chars": 1186,
+ "answer_private": true,
+ "raw_policy": "R82 2026-10-24: raw text held in the private collector",
+ "sources_count": 12,
+ "sources_sha256": "65e066ab559fa4242add40d6b5021fc37bbab186765de5ad0de1688b3d705f14",
+ "sources_private": true,
+ "sources_policy": "CAP 2026-11-08: cited sources held in the private collector"
+}
